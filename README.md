@@ -21,6 +21,7 @@ checks the encodings, the encodings themselves, and the outputs behind every num
 | `encodings/fixtures/` | 7 hand-authored fixtures for uncertainty and text edge cases (`.mei` and `.json`) |
 | `encodings/examples/` | 4 profile examples |
 | `encodings/legend/` | the examination book's technique legend as a vocabulary (`dizi_marks.json`, 36 types) and one two-note MEI example per type |
+| `encodings/fig1/` | Figure 1's prediction: the recognizer output as converted to the written view (`dev10-07.renaissance.w.json`), and a controlled example made by hand, the reference without its five inner barlines (`dev10-07.no-inner-barlines.w.json`) |
 | `results/` | the outputs of the commands below, as run for this release (no images) |
 
 ## Requirements
@@ -42,7 +43,8 @@ PY=.venv/bin/python
 ```
 
 The validation, the round trip and the tests use only the Python standard library; `requirements.txt` adds
-music21 10.5.0, musicdiff 5.2 and converter21 4.0.1 (case study), Verovio 6.4.1 (Verovio check) and pytest.
+music21 10.5.0, musicdiff 5.2 and converter21 4.0.1 (case study, Figure 1), Verovio 6.4.1 (Verovio checks) and
+pytest.
 `schema/fetch_tools.sh` stops if a download does not match its pinned sha256:
 
 | File | Source | sha256 |
@@ -70,14 +72,18 @@ Schematron `schema/jp-mei-0.3.sch`. `validate.py` without `--profile` runs layer
 ## Reproduce the paper's numbers
 
 ```sh
+$PY src/repro/fig1.py                                # Figure 1: EER 0/10, JNER 5/(27+22), OMR-NED 32/40 (build/fig1)
 $PY src/repro/case_study.py --out build/dizi_case    # 91 technique annotations, 19/25, the 247 controlled errors
 $PY src/repro/verovio_check.py --out build/verovio   # Verovio 6.4.1: load, render, export, read back
-$PY src/repro/paper_numbers.py --build               # every number in the paper, checked (32/32)
+$PY src/repro/verovio_annot_score.py                 # what Verovio draws for the 54 technique annots
+$PY src/repro/paper_numbers.py --build               # every number in the paper, checked (36/36)
 ```
 
 `paper_numbers.py` without `--build` checks the same numbers against `results/`. `PAPER_NUMBERS.md` lists each
-number with its source. The numbers of Figure 1 and of the six real outputs are recorded results: the recognizer
-outputs they come from are not part of this release.
+number with its source. Figure 1 is recomputed from the recognizer output in `encodings/fig1/`; `fig1.py` also
+scores the controlled example (same three scores) and checks the result against the recorded one
+(`results/fig1/T04_metrics.json`). The numbers of the six real outputs are recorded results: those outputs are not
+part of this release.
 
 ## Results of this release (run 2026-12-13, rerun 2026-12-14)
 
@@ -90,6 +96,14 @@ virtual environment. On that machine pip found no Verovio 6.4.1 package for Pyth
 `verovio_check.py` ran with the same Verovio build (6.4.1-fbe8f46) from another environment. The table gives the
 results of the rerun; the third column now compares them with the working repository's rerun after the check.
 
+**Second update of 2026-12-14 (the paper's draft 9.5).** Added: Figure 1's prediction and a controlled example
+(`encodings/fig1/`), `src/repro/fig1.py`, which recomputes Figure 1 from them, and `src/repro/verovio_annot_score.py`,
+which records what Verovio draws for the technique annots (a check first run on three excerpts, now on all 15).
+`paper_numbers.py` now checks 36 numbers. `fig1.py` and `paper_numbers.py` (with and without `--build`) were run in a
+new virtual environment made from `requirements.txt` without Verovio (Python 3.11.13); `verovio_annot_score.py` ran
+with the same Verovio build as above (6.4.1-fbe8f46). The other commands were not run again: none of their inputs
+changed, and none of them reads `encodings/fig1/`.
+
 | Command | Result | Compared with the paper's run |
 |---|---|---|
 | `pytest` | 31 passed, 0 skipped (`results/pytest.txt`) | — |
@@ -99,7 +113,9 @@ results of the rerun; the third column now compares them with the working reposi
 | `roundtrip_v03.py` | dizi15 15/15, gt30 30/30, fixtures 7/7 pass all four layers; 0 undeclared differences (dizi15: 2,584 values, 210 declared losses; gt30: 6,990 values, 972 declared; fixtures: 559 values, 2 declared) (`results/roundtrip/`) | identical headline figures; the 10,133 compared rows differ only in the values of `provenance` and `review` (anonymized), with the same status |
 | `case_study.py` | 15 excerpts, 91 technique annotations, 247 perturbations (`results/dizi_case/`) | `perturbations.csv`, `inventory_types.csv`, `inventory_excerpts.csv`, `skipped.csv`, `summary.md` and `mei_check.json` identical (line endings aside). `report.md` is the report of the first run (2026-11-27), with a note on what the update changed |
 | `verovio_check.py` | Verovio 6.4.1-fbe8f46: 52/52 files loaded without a log line, export read back with every value, in both option sets (`results/verovio/`) | every count in `summary.json` identical |
-| `paper_numbers.py` | 32/32 numbers agree (`results/paper_numbers.txt`) | — |
+| `fig1.py` | recognizer output and controlled example both: EER 0/10, JNER 5/(27+22), OMR-NED 32/40; the controlled example differs from the reference only in its inner barlines; checks passed (`results/fig1/fig1.json`, `fig1.md`) | the recognizer output's scores, unit counts by group, five missing barlines and musicdiff edit list equal the paper's recorded run (`results/fig1/T04_metrics.json`) |
+| `verovio_annot_score.py` | Verovio 6.4.1-fbe8f46, default options: 15/15 files loaded in both variants, no log line; of the 54 technique annots, none drawn as encoded; with `score` in `@type`, the 7 spans (`@startid`/`@endid`) drawn as a box (`polygon` + `rect`), the 47 single-note annots (`@plist`) not drawn; no glyph or text (`results/verovio_annot_score.md`, `.json`) | the first run's three excerpts (option `adjustPageHeight`, first page only): the same result for each of their 16 annot rows |
+| `paper_numbers.py` | 36/36 numbers agree (`results/paper_numbers.txt`; also with `--build`) | — |
 
 The compiled profile Schematron (`tools/build/jp-mei-0.3.sch.xsl`) contains its compile time, so its sha256
 changes on every compile; compare the hash of `schema/jp-mei-0.3.sch`
@@ -113,19 +129,26 @@ changes on every compile; compare the hash of `schema/jp-mei-0.3.sch`
   line (dizi15: 15 files, gt30: 30 files, examples: 3 files); the 7 fixtures are byte-identical; the 36 legend
   files differ from their jp-mei/0.1 copies only in the profile name and two `@attach` values, as documented for
   0.3. The anonymized files were validated and read back against the anonymized source records (results above).
+  `encodings/fig1/` (2026-12-14, no MEI files): the recognizer output is the written view our adapter wrote in the
+  paper's run, with only its `provenance` rewritten (it held no path or name); the controlled example was made from
+  the reference by removing its five inner barlines.
 - **Code.** Our own code only, copied unchanged except for paths: where the scripts find the schema
   (`schema/`), the jars (`tools/`), the code (`src/`), the examples and the legend (`encodings/`), and one comment
   that named a local folder. The reproduction scripts in `src/repro/` are copies of the scripts used for the paper
   with their input and output paths changed; `roundtrip_v03.py` also drops two checks that need the working
   repository (a comparison with the earlier 0.1 writer from the version history, and a check of the frozen scorer)
-  and adds the fourth validation layer. Each script's docstring says what changed.
+  and adds the fourth validation layer. Each script's docstring says what changed. Two scripts were written for the
+  release (2026-12-14): `fig1.py` scores Figure 1 with the released scoring code, and `verovio_annot_score.py` extends
+  a three-file Verovio check to all 15 excerpts.
 - **Not included.**
   - Page scans, crops, screenshots and PDFs of the two dizi books (under copyright); there are no image files in
     this release. `box` values in `dizi_marks.json` and `@facs` zones refer to those scans.
   - The rendered page images of the 30 references, and the score labels they were rendered from.
   - Third-party recognizers: their code, our patches to them and their models.
-  - The recognizer outputs behind Figure 1 and the six-output comparison, and the annotator's locked label files.
-    Their recorded scores are in `results/fig1/` and `results/n1/`.
+  - The six recognizer outputs of the six-output comparison and the annotator's locked label files; their recorded
+    scores are in `results/n1/`. Figure 1's recognizer output is included (since 2026-12-14) as its written view in
+    `encodings/fig1/`, converted by our adapter and not edited; the recognizer's raw output and the line image are
+    not.
   - The MEI schema and the Schematron jars (downloaded by `schema/fetch_tools.sh`).
 - `encodings/*/` texts (`jp.text.note`, `jp.text.basis`, `jp.text.header`, `source.json`) are the annotator's notes as
   written, mostly in Chinese; those that begin "经笛子老师核对，2026-12-14" record a dizi teacher's reading of the

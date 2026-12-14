@@ -3,7 +3,8 @@
     python src/repro/paper_numbers.py            # reads results/ and encodings/; exit 1 if any number differs
     python src/repro/paper_numbers.py --build    # the same, but reads the freshly reproduced build/ outputs
                                                  # (build/roundtrip, build/profile_check, build/dizi_case,
-                                                 # build/verovio) where they exist
+                                                 # build/verovio, build/fig1, build/verovio_annot_score)
+                                                 # where they exist
 
 PAPER_NUMBERS.md says where each number comes from and which command reproduces it.
 """
@@ -28,6 +29,13 @@ def src(name):
     return RES / name
 
 
+def src_file(build_dir, name):
+    """results/<name> (a single file), or build/<build_dir>/<name> with --build when it exists."""
+    if "--build" in sys.argv and (ROOT / "build" / build_dir / name).exists():
+        return ROOT / "build" / build_dir / name
+    return RES / name
+
+
 def check(where, paper, value, source):
     ok = str(paper) == str(value)
     rows.append((where, str(paper), str(value), "ok" if ok else "DIFFERS", source))
@@ -36,15 +44,35 @@ def check(where, paper, value, source):
 
 
 def main():
-    # Figure 1: audit case T04 (reference dev10-07 against one recognizer's output)
-    t = json.load(open(RES / "fig1/T04_metrics.json", encoding="utf-8"))["metrics"]
-    f = "results/fig1/T04_metrics.json"
+    # Figure 1: audit case T04 (reference dev10-07 against one recognizer's output), recomputed by
+    # src/repro/fig1.py from encodings/fig1/ when the output is there; otherwise the recorded scores
+    recorded = json.load(open(RES / "fig1/T04_metrics.json", encoding="utf-8"))
+    fig1 = json.load(open(src("fig1") / "fig1.json", encoding="utf-8"))
+    by_file = {p["file"]: p for p in fig1["predictions"]}
+    real = by_file.get("encodings/fig1/dev10-07.renaissance.w.json")
+    f = f"{src('fig1').relative_to(ROOT)}/fig1.json"
+    if real:
+        e, j, o, g = real["EER"], real["JNER_core"], real["OMR_NED"], real["groups"]
+        t = {"EER": e, "FP": j["FP"], "FN": j["FN"], "N_G": j["N_G"], "N_P": j["N_P"],
+             "OMR_NED": [o["cost"], o["n_ref"] + o["n_pred"]], "groups": g}
+        f += " (recognizer output, recomputed)"
+    else:
+        t = recorded["metrics"]
+        f = "results/fig1/T04_metrics.json (recorded)"
     check("Fig. 1 EER", "0/10", "{}/{}".format(*t["EER"]), f)
     check("Fig. 1 JNER", "5/(27+22)", f"{t['FP'] + t['FN']}/({t['N_G']}+{t['N_P']})", f)
     check("Fig. 1 OMR-NED", "32/40", "{}/{}".format(*t["OMR_NED"]), f)
     g = t["groups"]
     check("Fig. 1: 27 = digits + octave dots + dashes + inner barlines", "27 = 10 + 10 + 2 + 5",
           f"{t['N_G']} = {g['digit']['N_G']} + {g['octave']['N_G']} + {g['rhythm']['N_G']} + {g['boundary']['N_G']}", f)
+    if real:
+        check("Fig. 1: recomputed scores equal the recorded ones", "all equal",
+              "all equal" if all(c["same"] for c in real["recorded_comparison"]) else "differ",
+              f"{src('fig1').relative_to(ROOT)}/fig1.json vs results/fig1/T04_metrics.json")
+    ctl = by_file["encodings/fig1/dev10-07.no-inner-barlines.w.json"]
+    check("Fig. 1 controlled example (reference without its 5 inner barlines): EER, JNER, OMR-NED",
+          "0/10, 5/(27+22), 32/40", ", ".join(ctl["paper_form"][k] for k in ("EER", "JNER", "OMR-NED")),
+          f"{src('fig1').relative_to(ROOT)}/fig1.json")
 
     # N1: six real outputs against the annotator's locked labels
     n1 = json.load(open(RES / "n1/summary.json", encoding="utf-8"))
@@ -143,6 +171,19 @@ def main():
     s = [v["sets"][f"C1_default/{k}"] for k in ("dizi15", "gt30")]
     check("Verovio: files loaded without a log line", "45", sum(x["loaded"] for x in s) - sum(x["files_with_log"] for x in s), f)
     check("Verovio: export read back with every value", "45", sum(x["reader_ok"] for x in s), f)
+
+    # Verovio and the 54 technique annots: "appear at most as generic range markers"
+    va = json.load(open(src_file("verovio_annot_score", "verovio_annot_score.json"), encoding="utf-8"))["summary"]
+    b = va["by_variant_and_kind"]
+    f = str(src_file("verovio_annot_score", "verovio_annot_score.json").relative_to(ROOT))
+    check("Verovio, annots as encoded: technique annots drawn (of all)", "0/54",
+          f"{sum(x['drawn'] for k, x in b.items() if k.startswith('orig/'))}/{va['technique_annots']}", f)
+    check("Verovio, annots typed score: spans drawn as a box; single-note annots drawn; glyph or text",
+          "7/7 polygon, rect; 0/47; 0",
+          f"{b['score/startid+endid']['drawn']}/{b['score/startid+endid']['annots']} "
+          f"{', '.join(b['score/startid+endid']['drawn_elements'])}; "
+          f"{b['score/plist']['drawn']}/{b['score/plist']['annots']}; "
+          f"{sum(x['glyph_or_text'] for x in b.values())}", f)
 
     # Profile Schematron (task A)
     pc = json.load(open(src("profile_check") / "results.json", encoding="utf-8"))["groups"]

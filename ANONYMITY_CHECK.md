@@ -16,6 +16,7 @@ the author holds the list.
 | example `note-rest`: `provenance.spec` | a pointer to an internal planning file replaced by "hand-authored: one note and one rest" |
 | one code comment (`src/jianpu_eval/jner/adapters.py`) | a local folder name removed |
 | program outputs in `results/` | the absolute path of the folder removed |
+| `encodings/fig1/dev10-07.renaissance.w.json` (2026-12-14) | `provenance` rewritten: system name and counts kept, the recognizer and the conversion described in words (the working file held no path or name) |
 
 After the change every MEI file was written again from the anonymized source records, validated in all four layers
 and read back against those records (`README.md`, "Results of this release"): 92/92 valid, 0 undeclared
@@ -47,6 +48,14 @@ description of the scan, twice). The text added by the update is three annotatio
 (each beginning "经笛子老师核对，2026-12-14"), the update notes in `README.md`, `PAPER_NUMBERS.md` and
 `results/dizi_case/report.md`, and regenerated results; it names no person or place. The three words above that
 the scan cannot know should be searched again by the author before the next push.
+
+**Second rerun on 2026-12-14**, after the update for the paper's draft 9.5 (Figure 1's prediction and controlled
+example in `encodings/fig1/`, `src/repro/fig1.py`, `src/repro/verovio_annot_score.py`, their outputs in `results/`, and
+changes to `README.md`, `PAPER_NUMBERS.md`, `paper_numbers.py` and `.gitignore`): over the 245 files git will see
+(237 + 8 new), same categories, case-insensitive, contents and file names. The 13 new or changed files: 0 hits in
+every category. The whole folder: 0 hits in every category apart from this file's own description of the scan (the
+word for the advisor). `.gitignore` now excludes `.DS_Store` files. The three words the scan cannot know should again
+be searched by the author before the next push.
 
 ## Informational (not identifying, left as they are)
 
