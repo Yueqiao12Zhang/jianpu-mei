@@ -1,0 +1,1953 @@
+{
+ "summary": {
+  "verovio": "6.4.1-fbe8f46",
+  "options": "default (none set)",
+  "files": 15,
+  "loaded": {
+   "orig": 15,
+   "score": 15
+  },
+  "files_with_log": {
+   "orig": 0,
+   "score": 0
+  },
+  "technique_annots": 54,
+  "annots_given_score": 54,
+  "by_variant_and_kind": {
+   "orig/plist": {
+    "annots": 47,
+    "with_svg_group": 47,
+    "drawn": 0,
+    "glyph_or_text": 0,
+    "drawn_elements": {
+     "nothing": 47
+    }
+   },
+   "orig/startid+endid": {
+    "annots": 7,
+    "with_svg_group": 7,
+    "drawn": 0,
+    "glyph_or_text": 0,
+    "drawn_elements": {
+     "nothing": 7
+    }
+   },
+   "score/plist": {
+    "annots": 47,
+    "with_svg_group": 47,
+    "drawn": 0,
+    "glyph_or_text": 0,
+    "drawn_elements": {
+     "nothing": 47
+    }
+   },
+   "score/startid+endid": {
+    "annots": 7,
+    "with_svg_group": 7,
+    "drawn": 7,
+    "glyph_or_text": 0,
+    "drawn_elements": {
+     "polygon, rect": 7
+    }
+   }
+  }
+ },
+ "files": [
+  {
+   "file": "kaoji_p0013.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 0,
+   "annots_given_score": 0
+  },
+  {
+   "file": "kaoji_p0013.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 0,
+   "annots_given_score": 0
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 12,
+   "annots_given_score": 0
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 12,
+   "annots_given_score": 12
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 8,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 8,
+   "annots_given_score": 8
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 6,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 6,
+   "annots_given_score": 6
+  },
+  {
+   "file": "madi_p0079.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0079.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 1
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 3,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 3,
+   "annots_given_score": 3
+  },
+  {
+   "file": "madi_p0083.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 2,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0083.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 2,
+   "annots_given_score": 2
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 5,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 5,
+   "annots_given_score": 5
+  },
+  {
+   "file": "madi_p0133.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0133.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 1
+  },
+  {
+   "file": "madi_p0134.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0134.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 1
+  },
+  {
+   "file": "madi_p0135.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0135.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 1
+  },
+  {
+   "file": "madi_p0145.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0145.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 1,
+   "annots_given_score": 1
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 3,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 3,
+   "annots_given_score": 3
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 7,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 7,
+   "annots_given_score": 7
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "orig",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 3,
+   "annots_given_score": 0
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "score",
+   "loaded": true,
+   "pages": 1,
+   "log": [],
+   "technique_annots": 3,
+   "annots_given_score": 3
+  }
+ ],
+ "annots": [
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m2",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m3",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m4",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m5",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m6",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a8"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m7",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a11"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m8",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a12"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m9",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a13"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m10",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a14"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m11",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a15"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "orig",
+   "id": "m12",
+   "type": "jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a16"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m2",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m3",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m4",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m5",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m6",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a8"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m7",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a11"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m8",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a12"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m9",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a13"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m10",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a14"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m11",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a15"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "kaoji_p0025.mei",
+   "variant": "score",
+   "id": "m12",
+   "type": "score jp.mark.吐音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a16"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m9",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m10",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m11",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m12",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m13",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m14",
+   "type": "jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m15",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "orig",
+   "id": "m8",
+   "type": "jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a8"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m9",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m10",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m11",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m12",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m13",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m14",
+   "type": "score jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m15",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0075.mei",
+   "variant": "score",
+   "id": "m8",
+   "type": "score jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a8"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "id": "m7",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "id": "m8",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "id": "m9",
+   "type": "jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "id": "m10",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "id": "m11",
+   "type": "jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "orig",
+   "id": "m6",
+   "type": "jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "id": "m7",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "id": "m8",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "id": "m9",
+   "type": "score jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "id": "m10",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "id": "m11",
+   "type": "score jp.mark.T jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0078.mei",
+   "variant": "score",
+   "id": "m6",
+   "type": "score jp.mark.K jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0079.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.上历音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0079.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.上历音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "orig",
+   "id": "s2",
+   "type": "jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a1",
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "orig",
+   "id": "s3",
+   "type": "jp.scope.上滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a4",
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "orig",
+   "id": "s1",
+   "type": "jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a8",
+    "#a9"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "score",
+   "id": "s2",
+   "type": "score jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a1",
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "score",
+   "id": "s3",
+   "type": "score jp.scope.上滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a4",
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0081.mei",
+   "variant": "score",
+   "id": "s1",
+   "type": "score jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a8",
+    "#a9"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0083.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.赠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0083.mei",
+   "variant": "orig",
+   "id": "m2",
+   "type": "jp.mark.剁音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0083.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.赠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0083.mei",
+   "variant": "score",
+   "id": "m2",
+   "type": "score jp.mark.剁音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "orig",
+   "id": "m2",
+   "type": "jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "orig",
+   "id": "m3",
+   "type": "jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "orig",
+   "id": "m4",
+   "type": "jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "orig",
+   "id": "m5",
+   "type": "jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a9"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a2"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "score",
+   "id": "m2",
+   "type": "score jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a3"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "score",
+   "id": "m3",
+   "type": "score jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "score",
+   "id": "m4",
+   "type": "score jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0084.mei",
+   "variant": "score",
+   "id": "m5",
+   "type": "score jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a9"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0133.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.指揉音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0133.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.指揉音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0134.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.气震音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0134.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.气震音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0135.mei",
+   "variant": "orig",
+   "id": "s1",
+   "type": "jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a3",
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0135.mei",
+   "variant": "score",
+   "id": "s1",
+   "type": "score jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a3",
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0145.mei",
+   "variant": "orig",
+   "id": "b1",
+   "type": "jp.mark.循环换气 jp.gap.after jp.bar.before",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0145.mei",
+   "variant": "score",
+   "id": "b1",
+   "type": "score jp.mark.循环换气 jp.gap.after jp.bar.before",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "orig",
+   "id": "m6",
+   "type": "jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a10"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "orig",
+   "id": "m8",
+   "type": "jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "orig",
+   "id": "m9",
+   "type": "jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a9"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "score",
+   "id": "m6",
+   "type": "score jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a10"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "score",
+   "id": "m8",
+   "type": "score jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a7"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0176.mei",
+   "variant": "score",
+   "id": "m9",
+   "type": "score jp.mark.叠音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a9"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.上滑音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "m3",
+   "type": "jp.mark.mp jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "s5",
+   "type": "jp.scope.上滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a3",
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "s6",
+   "type": "jp.scope.上滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a12",
+    "#a19"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "s7",
+   "type": "jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a19",
+    "#a13"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "m4",
+   "type": "jp.mark.花舌 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a25"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "orig",
+   "id": "m5",
+   "type": "jp.mark.decresc jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a29"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.上滑音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "m3",
+   "type": "score jp.mark.mp jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "s5",
+   "type": "score jp.scope.上滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a3",
+    "#a4"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "s6",
+   "type": "score jp.scope.上滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a12",
+    "#a19"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "s7",
+   "type": "score jp.scope.下滑音",
+   "kind": "startid+endid",
+   "targets": [
+    "#a19",
+    "#a13"
+   ],
+   "svg_groups": 1,
+   "drawn": {
+    "polygon": 1,
+    "rect": 1
+   },
+   "shapes": [
+    [
+     "polygon",
+     "none",
+     null
+    ],
+    [
+     "rect",
+     "#FF0000",
+     "0.5"
+    ]
+   ],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "m4",
+   "type": "score jp.mark.花舌 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a25"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0178.mei",
+   "variant": "score",
+   "id": "m5",
+   "type": "score jp.mark.decresc jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a29"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "orig",
+   "id": "m1",
+   "type": "jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "orig",
+   "id": "m3",
+   "type": "jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "orig",
+   "id": "m5",
+   "type": "jp.mark.f jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "score",
+   "id": "m1",
+   "type": "score jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a5"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "score",
+   "id": "m3",
+   "type": "score jp.mark.打音 jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a6"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  },
+  {
+   "file": "madi_p0187.mei",
+   "variant": "score",
+   "id": "m5",
+   "type": "score jp.mark.f jp.target.single",
+   "kind": "plist",
+   "targets": [
+    "#a1"
+   ],
+   "svg_groups": 1,
+   "drawn": {},
+   "shapes": [],
+   "glyph_or_text": false
+  }
+ ]
+}

@@ -1,0 +1,797 @@
+{
+ "reference": {
+  "file": "encodings/gt30/dev10-07.w.json",
+  "sha256": "4de98c69cc146f0e1e24e76de49b0f8bc28dfc59725a1f413a7757a682b80aee"
+ },
+ "versions": {
+  "python": "3.11.13",
+  "music21": "10.5.0",
+  "musicdiff": "5.2"
+ },
+ "paper": {
+  "EER": "0/10",
+  "JNER": "5/(27+22)",
+  "OMR-NED": "32/40"
+ },
+ "controlled_example_check": {
+  "fields_different_from_reference": [
+   "boundaries",
+   "provenance",
+   "review",
+   "side"
+  ],
+  "problems": []
+ },
+ "predictions": [
+  {
+   "prediction": "recognizer output (Figure 1)",
+   "file": "encodings/fig1/dev10-07.renaissance.w.json",
+   "sha256": "098992c4e419f06030775f7caa4d3545d60a60d2e063f9fbd2ffc3907a0216ce",
+   "differences_from_reference": [
+    "inner barline | after note 2: missing",
+    "inner barline | after note 3: missing",
+    "inner barline | after note 5: missing",
+    "inner barline | after note 7: missing",
+    "inner barline | after note 9: missing",
+    "end_barline: | -> None",
+    "tonic: C -> None",
+    "meter: 2/4 -> None"
+   ],
+   "EER": [
+    0,
+    10
+   ],
+   "EER_SDI": [
+    0,
+    0,
+    0
+   ],
+   "JNER_core": {
+    "errors": 5,
+    "N_G": 27,
+    "N_P": 22,
+    "TP": 22,
+    "FP": 0,
+    "FN": 5
+   },
+   "groups": {
+    "digit": {
+     "N_G": 10,
+     "N_P": 10,
+     "TP": 10,
+     "FP": 0,
+     "FN": 0
+    },
+    "octave": {
+     "N_G": 10,
+     "N_P": 10,
+     "TP": 10,
+     "FP": 0,
+     "FN": 0
+    },
+    "accidental": {
+     "N_G": 0,
+     "N_P": 0,
+     "TP": 0,
+     "FP": 0,
+     "FN": 0
+    },
+    "rhythm": {
+     "N_G": 2,
+     "N_P": 2,
+     "TP": 2,
+     "FP": 0,
+     "FN": 0
+    },
+    "boundary": {
+     "N_G": 5,
+     "N_P": 0,
+     "TP": 0,
+     "FP": 0,
+     "FN": 5
+    }
+   },
+   "jner_errors": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a2|a3",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a3|a4",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a5|a6",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a7|a8",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a9|a10",
+     "pred": null,
+     "reason": "missing"
+    }
+   ],
+   "OMR_NED": {
+    "cost": 32,
+    "n_ref": 20,
+    "n_pred": 20
+   },
+   "musicdiff_ops": [
+    [
+     "insbar",
+     "",
+     "['[G5]2']",
+     2
+    ],
+    [
+     "insbar",
+     "",
+     "['[A5]4', '[A5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[G5]4', '[G5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[C5]4', '[C5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[D5]2']",
+     2
+    ],
+    [
+     "notedel",
+     "[D5]2",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[C5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[C5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[A5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[A5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]2",
+     "",
+     2
+    ]
+   ],
+   "paper_form": {
+    "EER": "0/10",
+    "JNER": "5/(27+22)",
+    "OMR-NED": "32/40"
+   },
+   "same_as_paper": true,
+   "recorded_comparison": [
+    {
+     "what": "EER",
+     "recomputed": [
+      0,
+      10
+     ],
+     "recorded": [
+      0,
+      10
+     ],
+     "same": true
+    },
+    {
+     "what": "EER S/D/I",
+     "recomputed": [
+      0,
+      0,
+      0
+     ],
+     "recorded": [
+      0,
+      0,
+      0
+     ],
+     "same": true
+    },
+    {
+     "what": "JNER errors, N_G + N_P",
+     "recomputed": [
+      5,
+      49
+     ],
+     "recorded": [
+      5,
+      49
+     ],
+     "same": true
+    },
+    {
+     "what": "N_G, N_P, TP, FP, FN",
+     "recomputed": [
+      27,
+      22,
+      22,
+      0,
+      5
+     ],
+     "recorded": [
+      27,
+      22,
+      22,
+      0,
+      5
+     ],
+     "same": true
+    },
+    {
+     "what": "groups",
+     "recomputed": {
+      "digit": [
+       10,
+       10,
+       10,
+       0,
+       0
+      ],
+      "octave": [
+       10,
+       10,
+       10,
+       0,
+       0
+      ],
+      "accidental": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "rhythm": [
+       2,
+       2,
+       2,
+       0,
+       0
+      ],
+      "boundary": [
+       5,
+       0,
+       0,
+       0,
+       5
+      ]
+     },
+     "recorded": {
+      "digit": [
+       10,
+       10,
+       10,
+       0,
+       0
+      ],
+      "octave": [
+       10,
+       10,
+       10,
+       0,
+       0
+      ],
+      "accidental": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "rhythm": [
+       2,
+       2,
+       2,
+       0,
+       0
+      ],
+      "boundary": [
+       5,
+       0,
+       0,
+       0,
+       5
+      ]
+     },
+     "same": true
+    },
+    {
+     "what": "OMR-NED cost, symbols",
+     "recomputed": [
+      32,
+      40
+     ],
+     "recorded": [
+      32,
+      40
+     ],
+     "same": true
+    },
+    {
+     "what": "missing boundaries",
+     "recomputed": [
+      "a2|a3",
+      "a3|a4",
+      "a5|a6",
+      "a7|a8",
+      "a9|a10"
+     ],
+     "recorded": [
+      "a2|a3",
+      "a3|a4",
+      "a5|a6",
+      "a7|a8",
+      "a9|a10"
+     ],
+     "same": true
+    }
+   ]
+  },
+  {
+   "prediction": "controlled example: reference without its inner barlines",
+   "file": "encodings/fig1/dev10-07.no-inner-barlines.w.json",
+   "sha256": "b5a3281b2758732402ec13d4b76d25171c35fe093c42eca9715885c72b3b1921",
+   "differences_from_reference": [
+    "inner barline | after note 2: missing",
+    "inner barline | after note 3: missing",
+    "inner barline | after note 5: missing",
+    "inner barline | after note 7: missing",
+    "inner barline | after note 9: missing"
+   ],
+   "EER": [
+    0,
+    10
+   ],
+   "EER_SDI": [
+    0,
+    0,
+    0
+   ],
+   "JNER_core": {
+    "errors": 5,
+    "N_G": 27,
+    "N_P": 22,
+    "TP": 22,
+    "FP": 0,
+    "FN": 5
+   },
+   "groups": {
+    "digit": {
+     "N_G": 10,
+     "N_P": 10,
+     "TP": 10,
+     "FP": 0,
+     "FN": 0
+    },
+    "octave": {
+     "N_G": 10,
+     "N_P": 10,
+     "TP": 10,
+     "FP": 0,
+     "FN": 0
+    },
+    "accidental": {
+     "N_G": 0,
+     "N_P": 0,
+     "TP": 0,
+     "FP": 0,
+     "FN": 0
+    },
+    "rhythm": {
+     "N_G": 2,
+     "N_P": 2,
+     "TP": 2,
+     "FP": 0,
+     "FN": 0
+    },
+    "boundary": {
+     "N_G": 5,
+     "N_P": 0,
+     "TP": 0,
+     "FP": 0,
+     "FN": 5
+    }
+   },
+   "jner_errors": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a2|a3",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a3|a4",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a5|a6",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a7|a8",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a9|a10",
+     "pred": null,
+     "reason": "missing"
+    }
+   ],
+   "OMR_NED": {
+    "cost": 32,
+    "n_ref": 20,
+    "n_pred": 20
+   },
+   "musicdiff_ops": [
+    [
+     "insbar",
+     "",
+     "['[G5]2']",
+     2
+    ],
+    [
+     "insbar",
+     "",
+     "['[A5]4', '[A5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[G5]4', '[G5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[C5]4', '[C5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[D5]2']",
+     2
+    ],
+    [
+     "notedel",
+     "[D5]2",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[C5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[C5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[A5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[A5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]2",
+     "",
+     2
+    ]
+   ],
+   "paper_form": {
+    "EER": "0/10",
+    "JNER": "5/(27+22)",
+    "OMR-NED": "32/40"
+   },
+   "same_as_paper": true
+  },
+  {
+   "prediction": "controlled example, also without end barline, 1= and meter (in memory)",
+   "file": null,
+   "sha256": null,
+   "differences_from_reference": [
+    "inner barline | after note 2: missing",
+    "inner barline | after note 3: missing",
+    "inner barline | after note 5: missing",
+    "inner barline | after note 7: missing",
+    "inner barline | after note 9: missing",
+    "end_barline: | -> None",
+    "tonic: C -> None",
+    "meter: 2/4 -> None"
+   ],
+   "EER": [
+    0,
+    10
+   ],
+   "EER_SDI": [
+    0,
+    0,
+    0
+   ],
+   "JNER_core": {
+    "errors": 5,
+    "N_G": 27,
+    "N_P": 22,
+    "TP": 22,
+    "FP": 0,
+    "FN": 5
+   },
+   "groups": {
+    "digit": {
+     "N_G": 10,
+     "N_P": 10,
+     "TP": 10,
+     "FP": 0,
+     "FN": 0
+    },
+    "octave": {
+     "N_G": 10,
+     "N_P": 10,
+     "TP": 10,
+     "FP": 0,
+     "FN": 0
+    },
+    "accidental": {
+     "N_G": 0,
+     "N_P": 0,
+     "TP": 0,
+     "FP": 0,
+     "FN": 0
+    },
+    "rhythm": {
+     "N_G": 2,
+     "N_P": 2,
+     "TP": 2,
+     "FP": 0,
+     "FN": 0
+    },
+    "boundary": {
+     "N_G": 5,
+     "N_P": 0,
+     "TP": 0,
+     "FP": 0,
+     "FN": 5
+    }
+   },
+   "jner_errors": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a2|a3",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a3|a4",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a5|a6",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a7|a8",
+     "pred": null,
+     "reason": "missing"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "value": "|",
+     "ref": "a9|a10",
+     "pred": null,
+     "reason": "missing"
+    }
+   ],
+   "OMR_NED": {
+    "cost": 32,
+    "n_ref": 20,
+    "n_pred": 20
+   },
+   "musicdiff_ops": [
+    [
+     "insbar",
+     "",
+     "['[G5]2']",
+     2
+    ],
+    [
+     "insbar",
+     "",
+     "['[A5]4', '[A5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[G5]4', '[G5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[C5]4', '[C5]4']",
+     4
+    ],
+    [
+     "insbar",
+     "",
+     "['[D5]2']",
+     2
+    ],
+    [
+     "notedel",
+     "[D5]2",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[C5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[C5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[A5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[A5]4",
+     "",
+     2
+    ],
+    [
+     "notedel",
+     "[G5]2",
+     "",
+     2
+    ]
+   ],
+   "paper_form": {
+    "EER": "0/10",
+    "JNER": "5/(27+22)",
+    "OMR-NED": "32/40"
+   },
+   "same_as_paper": true
+  }
+ ],
+ "failures": []
+}

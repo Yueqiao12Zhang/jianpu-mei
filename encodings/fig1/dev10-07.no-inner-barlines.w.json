@@ -1,0 +1,233 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "dev10-07",
+ "side": "prediction",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1",
+   "bbox": [
+    195.4,
+    74.8,
+    208.1,
+    97.7
+   ],
+   "src": "3'",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1",
+   "bbox": [
+    225.8,
+    74.8,
+    238.5,
+    97.7
+   ],
+   "src": "3'",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 14,
+   "dur": "2",
+   "bbox": [
+    267.5,
+    74.8,
+    280.2,
+    97.7
+   ],
+   "src": "2'",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1",
+   "bbox": [
+    339.6,
+    74.8,
+    352.2,
+    97.7
+   ],
+   "src": "1'",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1",
+   "bbox": [
+    369.9,
+    74.8,
+    382.6,
+    97.7
+   ],
+   "src": "1'",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 19,
+   "dur": "1",
+   "bbox": [
+    411.6,
+    74.8,
+    424.3,
+    97.7
+   ],
+   "src": "5'",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 19,
+   "dur": "1",
+   "bbox": [
+    442,
+    74.8,
+    454.7,
+    97.7
+   ],
+   "src": "5'",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 21,
+   "dur": "1",
+   "bbox": [
+    483.7,
+    74.8,
+    496.4,
+    97.7
+   ],
+   "src": "6'",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 21,
+   "dur": "1",
+   "bbox": [
+    514.1,
+    74.8,
+    526.7,
+    97.7
+   ],
+   "src": "6'",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 19,
+   "dur": "2",
+   "bbox": [
+    555.8,
+    74.8,
+    568.4,
+    97.7
+   ],
+   "src": "5'",
+   "note": ""
+  }
+ ],
+ "boundaries": [],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "C",
+ "meter": "2/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "constructed by hand (controlled example); not a recognizer output",
+  "derived_from": "encodings/gt30/dev10-07.w.json",
+  "change": "the five inner barlines removed (boundaries a2|a3, a3|a4, a5|a6, a7|a8, a9|a10); every other field, including the end barline, 1=C and 2/4, the note ids, boxes and source tokens, as in the reference; side set to prediction; review emptied",
+  "purpose": "to show that Figure 1's three scores follow from the missing inner barlines alone",
+  "constructed": "2026-12-14"
+ },
+ "review": {}
+}
