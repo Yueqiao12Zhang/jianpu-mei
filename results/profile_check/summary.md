@@ -37,15 +37,15 @@ Profile Schematron `schema/jp-mei-0.3.sch` sha256 `37c6da0ff47d1df141a65927bc9ae
 | P7 | `mei:measure` | 44 | 165 | 13 | 13 | 36 | 271 |
 | P8 | `mei:graceGrp` | 7 | 0 | 2 | 0 | 2 | 11 |
 | P8 | `mei:meiHead` | 15 | 30 | 7 | 4 | 36 | 92 |
-| P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', ...` | 19 | 0 | 22 | 2 | 0 | 43 |
+| P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', ...` | 21 | 0 | 22 | 2 | 0 | 45 |
 | P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.text.header']` | 4 | 0 | 1 | 0 | 0 | 5 |
-| P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']` | 47 | 0 | 6 | 0 | 22 | 75 |
+| P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']` | 46 | 0 | 6 | 0 | 22 | 74 |
 | P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.unknown']` | 0 | 0 | 2 | 1 | 0 | 3 |
 | P9 | `mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.gap.after']` | 1 | 0 | 1 | 0 | 1 | 3 |
 | P9 | `mei:annot[some $x in tokenize(normalize-space(@type), ' ') satisfie...` | 7 | 0 | 1 | 0 | 6 | 14 |
 | P9 | `mei:annot` | 0 | 0 | 0 | 0 | 0 | 0 |
 | P9 | `mei:breath` | 10 | 0 | 1 | 0 | 1 | 12 |
 | P10 | `mei:mordent` | 2 | 1 | 0 | 0 | 0 | 3 |
-| P11 | `*[@type]` | 255 | 458 | 69 | 33 | 107 | 922 |
-| P12 | `mei:note \| mei:rest \| mei:graceGrp \| mei:choice \| mei:trill \| mei:f...` | 250 | 515 | 60 | 41 | 111 | 977 |
+| P11 | `*[@type]` | 256 | 458 | 69 | 33 | 107 | 923 |
+| P12 | `mei:note \| mei:rest \| mei:graceGrp \| mei:choice \| mei:trill \| mei:f...` | 249 | 515 | 60 | 41 | 111 | 976 |
 | P13 | `mei:choice` | 0 | 0 | 4 | 1 | 0 | 5 |

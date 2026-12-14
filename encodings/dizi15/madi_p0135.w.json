@@ -26,15 +26,7 @@
   }
  ],
  "boundaries": [],
- "marks": [
-  {
-   "id": "m1",
-   "type": "装饰性滑音",
-   "target": "a1",
-   "src": "",
-   "note": ""
-  }
- ],
+ "marks": [],
  "start_barline": null,
  "end_barline": null,
  "tonic": null,

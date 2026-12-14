@@ -202,14 +202,14 @@ value with its source record. Every file passes all four validation layers with 
 
 | Set | Files | Values compared | Equal | Declared losses | Undeclared differences |
 |---|---:|---:|---:|---|---:|
-| dizi15 (15 checked dizi excerpts) | 15 | 2,588 | 2,378 | 210: 148 anchor and 6 grace-note boxes rounded to whole pixels; 56 `rel` values not written because the excerpt has no 1= header | 0 |
+| dizi15 (15 checked dizi excerpts) | 15 | 2,584 | 2,374 | 210: 148 anchor and 6 grace-note boxes rounded to whole pixels; 56 `rel` values not written because the excerpt has no 1= header | 0 |
 | gt30 (30 recognizer-test references) | 30 | 6,990 | 6,018 | 972: 457 boxes rounded; 515 `src` source tokens not carried | 0 |
 | fixtures (7 hand-authored) | 7 | 559 | 557 | 2: texts XML 1.0 cannot hold, refused with a warning | 0 |
 
-- In the dizi excerpts, all 17 non-empty anchor notes, the non-empty mark notes and 4 header texts read back equal;
-  51 marks (19 technique types), 23 scopes, 11 gap marks and 7 grace groups read back equal in every component. The
-  excerpts contain no `basis`, no `cert` other than `high` and no candidate set; those are covered by the 7
-  hand-authored fixtures, never counted with the excerpts.
+- In the dizi excerpts, all 16 non-empty anchor notes, 4 non-empty mark notes, 1 relation `basis` and 4 header texts
+  read back equal; 50 marks (18 technique types), 23 scopes, 11 gap marks and 7 grace groups read back equal in every
+  component. The excerpts contain no `cert` other than `high` and no candidate set; those, and more `basis` texts,
+  are covered by the 7 hand-authored fixtures, never counted with the excerpts.
 - The 30 references exercise only barlines `|`, `||`, `|.`, durations that are single Western values, and the mark
   types accent, tenuto, staccato, trill, fermata and prall. Null fields, unknown targets, other barline types,
   inexpressible durations, a missing tonic and colliding ids are covered by `tests/test_mei.py` only.

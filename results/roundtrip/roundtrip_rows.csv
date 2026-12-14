@@ -1355,7 +1355,7 @@ dizi,madi_p0083,anchor.rel,a1,7,null,"declared:rel not written (profile §3: no 
 dizi,madi_p0083,anchor.dur,a1,"""4""","""4""",equal
 dizi,madi_p0083,anchor.bbox,a1,"[630.6, 743.7, 669.6, 792.1]","[630, 743, 670, 793]",declared:bbox rounded outward to integer pixels
 dizi,madi_p0083,anchor.src,a1,"""""","""""",equal
-dizi,madi_p0083,anchor.note,a1,"""赠音标记应挂在后倚音上（标记不能挂倚音，表示法局限）""","""赠音标记应挂在后倚音上（标记不能挂倚音，表示法局限）""",equal
+dizi,madi_p0083,anchor.note,a1,"""""","""""",equal
 dizi,madi_p0083,anchor.id,a3,"""a3""","""a3""",equal
 dizi,madi_p0083,anchor.kind,a3,"""note""","""note""",equal
 dizi,madi_p0083,anchor.digit,a3,2,2,equal
@@ -1402,7 +1402,7 @@ dizi,madi_p0083,boundary,,"[[""a1"", ""a3"", ""|""]]","[[""a1"", ""a3"", ""|""]]
 dizi,madi_p0083,mark.type,m1,"""赠音""","""赠音""",equal
 dizi,madi_p0083,mark.target,m1,"""a1""","""a1""",equal
 dizi,madi_p0083,mark.src,m1,"""""","""""",equal
-dizi,madi_p0083,mark.note,m1,"""""","""""",equal
+dizi,madi_p0083,mark.note,m1,"""经笛子老师核对，2026-12-14：赠音的钩挂在最后一拍的延时线上，不是挂在后倚音上。延时线不能被指向，所以记在原音 5 上。""","""经笛子老师核对，2026-12-14：赠音的钩挂在最后一拍的延时线上，不是挂在后倚音上。延时线不能被指向，所以记在原音 5 上。""",equal
 dizi,madi_p0083,mark.type,m2,"""剁音""","""剁音""",equal
 dizi,madi_p0083,mark.target,m2,"""a3""","""a3""",equal
 dizi,madi_p0083,mark.src,m2,"""""","""""",equal
@@ -1637,7 +1637,7 @@ dizi,madi_p0134,boundary,,[],[],equal
 dizi,madi_p0134,mark.type,m1,"""气震音""","""气震音""",equal
 dizi,madi_p0134,mark.target,m1,"""a1""","""a1""",equal
 dizi,madi_p0134,mark.src,m1,"""""","""""",equal
-dizi,madi_p0134,mark.note,m1,"""""","""""",equal
+dizi,madi_p0134,mark.note,m1,"""经笛子老师核对，2026-12-14：是气震音；这里是教学示例，一般谱中不特意标注气震音。""","""经笛子老师核对，2026-12-14：是气震音；这里是教学示例，一般谱中不特意标注气震音。""",equal
 dizi,madi_p0134,case.header_text,,"""""",null,equal
 dizi,madi_p0135,score_id,,"""p0135""","""p0135""",equal
 dizi,madi_p0135,tonic,,null,null,equal
@@ -1665,12 +1665,8 @@ dizi,madi_p0135,anchor.bbox,a1,"[182, 2140.7, 210.1, 2185.7]","[182, 2140, 211, 
 dizi,madi_p0135,anchor.src,a1,"""""","""""",equal
 dizi,madi_p0135,anchor.note,a1,"""""","""""",equal
 dizi,madi_p0135,boundary,,[],[],equal
-dizi,madi_p0135,mark.type,m1,"""装饰性滑音""","""装饰性滑音""",equal
-dizi,madi_p0135,mark.target,m1,"""a1""","""a1""",equal
-dizi,madi_p0135,mark.src,m1,"""""","""""",equal
-dizi,madi_p0135,mark.note,m1,"""""","""""",equal
 dizi,madi_p0135,case.scope,s1,"[""下滑音"", ""a3"", ""a1"", ""high""]","[""下滑音"", ""a3"", ""a1"", ""high""]",equal
-dizi,madi_p0135,case.basis,s1,"""""",null,equal
+dizi,madi_p0135,case.basis,s1,"""经笛子老师核对，2026-12-14：音为 3–5–3，先上滑后下滑；属于倚音加滑音，不是单独的技法。书中这一节称“装饰性滑音”（高级篇 七(二)）。印刷为一条拱形滑音线，记为一条，类型按箭头方向记下滑音。""","""经笛子老师核对，2026-12-14：音为 3–5–3，先上滑后下滑；属于倚音加滑音，不是单独的技法。书中这一节称“装饰性滑音”（高级篇 七(二)）。印刷为一条拱形滑音线，记为一条，类型按箭头方向记下滑音。""",equal
 dizi,madi_p0135,case.grace,g1,"[""复倚音"", ""a1"", ""before"", ""high"", [{""id"": ""a3"", ""digit"": 3, ""octave_up"": 0, ""octave_down"": 0, ""accidental"": ""none"", ""underline"": 2}, {""id"": ""a2"", ""digit"": 5, ""octave_up"": 0, ""octave_down"": 0, ""accidental"": ""none"", ""underline"": 2}]]","[""复倚音"", ""a1"", ""before"", ""high"", [{""id"": ""a3"", ""digit"": 3, ""octave_up"": 0, ""octave_down"": 0, ""accidental"": ""none"", ""underline"": 2}, {""id"": ""a2"", ""digit"": 5, ""octave_up"": 0, ""octave_down"": 0, ""accidental"": ""none"", ""underline"": 2}]]",equal
 dizi,madi_p0135,case.grace.bbox,g1,"[[149.4, 2104.7, 167.4, 2131.7], [167.4, 2100.3, 184.3, 2132.8]]","[[149, 2104, 168, 2132], [167, 2100, 185, 2133]]",declared:grace bbox rounded outward to integer pixels
 dizi,madi_p0135,case.basis,g1,null,null,equal

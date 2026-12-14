@@ -1,11 +1,11 @@
 {
  "env": {
   "command": "python src/repro/profile_check.py",
-  "python": "3.12.4",
-  "java": "openjdk version \"21.0.1\" 2023-10-17",
+  "python": "3.11.13",
+  "java": "java version \"12.0.1\" 2019-04-16",
   "profile_schematron": {
    "engine": "Saxon-HE 9.9.1-8 + SchXslt 1.10.1 (xslt/2.0/pipeline-for-svrl.xsl), queryBinding xslt2",
-   "java": "openjdk version \"21.0.1\" 2023-10-17",
+   "java": "java version \"12.0.1\" 2019-04-16",
    "sch": "schema/jp-mei-0.3.sch",
    "sch_sha256": "37c6da0ff47d1df141a65927bc9ae2344c8896465cac87ab72054c790bb7c4d3",
    "compiled_from_sch_sha256": "37c6da0ff47d1df141a65927bc9ae2344c8896465cac87ab72054c790bb7c4d3",
@@ -26,7 +26,7 @@
   },
   "full_schematron": {
    "engine": "Saxon-HE 9.9.1-8 + SchXslt 1.10.1 (xslt/2.0/pipeline-for-svrl.xsl), queryBinding xslt2",
-   "java": "openjdk version \"21.0.1\" 2023-10-17",
+   "java": "java version \"12.0.1\" 2019-04-16",
    "rng_sha256": "24f0d6e53eebdaf6e85f91f38fccc479bf91a200e15177d5284070cafd3b29bc",
    "saxon_sha256": "504ad5c71b55a3fd04c5609419b5e51d51b419f26628b4b6254c38766487abdf",
    "schxslt_sha256": "4f4f21edab7b37f96ad59ae12a344d3510f1092ac46b6d81a4efa0120b73cb58",
@@ -174,8 +174,8 @@
   "dizi15": {
    "P1 | mei:note[not(ancestor::mei:graceGrp)] | mei:rest[not(ancestor::mei:graceGrp)]": 150,
    "P10 | mei:mordent": 2,
-   "P11 | *[@type]": 255,
-   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 250,
+   "P11 | *[@type]": 256,
+   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 249,
    "P2 | mei:graceGrp//mei:note": 8,
    "P3 | mei:note[@deg]": 153,
    "P3 | mei:rest": 5,
@@ -188,9 +188,9 @@
    "P8 | mei:meiHead": 15,
    "P9 | mei:annot[some $x in tokenize(normalize-space(@type), ' ') satisfies starts-with($x, 'jp.scope.')]": 7,
    "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.gap.after']": 1,
-   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']": 47,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']": 46,
    "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.text.header']": 4,
-   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis')]": 19,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis')]": 21,
    "P9 | mei:breath": 10
   },
   "gt30": {
@@ -532,7 +532,7 @@
   {
    "group": "dizi15",
    "file": "encodings/dizi15/madi_p0083.mei",
-   "sha256": "14d274c9c4427eb669c68f290609d03f7b4fd640314e17b367f59d757f957023",
+   "sha256": "bd0bfdf3fb4daf04ee5c11a0ae9eb266644efb08d5f1e3bb160f38c3be63cd70",
    "pass_all": true,
    "profile": "jp-mei/0.3",
    "anchor_notes": 2,
@@ -664,7 +664,7 @@
   {
    "group": "dizi15",
    "file": "encodings/dizi15/madi_p0134.mei",
-   "sha256": "8543ee4d7a19e1fd7d7d09f493ca445ebee3af3128e375adcc2f55e9903bd0c7",
+   "sha256": "f63c6bef78d4a1fbfd1e16338c67341470d32a2441abecbe7f6aafcefbcb644d",
    "pass_all": true,
    "profile": "jp-mei/0.3",
    "anchor_notes": 1,
@@ -708,7 +708,7 @@
   {
    "group": "dizi15",
    "file": "encodings/dizi15/madi_p0135.mei",
-   "sha256": "32c982a613774d5a0f2073098a63d1c825a0868a48def705569dcb671131fb93",
+   "sha256": "14dcbaf2faf10b4d0e7a367d3ccc85d8d9ae94459197e82406a3e825e425f0e5",
    "pass_all": true,
    "profile": "jp-mei/0.3",
    "anchor_notes": 1,

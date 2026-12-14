@@ -20,7 +20,6 @@ mark,剁音,1,madi/p0083,True,mark,True,False,False,none
 mark,指揉音,1,madi/p0133,False,,False,False,False,none
 mark,气震音,1,madi/p0134,False,,False,False,False,none
 mark,花舌,1,madi/p0178,True,mark,True,False,False,none
-mark,装饰性滑音,1,madi/p0135,False,,False,False,False,none
 mark,赠音,1,madi/p0083,False,,False,False,False,none
 scope,slur,13,kaoji/p0013 kaoji/p0025 madi/p0176 madi/p0178,True,scope,True,False,False,none
 scope,下滑音,4,madi/p0081 madi/p0135 madi/p0178,True,scope|mark,True,False,False,none

@@ -7,8 +7,8 @@
    "full_pass": 15,
    "full_errors": 0,
    "full_warnings": 0,
-   "compared": 2588,
-   "equal": 2378,
+   "compared": 2584,
+   "equal": 2374,
    "declared": {
     "bbox rounded outward to integer pixels": 148,
     "rel not written (profile §3: no 1= tonic, no single Western value, ...)": 56,
@@ -51,20 +51,20 @@
   "dizi_text": {
    "anchor note": {
     "items": 150,
-    "nonempty": 17,
-    "nonempty_equal": 17,
+    "nonempty": 16,
+    "nonempty_equal": 16,
     "nonempty_declared_refusal": 0
    },
    "mark note": {
-    "items": 51,
-    "nonempty": 2,
-    "nonempty_equal": 2,
+    "items": 50,
+    "nonempty": 4,
+    "nonempty_equal": 4,
     "nonempty_declared_refusal": 0
    },
    "relation basis": {
     "items": 41,
-    "nonempty": 0,
-    "nonempty_equal": 0,
+    "nonempty": 1,
+    "nonempty_equal": 1,
     "nonempty_declared_refusal": 0
    },
    "header text": {
@@ -77,7 +77,7 @@
   "dizi_uncertainty_present": {
    "relations_cert_not_high": 0,
    "candidate_attachments": 0,
-   "relations_with_basis": 0,
+   "relations_with_basis": 1,
    "marks_target_unknown": 0
   }
  },
@@ -89,8 +89,8 @@
    "full_pass": 15,
    "full_errors": 0,
    "full_warnings": 0,
-   "compared": 2588,
-   "equal": 2378,
+   "compared": 2584,
+   "equal": 2374,
    "declared": {
     "bbox rounded outward to integer pixels": 148,
     "rel not written (profile §3: no 1= tonic, no single Western value, ...)": 56,
@@ -243,26 +243,26 @@
      "DIFF": 0
     },
     "mark.note": {
-     "compared": 51,
-     "equal": 51,
+     "compared": 50,
+     "equal": 50,
      "declared": 0,
      "DIFF": 0
     },
     "mark.src": {
-     "compared": 51,
-     "equal": 51,
+     "compared": 50,
+     "equal": 50,
      "declared": 0,
      "DIFF": 0
     },
     "mark.target": {
-     "compared": 51,
-     "equal": 51,
+     "compared": 50,
+     "equal": 50,
      "declared": 0,
      "DIFF": 0
     },
     "mark.type": {
-     "compared": 51,
-     "equal": 51,
+     "compared": 50,
+     "equal": 50,
      "declared": 0,
      "DIFF": 0
     },
@@ -898,18 +898,9 @@
    "mark.target.equal": 1,
    "mark.note.compared": 1,
    "mark.note.equal": 1,
-   "note.nonempty": 0
+   "note.nonempty": 1
   },
   "花舌": {
-   "mark.type.compared": 1,
-   "mark.type.equal": 1,
-   "mark.target.compared": 1,
-   "mark.target.equal": 1,
-   "mark.note.compared": 1,
-   "mark.note.equal": 1,
-   "note.nonempty": 0
-  },
-  "装饰性滑音": {
    "mark.type.compared": 1,
    "mark.type.equal": 1,
    "mark.target.compared": 1,
@@ -925,7 +916,7 @@
    "mark.target.equal": 1,
    "mark.note.compared": 1,
    "mark.note.equal": 1,
-   "note.nonempty": 0
+   "note.nonempty": 1
   }
  },
  "dizi_relations_by_kind_type": {
@@ -1176,20 +1167,20 @@
   "dizi": {
    "anchor note": {
     "items": 150,
-    "nonempty": 17,
-    "nonempty_equal": 17,
+    "nonempty": 16,
+    "nonempty_equal": 16,
     "nonempty_declared_refusal": 0
    },
    "mark note": {
-    "items": 51,
-    "nonempty": 2,
-    "nonempty_equal": 2,
+    "items": 50,
+    "nonempty": 4,
+    "nonempty_equal": 4,
     "nonempty_declared_refusal": 0
    },
    "relation basis": {
     "items": 41,
-    "nonempty": 0,
-    "nonempty_equal": 0,
+    "nonempty": 1,
+    "nonempty_equal": 1,
     "nonempty_declared_refusal": 0
    },
    "header text": {
@@ -1255,7 +1246,7 @@
  "dizi_uncertainty_present": {
   "relations_cert_not_high": 0,
   "candidate_attachments": 0,
-  "relations_with_basis": 0,
+  "relations_with_basis": 1,
   "marks_target_unknown": 0
  }
 }

@@ -9,8 +9,6 @@ madi/p0133,mark_retarget,m1,fewer than two notes
 madi/p0133,mark_confuse,m1,no counterpart for 指揉音
 madi/p0134,mark_retarget,m1,fewer than two notes
 madi/p0134,mark_confuse,m1,no counterpart for 气震音
-madi/p0135,mark_retarget,m1,fewer than two notes
-madi/p0135,mark_confuse,m1,no counterpart for 装饰性滑音
 madi/p0135,scope_end_shift,s1,no anchor to move an endpoint to
 madi/p0135,grace_retarget,g1,no neighbouring note
 madi/p0145,gap_shift,b1,only one anchor

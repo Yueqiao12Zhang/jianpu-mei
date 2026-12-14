@@ -7,6 +7,12 @@ needs material this release does not contain (a recognizer's output); the file h
 
 Commands are run from the release folder after the installation steps in `README.md`; `PY=.venv/bin/python`.
 
+**Update of 2026-12-14.** The dizi sign readings were checked with a dizi teacher (a consultation). One record was
+removed (`madi_p0135`: the technique name 装饰性滑音, which has no printed sign; the teacher reads the figure as grace
+notes with a slide) and three notes were added (`madi_p0083`, `madi_p0134`, `madi_p0135`, each beginning
+"经笛子老师核对，2026-12-14"). The dizi numbers below are those of the updated paper: 92 → 91 annotations, 51 → 50
+single-note marks, 26 → 25 sign types, 55 → 54 `annot`, 248 → 247 controlled errors, 143 → 142 single-note errors.
+
 ## Figure 1 (What a Western Reduction Loses)
 
 | Paper | Number | Source | Status |
@@ -39,31 +45,32 @@ The counts are recomputed by `paper_numbers.py` from `summary.json`; the classif
 | Paper | Number | Source | Command | Status |
 |---|---|---|---|---|
 | "15 short excerpts" | 15 | `encodings/dizi15/*.w.json` | — | recomputed |
-| "92 technique annotations … 51 … 23 … 7 … 11" | marks on one note 51, spans 23, grace groups 7, between notes 11 | `encodings/dizi15/*.w.json` (marks) and `*.case.json` (relations); also `results/dizi_case/inventory_types.csv` | `$PY src/repro/case_study.py --out build/dizi_case` | recomputed |
-| "covers only 19 of our 26 sign types" | 26 distinct type names (上滑音 occurs both as a single-note mark and as a span), 19 of them in the examination book's legend | `results/dizi_case/inventory_types.csv` (`type`, `in_vocabulary`) | same | recomputed |
-| (supporting) | 20 of 27 (recording kind, type) pairs, as worded in `results/dizi_case/report.md` §3 | same | same | recomputed |
+| "91 technique annotations … 50 … 23 … 7 … 11" | marks on one note 50, spans 23, grace groups 7, between notes 11 | `encodings/dizi15/*.w.json` (marks) and `*.case.json` (relations); also `results/dizi_case/inventory_types.csv` | `$PY src/repro/case_study.py --out build/dizi_case` | recomputed |
+| "covers only 19 of our 25 sign types" | 25 distinct type names (上滑音 occurs both as a single-note mark and as a span), 19 of them in the examination book's legend | `results/dizi_case/inventory_types.csv` (`type`, `in_vocabulary`) | same | recomputed |
+| (supporting) | 20 of 26 (recording kind, type) pairs (27 before the update, as worded in `results/dizi_case/report.md` §3) | same | same | recomputed |
 | "37 annotations use MEI elements" | slur 13, breath 10, graceGrp 7, tie 3, mordent 2, trill 1, artic 1 | `encodings/dizi15/*.mei` | `$PY src/repro/paper_numbers.py` | recomputed |
-| "The other 55 … typed annot" | `annot` with `jp.mark.*` or `jp.scope.*` | same | same | recomputed |
+| "The other 54 … typed annot" | `annot` with `jp.mark.*` or `jp.scope.*` | same | same | recomputed |
 | Listing 1 | `madi_p0178`, printed page 168 (PDF page 178 − 10), 1=A, `a12` `a19` `a13` `s6` as shown | `encodings/dizi15/madi_p0178.mei` (lines 92–103) | — | recomputed |
 
 ## Why Encode Relations Explicitly?
 
 | Paper | Number | Source | Command | Status |
 |---|---|---|---|---|
-| "248 technique errors, one per excerpt copy" | 248 perturbations (the 15 digit controls excluded) | `results/dizi_case/perturbations.csv` | `$PY src/repro/case_study.py --out build/dizi_case` | recomputed |
-| "Note comparisons, converted or not, missed almost all" | JNER core and EER 0 of 248; OMR-NED after conversion 6 of 248 | same (`jner_core_edits`, `eer_edits`, `omr_ned_cost`) | same | recomputed |
-| "caught the 143 errors in single-note signs" | 51 deleted + 47 moved + 45 type confused, all charged by the note-by-note technique comparison (`jner_dizi_edits`) | same | same | recomputed |
+| "247 technique errors, one per excerpt copy" | 247 perturbations (the 15 digit controls excluded) | `results/dizi_case/perturbations.csv` | `$PY src/repro/case_study.py --out build/dizi_case` | recomputed |
+| "Note comparisons, converted or not, missed almost all" | JNER core and EER 0 of 247; OMR-NED after conversion 6 of 247 | same (`jner_core_edits`, `eer_edits`, `omr_ned_cost`) | same | recomputed |
+| "caught the 142 errors in single-note signs" | 50 deleted + 47 moved + 45 type confused, all charged by the note-by-note technique comparison (`jner_dizi_edits`) | same | same | recomputed |
 | "none of the 105 in spans, grace groups, and breaths" | 68 span + 16 grace + 21 gap perturbations, none charged | same | same | recomputed |
-| "caught all 248" | `joint_fp_fn` (type + target) or a relation count (`rel_*_fp_fn`) is non-zero for every one | same | same | recomputed |
+| "caught all 247" | `joint_fp_fn` (type + target) or a relation count (`rel_*_fp_fn`) is non-zero for every one | same | same | recomputed |
 
-`perturbations.csv` produced by this release is byte-identical to the file of the paper's run.
+`perturbations.csv` produced by this release is byte-identical to the file of the paper's run (line endings aside),
+and differs from the run before the update only by the row `madi/p0135,mark_drop,m1`.
 
 ## Do the Encodings Come Back Intact?
 
 | Paper | Number | Source | Command | Status |
 |---|---|---|---|---|
 | "the 15 exported excerpts … All passed" | 15/15 pass RNG, the subset and full MEI Schematron, 0 warnings | `results/roundtrip/summary.json` → `by_group.dizi` | `$PY src/repro/roundtrip_v03.py --out build/roundtrip` | recomputed |
-| "every value came back except two declared losses" | dizi15: 2,588 values, 2,378 equal, 210 declared (148 + 6 boxes rounded; 56 `rel` not written without 1=), 0 undeclared | same | same | recomputed |
+| "every value came back except two declared losses" | dizi15: 2,584 values, 2,374 equal, 210 declared (148 + 6 boxes rounded; 56 `rel` not written without 1=), 0 undeclared | same | same | recomputed |
 | "So did the 30 recognizer-test references" | 30/30 pass; 6,990 values, 0 undeclared; declared: 457 boxes and **515 `src` tokens** | `by_group.gt30` | same | recomputed; see note 1 |
 | "loaded all 45 files without a warning" | 15 + 30 files loaded, 0 with a log line (both option sets) | `results/verovio/summary.json` | `$PY src/repro/verovio_check.py --out build/verovio` | recomputed |
 | "Verovio 6.4.1" | 6.4.1-fbe8f46 | same (`verovio`) | same | recomputed |
@@ -75,9 +82,10 @@ The counts are recomputed by `paper_numbers.py` from `summary.json`; the classif
 
 | Paper | Number | Source | Status |
 |---|---|---|---|
-| "Three kinds of sign could not be recorded as printed" | breath vibrato along dashes (`madi_p0134`), a hairpin under one note (`madi_p0145`), a sign on a grace note (`madi_p0079`) | `results/dizi_case/report.md` §3, item 4 | documented |
-| "the 55 annotated techniques" | as above | `encodings/dizi15/*.mei` | recomputed |
+| "Some signs could not be recorded as printed. Three act along one held note's dashes … Another, a sign on a grace note" | breath vibrato along dashes (`madi_p0134`), a hairpin under one held note (`madi_p0145`), the after-note (赠音) hook on the last dash (`madi_p0083`, the teacher's reading in the note of mark `m1`); a sign on a grace note (`madi_p0079`) | `results/dizi_case/report.md` §3, item 4 (before the update, the 赠音 hook counted as a sign on a grace note); `encodings/dizi15/madi_p0083.w.json` | documented |
+| "the 54 annotated techniques" | as above | `encodings/dizi15/*.mei` | recomputed |
 | "six outputs", "15 dizi excerpts from two books" | as above | — | — |
+| "with sign readings checked by a dizi teacher" | the 27 sign readings of the earlier annotation version (printed form, reading, recorded note(s)), checked in a consultation on 2026-12-14; two readings revised (装饰性滑音, the 赠音 hook) | notes beginning "经笛子老师核对，2026-12-14" in `encodings/dizi15/madi_p0083`, `_p0134`, `_p0135` and four rows of `encodings/legend/dizi_marks.json` | documented |
 
 ## Profile Schematron (task A; for the planned revision of the text)
 

@@ -53,8 +53,8 @@
     1
    ],
    "drawn/in_file annot": [
-    55,
-    55
+    54,
+    54
    ],
    "drawn/in_file keySig": [
     16,
@@ -78,24 +78,24 @@
    ],
    "inventory same/compared": {
     "annot present": [
-     55,
-     55
+     54,
+     54
     ],
     "annot/@endid": [
      7,
      7
     ],
     "annot/@plist": [
-     48,
-     48
+     47,
+     47
     ],
     "annot/@startid": [
      7,
      7
     ],
     "annot/@type": [
-     55,
-     55
+     54,
+     54
     ],
     "artic present": [
      1,
@@ -210,8 +210,8 @@
      153
     ],
     "notesStmt/annot (texts, unknown targets)": [
-     8,
-     8
+     9,
+     9
     ],
     "projectDesc": [
      15,
@@ -368,20 +368,20 @@
      15
     ],
     "mark.note": [
-     51,
-     51
+     50,
+     50
     ],
     "mark.src": [
-     51,
-     51
+     50,
+     50
     ],
     "mark.target": [
-     51,
-     51
+     50,
+     50
     ],
     "mark.type": [
-     51,
-     51
+     50,
+     50
     ],
     "meter": [
      15,
@@ -1190,8 +1190,8 @@
     1
    ],
    "drawn/in_file annot": [
-    55,
-    55
+    54,
+    54
    ],
    "drawn/in_file keySig": [
     16,
@@ -1215,24 +1215,24 @@
    ],
    "inventory same/compared": {
     "annot present": [
-     55,
-     55
+     54,
+     54
     ],
     "annot/@endid": [
      7,
      7
     ],
     "annot/@plist": [
-     48,
-     48
+     47,
+     47
     ],
     "annot/@startid": [
      7,
      7
     ],
     "annot/@type": [
-     55,
-     55
+     54,
+     54
     ],
     "artic present": [
      1,
@@ -1347,8 +1347,8 @@
      153
     ],
     "notesStmt/annot (texts, unknown targets)": [
-     8,
-     8
+     9,
+     9
     ],
     "projectDesc": [
      15,
@@ -1505,20 +1505,20 @@
      15
     ],
     "mark.note": [
-     51,
-     51
+     50,
+     50
     ],
     "mark.src": [
-     51,
-     51
+     50,
+     50
     ],
     "mark.target": [
-     51,
-     51
+     50,
+     50
     ],
     "mark.type": [
-     51,
-     51
+     50,
+     50
     ],
     "meter": [
      15,

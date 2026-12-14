@@ -4,7 +4,7 @@
 
 | group | files | RNG pass | subset pass | full Schematron pass (0 err, 0 warn) | profile Schematron pass | compared values | equal | declared losses | undeclared DIFF |
 |---|---:|---:|---:|---:|---:|---:|---:|---|---:|
-| dizi | 15 | 15/15 | 15/15 | 15/15 | 15/15 | 2588 | 2378 | bbox rounded outward to integer pixels: 148; grace bbox rounded outward to integer pixels: 6; rel not written (profile §3: no 1= tonic, no single Western value, ...): 56 | 0 |
+| dizi | 15 | 15/15 | 15/15 | 15/15 | 15/15 | 2584 | 2374 | bbox rounded outward to integer pixels: 148; grace bbox rounded outward to integer pixels: 6; rel not written (profile §3: no 1= tonic, no single Western value, ...): 56 | 0 |
 | gt30 | 30 | 30/30 | 30/30 | 30/30 | 30/30 | 6990 | 6018 | bbox rounded outward to integer pixels: 457; src not carried: 515 | 0 |
 | fixtures | 7 | 7/7 | 7/7 | 7/7 | 7/7 | 559 | 557 | text XML 1.0 cannot hold, refused with a warning: 2 | 0 |
 
@@ -36,10 +36,10 @@
 | `case.header_text` | 15 | 15 | 0 | 0 |
 | `case.scope` | 23 | 23 | 0 | 0 |
 | `end_barline` | 15 | 15 | 0 | 0 |
-| `mark.note` | 51 | 51 | 0 | 0 |
-| `mark.src` | 51 | 51 | 0 | 0 |
-| `mark.target` | 51 | 51 | 0 | 0 |
-| `mark.type` | 51 | 51 | 0 | 0 |
+| `mark.note` | 50 | 50 | 0 | 0 |
+| `mark.src` | 50 | 50 | 0 | 0 |
+| `mark.target` | 50 | 50 | 0 | 0 |
+| `mark.type` | 50 | 50 | 0 | 0 |
 | `meter` | 15 | 15 | 0 | 0 |
 | `provenance` | 15 | 15 | 0 | 0 |
 | `review` | 15 | 15 | 0 | 0 |
@@ -53,12 +53,12 @@
 
 | text | items | non-empty | non-empty read back equal |
 |---|---:|---:|---:|
-| anchor note | 150 | 17 | 17/17 |
-| mark note | 51 | 2 | 2/2 |
-| relation basis | 41 | 0 | 0/0 |
+| anchor note | 150 | 16 | 16/16 |
+| mark note | 50 | 4 | 4/4 |
+| relation basis | 41 | 1 | 1/1 |
 | header text | 15 | 4 | 4/4 |
 
-D15 contains 0 relations with cert other than high, 0 candidate-target attachments, 0 relations with a basis and 0 marks with unknown target: those are tested on fixtures only (below).
+D15 contains 0 relations with cert other than high, 0 candidate-target attachments, 1 relations with a basis and 0 marks with unknown target: those are tested on fixtures only (below).
 
 ## D15 marks by technique type (W single-target marks)
 
@@ -79,10 +79,9 @@ D15 contains 0 relations with cert other than high, 0 candidate-target attachmen
 | 吐音 | 12 | 12 | 12 | 0 | 12 |
 | 打音 | 5 | 5 | 5 | 0 | 5 |
 | 指揉音 | 1 | 1 | 1 | 0 | 1 |
-| 气震音 | 1 | 1 | 1 | 0 | 1 |
+| 气震音 | 1 | 1 | 1 | 1 | 1 |
 | 花舌 | 1 | 1 | 1 | 0 | 1 |
-| 装饰性滑音 | 1 | 1 | 1 | 0 | 1 |
-| 赠音 | 1 | 1 | 1 | 0 | 1 |
+| 赠音 | 1 | 1 | 1 | 1 | 1 |
 
 ## D15 relations by kind and type (case record)
 

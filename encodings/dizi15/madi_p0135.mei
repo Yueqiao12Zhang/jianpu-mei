@@ -7,6 +7,9 @@
     <title>p0135</title>
    </titleStmt>
    <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.basis" plist="#s1">经笛子老师核对，2026-12-14：音为 3–5–3，先上滑后下滑；属于倚音加滑音，不是单独的技法。书中这一节称“装饰性滑音”（高级篇 七(二)）。印刷为一条拱形滑音线，记为一条，类型按箭头方向记下滑音。</annot>
+   </notesStmt>
   </fileDesc>
   <encodingDesc>
    <projectDesc>
@@ -42,7 +45,6 @@
          <note xml:id="a1" deg="3" dur="4" facs="#z-a1" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
         </layer>
        </staff>
-       <annot xml:id="m1" plist="#a1" type="jp.mark.装饰性滑音 jp.target.single" />
        <annot xml:id="s1" startid="#a3" endid="#a1" type="jp.scope.下滑音" />
       </measure>
      </section>

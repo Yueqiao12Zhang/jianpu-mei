@@ -25,9 +25,11 @@ checks the encodings, the encodings themselves, and the outputs behind every num
 
 ## Requirements
 
-- Python 3.11 or later (this release was run with Python 3.12.4; the paper's runs used 3.11.13);
+- Python 3.11 or later (this release was run with Python 3.12.4, and its update of 2026-12-14 with 3.11.13; the
+  paper's runs used 3.11.13);
 - `xmllint` (libxml2; run here with libxml 2.9.13);
-- Java 8 or later for the two Schematron layers (run here with OpenJDK 21.0.1; the paper's runs used Java 12.0.1);
+- Java 8 or later for the two Schematron layers (run here with OpenJDK 21.0.1, the update with Java 12.0.1; the
+  paper's runs used Java 12.0.1);
 - `curl`, `unzip`, and `shasum` or `sha256sum`, for `schema/fetch_tools.sh`.
 
 ## Install
@@ -68,7 +70,7 @@ Schematron `schema/jp-mei-0.3.sch`. `validate.py` without `--profile` runs layer
 ## Reproduce the paper's numbers
 
 ```sh
-$PY src/repro/case_study.py --out build/dizi_case    # 92 technique annotations, 19/26, the 248 controlled errors
+$PY src/repro/case_study.py --out build/dizi_case    # 91 technique annotations, 19/25, the 247 controlled errors
 $PY src/repro/verovio_check.py --out build/verovio   # Verovio 6.4.1: load, render, export, read back
 $PY src/repro/paper_numbers.py --build               # every number in the paper, checked (32/32)
 ```
@@ -77,10 +79,16 @@ $PY src/repro/paper_numbers.py --build               # every number in the paper
 number with its source. The numbers of Figure 1 and of the six real outputs are recorded results: the recognizer
 outputs they come from are not part of this release.
 
-## Results of this release (run 2026-12-13)
+## Results of this release (run 2026-12-13, rerun 2026-12-14)
 
 Every command above was run exactly as written, in a new virtual environment, on the files of this folder; their
 outputs are in `results/` (absolute paths removed).
+
+**Update of 2026-12-14.** After the dizi sign readings were checked with a dizi teacher, three dizi excerpts changed
+(one technique-name record removed, three notes added; `PAPER_NUMBERS.md`), and every command was run again in a new
+virtual environment. On that machine pip found no Verovio 6.4.1 package for Python 3.11 and could not build one, so
+`verovio_check.py` ran with the same Verovio build (6.4.1-fbe8f46) from another environment. The table gives the
+results of the rerun; the third column now compares them with the working repository's rerun after the check.
 
 | Command | Result | Compared with the paper's run |
 |---|---|---|
@@ -88,8 +96,8 @@ outputs are in `results/` (absolute paths removed).
 | `validate.py --self-test` | exit 0: layers 1–3 reject 8 broken copies as intended; 41 broken copies each rejected by layer 4 through their own rule only, 38 of them valid MEI (`results/self_test.txt`) | same lines as the working repository's run |
 | `encode.py --check` | 100 files written, 100 identical to `encodings/` (`results/encode_check.txt`) | — |
 | `profile_check.py` | 92/92 files pass all four layers, 0 errors, 0 warnings (`results/profile_check/summary.md`) | the working repository's run: 101/101 (the same 92 plus 9 duplicates of dizi excerpts written by the annotation tool) |
-| `roundtrip_v03.py` | dizi15 15/15, gt30 30/30, fixtures 7/7 pass all four layers; 0 undeclared differences (dizi15: 2,588 values, 210 declared losses; gt30: 6,990 values, 972 declared; fixtures: 559 values, 2 declared) (`results/roundtrip/`) | identical headline figures; the 10,137 compared rows differ only in the values of `provenance` and `review` (anonymized), with the same status |
-| `case_study.py` | 15 excerpts, 92 technique annotations, 248 perturbations (`results/dizi_case/`) | `perturbations.csv`, `inventory_types.csv`, `skipped.csv` byte-identical. `inventory_excerpts.csv` differs in one flag for 2 excerpts (their source records now store derived pitch, which the earlier run derived in memory; the counts are the same) and `mei_check.json` / `summary.md` in the losses of the earlier writer (jp-mei/0.1 did not carry note text; 0.3 does) |
+| `roundtrip_v03.py` | dizi15 15/15, gt30 30/30, fixtures 7/7 pass all four layers; 0 undeclared differences (dizi15: 2,584 values, 210 declared losses; gt30: 6,990 values, 972 declared; fixtures: 559 values, 2 declared) (`results/roundtrip/`) | identical headline figures; the 10,133 compared rows differ only in the values of `provenance` and `review` (anonymized), with the same status |
+| `case_study.py` | 15 excerpts, 91 technique annotations, 247 perturbations (`results/dizi_case/`) | `perturbations.csv`, `inventory_types.csv`, `inventory_excerpts.csv`, `skipped.csv`, `summary.md` and `mei_check.json` identical (line endings aside). `report.md` is the report of the first run (2026-11-27), with a note on what the update changed |
 | `verovio_check.py` | Verovio 6.4.1-fbe8f46: 52/52 files loaded without a log line, export read back with every value, in both option sets (`results/verovio/`) | every count in `summary.json` identical |
 | `paper_numbers.py` | 32/32 numbers agree (`results/paper_numbers.txt`) | — |
 
@@ -119,8 +127,9 @@ changes on every compile; compare the hash of `schema/jp-mei-0.3.sch`
   - The recognizer outputs behind Figure 1 and the six-output comparison, and the annotator's locked label files.
     Their recorded scores are in `results/fig1/` and `results/n1/`.
   - The MEI schema and the Schematron jars (downloaded by `schema/fetch_tools.sh`).
-- `encodings/*/` texts (`jp.text.note`, `jp.text.header`, `source.json`) are the annotator's notes as written, mostly
-  in Chinese; `projectDesc` in every MEI file names the profile document `docs/mei_profile.md`, which is
+- `encodings/*/` texts (`jp.text.note`, `jp.text.basis`, `jp.text.header`, `source.json`) are the annotator's notes as
+  written, mostly in Chinese; those that begin "经笛子老师核对，2026-12-14" record a dizi teacher's reading of the
+  sign; `projectDesc` in every MEI file names the profile document `docs/mei_profile.md`, which is
   `PROFILE.md` here.
 
 ## Licence

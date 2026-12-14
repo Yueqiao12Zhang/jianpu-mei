@@ -68,7 +68,7 @@ def main():
     check("N1 'the other ten'", "8 + 2", f"{sum(extra.values()) - dropped - rules} + {rules}",
           f + "; classes in results/n1/report.md §4")
 
-    # Dizi: 92 technique annotations in 15 excerpts (from the inputs themselves)
+    # Dizi: 91 technique annotations in 15 excerpts (from the inputs themselves)
     enc = ROOT / "encodings" / "dizi15"
     kinds = Counter()
     for w in sorted(enc.glob("*.w.json")):
@@ -78,14 +78,14 @@ def main():
             kinds.update(r["kind"] for r in json.load(open(c, encoding="utf-8"))["relations"])
     f = "encodings/dizi15/*.w.json, *.case.json"
     check("Dizi excerpts", "15", len(list(enc.glob("*.w.json"))), f)
-    check("Dizi 92 = one note + spans + grace groups + between notes", "92 = 51 + 23 + 7 + 11",
+    check("Dizi 91 = one note + spans + grace groups + between notes", "91 = 50 + 23 + 7 + 11",
           f"{sum(kinds.values())} = {kinds['mark']} + {kinds['scope']} + {kinds['grace']} + {kinds['gap']}", f)
     inv = list(csv.DictReader(open(src("dizi_case") / "inventory_types.csv", encoding="utf-8")))
     names = {r["type"] for r in inv}
     in_vocab = {r["type"] for r in inv if r["in_vocabulary"] == "True"}
     f = f"{src('dizi_case').relative_to(ROOT)}/inventory_types.csv"
-    check("Dizi: kaoji legend covers 19 of 26 sign types", "19/26", f"{len(in_vocab)}/{len(names)}", f)
-    check("(pairs, recording kind × type, as in the case-study report)", "20/27",
+    check("Dizi: kaoji legend covers 19 of 25 sign types", "19/25", f"{len(in_vocab)}/{len(names)}", f)
+    check("(pairs, recording kind × type, as in the case-study report)", "20/26",
           f"{sum(r['in_vocabulary'] == 'True' for r in inv)}/{len(inv)}", f)
     native, annot = Counter(), 0
     for m in sorted(enc.glob("*.mei")):
@@ -96,26 +96,26 @@ def main():
                 native[tag] += 1
             elif tag == "annot" and any(x.startswith(("jp.mark.", "jp.scope.")) for x in toks):
                 annot += 1
-    check("Dizi annotations as MEI elements / as annot", "37/55", f"{sum(native.values())}/{annot}",
+    check("Dizi annotations as MEI elements / as annot", "37/54", f"{sum(native.values())}/{annot}",
           "encodings/dizi15/*.mei (" + ", ".join(f"{k} {v}" for k, v in sorted(native.items())) + ")")
 
-    # 248 controlled technique errors
+    # 247 controlled technique errors
     pert = [r for r in csv.DictReader(open(src("dizi_case") / "perturbations.csv", encoding="utf-8"))
             if r["family"] != "core_digit"]
     f = f"{src('dizi_case').relative_to(ROOT)}/perturbations.csv"
     single = [r for r in pert if r["family"].startswith("mark_")]
     multi = [r for r in pert if not r["family"].startswith("mark_")]
-    check("Technique errors = single-note + spans/grace/breaths", "248 = 143 + 105",
+    check("Technique errors = single-note + spans/grace/breaths", "247 = 142 + 105",
           f"{len(pert)} = {len(single)} + {len(multi)}", f)
     seen = lambda r, k: float(r[k]) > 0  # noqa: E731
-    check("Note comparison (JNER core / EER) catches", "0 of 248",
+    check("Note comparison (JNER core / EER) catches", "0 of 247",
           f"{sum(seen(r, 'jner_core_edits') or seen(r, 'eer_edits') for r in pert)} of {len(pert)}", f)
-    check("Converted comparison (OMR-NED) catches ('almost all' missed)", "6 of 248",
+    check("Converted comparison (OMR-NED) catches ('almost all' missed)", "6 of 247",
           f"{sum(seen(r, 'omr_ned_cost') for r in pert)} of {len(pert)}", f)
-    check("Technique signs note by note: single-note / others caught", "143 / 0",
+    check("Technique signs note by note: single-note / others caught", "142 / 0",
           f"{sum(seen(r, 'jner_dizi_edits') for r in single)} / {sum(seen(r, 'jner_dizi_edits') for r in multi)}", f)
     rel = [k for k in pert[0] if k.startswith("rel_")]
-    check("Type + encoded target or endpoints catches", "248",
+    check("Type + encoded target or endpoints catches", "247",
           sum(seen(r, "joint_fp_fn") or any(seen(r, k) for k in rel) for r in pert), f)
 
     # Round trip

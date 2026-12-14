@@ -41,6 +41,13 @@ differences.
 The author's Chinese given name, the advisor's name and the author's GitHub user name were not available to
 the scan; the author searched the folder for them on 2026-12-13 and found 0 hits.
 
+**Rerun on 2026-12-14** after the update for the dizi teacher's check (`PAPER_NUMBERS.md`), over the same 237
+files, with the same categories: 0 hits in every category (the word for the advisor occurs only in this file's own
+description of the scan, twice). The text added by the update is three annotation notes, four vocabulary notes
+(each beginning "经笛子老师核对，2026-12-14"), the update notes in `README.md`, `PAPER_NUMBERS.md` and
+`results/dizi_case/report.md`, and regenerated results; it names no person or place. The three words above that
+the scan cannot know should be searched again by the author before the next push.
+
 ## Informational (not identifying, left as they are)
 
 - 33 references to internal decision numbers (a "D" and a number) and 6 to internal file names, in code comments, the

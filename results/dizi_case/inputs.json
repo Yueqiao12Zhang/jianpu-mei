@@ -25,7 +25,7 @@
    "madi_p0081.case.json": "421ac92af1749ef3ffc35743353c39cb337b2e8d8d70178148609ef40227bba4"
   },
   "madi/p0083": {
-   "madi_p0083.w.json": "ba3f44d9400975f736cadc769a235f62f2f8cbbb699e22503ebba158d13208d8",
+   "madi_p0083.w.json": "25d093a268d12b15a7f796e1e8bad6466b8e9d33a2a3c80210ec01d4df46b426",
    "madi_p0083.case.json": "cb27e4200b645dfaa1d04dadff79b5d18d6e254519f88478f530acf99fe970da"
   },
   "madi/p0084": {
@@ -37,12 +37,12 @@
    "madi_p0133.case.json": "a03c448773a941205376f70f593ca47e37550b7270fb43e3d5884cc343f28f4a"
   },
   "madi/p0134": {
-   "madi_p0134.w.json": "30e78a16b94858db040e8bf3540e0cfe36be69f248acae5bd7308dce8f9eef26",
+   "madi_p0134.w.json": "3b687da1afdee697a8db8ae0a9592ee3d56968ca2c068a092f69810ab7fbcfa8",
    "madi_p0134.case.json": "51216cee5fc34241f59be1d39db25be6ac825528a76f87cf8c7ef5c6dc6c9508"
   },
   "madi/p0135": {
-   "madi_p0135.w.json": "d7a5370602da6471bc5847e060fc416f6b1645baace438dd54b9c04bd1cbabd3",
-   "madi_p0135.case.json": "c2fd4b3ab85282370eb4bd5ad6642efa7ed9d056d7115adcb333cf6b5f88787a"
+   "madi_p0135.w.json": "c9062c1468146fa788118a7e2ddee9a8bc517826879f328de7fffff6e5962a64",
+   "madi_p0135.case.json": "db92b7ff308c36d99eb20f51ce473b5e6d6a6c93e9a163b78c7e4aef1f890419"
   },
   "madi/p0145": {
    "madi_p0145.w.json": "b89c5d3dc4f034c85d7936a35be274039838348ead79b1dcc02a97d364b5c7c0",
@@ -62,7 +62,7 @@
   }
  },
  "pending": [],
- "vocabulary": "7d402d4531e74d120d9ecf86bd1c1b9523d5a90136b29458d1ce68394cd791f6",
+ "vocabulary": "d31b3388f6807e4c306b64f062015020630835c9d79e062aa5fdedd44d6c0c27",
  "scorer": {
   "src/jianpu_eval/jner/scoring.py": "006ce7041e53272307999cdb2890ccf628003b032fe1460eeffab407c23b2e82",
   "src/jianpu_eval/jner/align.py": "bf572f65ab5dafb05cb7ed12f4573e5a5b76434ec1c75fced1191de6696521ce",
@@ -115,7 +115,6 @@
    "mark:指揉音",
    "mark:气震音",
    "mark:花舌",
-   "mark:装饰性滑音",
    "mark:赠音",
    "mark:飞指"
   ],

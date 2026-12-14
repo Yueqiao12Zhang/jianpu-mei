@@ -1,5 +1,15 @@
 # Dizi case study v01: report
 
+> **Update of 2026-12-14.** This report describes the run of 2026-11-27, before the dizi sign readings were
+> checked with a dizi teacher. The CSV and JSON files in this folder come from the rerun after that check, in which
+> one record is gone: the technique name 装饰性滑音 on the main note of `madi/p0135` (the teacher reads the figure as
+> grace notes with a slide; its printed parts, the grace group and the one arched slide line, stay recorded). So read
+> 92 → 91 technique objects, 51 → 50 marks on notes, 27 → 26 (kind, type) pairs (20 of them in the kaoji legend), and
+> 248 → 247 perturbations (51 → 50 marks deleted; the 143 mark errors become 142). Every other count, and every
+> statement about how the metrics respond, is unchanged. The teacher also placed the 赠音 hook of `madi/p0083` on the
+> last beat's dash, not on the after-grace note (§3, item 4), and the question of §3, item 5 is settled for
+> 装饰性滑音: its name, which has no printed sign of its own, is no longer recorded as a mark.
+
 - **Date:** 2026-11-27.
 - **Protocol:** `README.md`, written before the run.
 - **Numbers:** `out/summary.md`, `out/inventory_*.csv`, `out/perturbations.csv`, `out/mei_check.json` and
