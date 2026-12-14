@@ -1,0 +1,147 @@
+{
+ "what": "The six recognizer outputs of the paper's section \"Does the Printed View Locate Real Errors?\", as converted to the written view W, and the annotator's labels, locked before any automatic result was shown. src/repro/n1.py recomputes every number of that section from these files, the references in encodings/gt30/ and the release's scoring code.",
+ "protocol": {
+  "version": "1.0",
+  "sha256": "a195f2277f346292dfcb586719bfdc32f59906fe9f5fca6fbf87a274ff18711e",
+  "seed": 20261203,
+  "drawn_at": "2026-12-03T16:08:34",
+  "times": "local times of the annotation (UTC offset removed)",
+  "pool": "one written view per (recognizer, test line): test lines whose reference was checked, not used in an earlier audit, whose comparison results the annotator had not seen, run successfully and differing from the reference in at least one counted sign",
+  "draw": "two different lines per recognizer, uniformly at random, in the order dolce, Renaissance, OrpheusNet",
+  "annotation": "blind to every automatic result: for each output digit or rest, the reference note it transcribes or 'extra'; then every difference in the counted units (one per digit, octave dot, printed accidental, underline level, augmentation dot, dash, inner barline), with category, kind (missing, extra, wrong), reference and output location and count"
+ },
+ "scorer": {
+  "version": "jner-v0.1-f84cffdddac1",
+  "files_sha256": {
+   "src/jianpu_eval/jner/__init__.py": "26c047a492f4c47ca7092d17653fe69e408986348b6c6219a4413178bde3c0e6",
+   "src/jianpu_eval/jner/model.py": "d9b6b85187f87ad0ca541b2b103d1e8c3cad410bdf9f0c9a61d1ba03279ec33f",
+   "src/jianpu_eval/jner/align.py": "bf572f65ab5dafb05cb7ed12f4573e5a5b76434ec1c75fced1191de6696521ce",
+   "src/jianpu_eval/jner/scoring.py": "006ce7041e53272307999cdb2890ccf628003b032fe1460eeffab407c23b2e82",
+   "src/jianpu_eval/score.py": "11d3b68cf9e76e608ea344bc6c0ec2ba46c0d374a876ed7774787969d687e61a",
+   "src/jianpu_eval/events.py": "dae3ee049a0d0d3968aef333676df19da21b30a30b838de15952ffca8791a0af"
+  },
+  "scope": "core"
+ },
+ "sample": [
+  {
+   "id": "N1-01",
+   "system": "dolce",
+   "fragment": "test20-12",
+   "reference": "encodings/gt30/test20-12.w.json",
+   "output": "encodings/n1/N1-01.test20-12.dolce.w.json",
+   "labels": "encodings/n1/N1-01.labels.json",
+   "output_changed_for_release": "provenance rewritten (system name and counts kept; recognizer and conversion described in words); every other field as in the paper's run",
+   "output_sha256_paper_run": "c88945eb36086ae6916ec5fafc24d6bb2ee584566de7661f10224c48a4f4f878",
+   "labels_changed_for_release": "reviewer replaced by \"anonymous\" and the UTC offset removed from updated_at (local time); every other field as locked",
+   "labels_sha256_locked": "3d0729421b6597c1856633a2b65f9916db0b3ea4aa4a1751c64c0064723320ab",
+   "locked_at": "2026-12-03T16:25:18",
+   "frozen_core_counts": {
+    "N_G": 38,
+    "N_P": 37,
+    "TP": 36,
+    "FP": 1,
+    "FN": 2
+   }
+  },
+  {
+   "id": "N1-02",
+   "system": "dolce",
+   "fragment": "test20-17",
+   "reference": "encodings/gt30/test20-17.w.json",
+   "output": "encodings/n1/N1-02.test20-17.dolce.w.json",
+   "labels": "encodings/n1/N1-02.labels.json",
+   "output_changed_for_release": "provenance rewritten (system name and counts kept; recognizer and conversion described in words); every other field as in the paper's run",
+   "output_sha256_paper_run": "da1a9dbfcdcb1da5dbd02378a1440b43124078230979d7a0d13dd1a1aa8eb06b",
+   "labels_changed_for_release": "reviewer replaced by \"anonymous\" and the UTC offset removed from updated_at (local time); every other field as locked",
+   "labels_sha256_locked": "bad9fb77512108b071a78d86cb3162fed74fc9cfece2fd766f933d6f3fbc8f22",
+   "locked_at": "2026-12-03T16:27:53",
+   "frozen_core_counts": {
+    "N_G": 65,
+    "N_P": 59,
+    "TP": 59,
+    "FP": 0,
+    "FN": 6
+   }
+  },
+  {
+   "id": "N1-03",
+   "system": "renaissance-t0.70",
+   "fragment": "test20-06",
+   "reference": "encodings/gt30/test20-06.w.json",
+   "output": "encodings/n1/N1-03.test20-06.renaissance.w.json",
+   "labels": "encodings/n1/N1-03.labels.json",
+   "output_changed_for_release": "provenance rewritten (system name and counts kept; recognizer and conversion described in words); every other field as in the paper's run",
+   "output_sha256_paper_run": "1052543f72cb75f23302b685f901e85462878eb5ef33f1239d6a77ebc9407b81",
+   "labels_changed_for_release": "reviewer replaced by \"anonymous\" and the UTC offset removed from updated_at (local time); every other field as locked",
+   "labels_sha256_locked": "ed0fd26957bcbef9f6d24bb9c922ec906fa303a6a2d80da388e0ada0a1206cb9",
+   "locked_at": "2026-12-03T16:32:51",
+   "frozen_core_counts": {
+    "N_G": 40,
+    "N_P": 26,
+    "TP": 26,
+    "FP": 0,
+    "FN": 14
+   }
+  },
+  {
+   "id": "N1-04",
+   "system": "renaissance-t0.70",
+   "fragment": "test20-04",
+   "reference": "encodings/gt30/test20-04.w.json",
+   "output": "encodings/n1/N1-04.test20-04.renaissance.w.json",
+   "labels": "encodings/n1/N1-04.labels.json",
+   "output_changed_for_release": "provenance rewritten (system name and counts kept; recognizer and conversion described in words); every other field as in the paper's run",
+   "output_sha256_paper_run": "6cd6f26aceb8d79671bc901bc91b586d99092e6eb849a76db3a1f4cd086aa2f0",
+   "labels_changed_for_release": "reviewer replaced by \"anonymous\" and the UTC offset removed from updated_at (local time); every other field as locked",
+   "labels_sha256_locked": "c6ed6788323454bd005be329d2b617397364d2acbd3aa25582b6557c43d3cc3b",
+   "locked_at": "2026-12-03T16:35:39",
+   "frozen_core_counts": {
+    "N_G": 64,
+    "N_P": 54,
+    "TP": 54,
+    "FP": 0,
+    "FN": 10
+   }
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "fragment": "test20-16",
+   "reference": "encodings/gt30/test20-16.w.json",
+   "output": "encodings/n1/N1-05.test20-16.orpheusnet.w.json",
+   "labels": "encodings/n1/N1-05.labels.json",
+   "output_changed_for_release": "provenance rewritten (system name and counts kept; recognizer and conversion described in words); every other field as in the paper's run",
+   "output_sha256_paper_run": "a87130067119cb94e4a6caa5023d69a8095e68201b89124a2dcbd91bc14781e2",
+   "labels_changed_for_release": "reviewer replaced by \"anonymous\" and the UTC offset removed from updated_at (local time); every other field as locked",
+   "labels_sha256_locked": "3e4775baba5de0dcc92c06ef55bddc94b096c8e44b4f4512e18694f599e7979c",
+   "locked_at": "2026-12-03T16:39:04",
+   "frozen_core_counts": {
+    "N_G": 42,
+    "N_P": 15,
+    "TP": 8,
+    "FP": 7,
+    "FN": 34
+   }
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "fragment": "test20-11",
+   "reference": "encodings/gt30/test20-11.w.json",
+   "output": "encodings/n1/N1-06.test20-11.orpheusnet.w.json",
+   "labels": "encodings/n1/N1-06.labels.json",
+   "output_changed_for_release": "provenance rewritten (system name and counts kept; recognizer and conversion described in words); every other field as in the paper's run",
+   "output_sha256_paper_run": "d52b345da5a095a0a97ed8c9a3305aa5da46ed974f431fc0907572bf84b3d093",
+   "labels_changed_for_release": "reviewer replaced by \"anonymous\" and the UTC offset removed from updated_at (local time); every other field as locked",
+   "labels_sha256_locked": "8a10d81e2cba6783d83481145204d0e53d5cdcfdff483439c3c966473a6a273a",
+   "locked_at": "2026-12-03T16:41:55",
+   "frozen_core_counts": {
+    "N_G": 56,
+    "N_P": 15,
+    "TP": 14,
+    "FP": 1,
+    "FN": 42
+   }
+  }
+ ]
+}

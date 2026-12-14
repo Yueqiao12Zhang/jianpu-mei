@@ -1,0 +1,143 @@
+{
+ "map": {
+  "p1": "extra",
+  "p2": "a1",
+  "p3": "a2"
+ },
+ "ambiguous": {},
+ "diffs": [
+  {
+   "category": "digit",
+   "kind": "extra",
+   "ref": "",
+   "pred": "p1",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a3",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a4",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a5",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a6",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a7",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a8",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a9",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a10",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a11",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a1|a2",
+   "pred": "p2|p3",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a2|a3",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a9|a10",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a10|a11",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  }
+ ],
+ "notes": "",
+ "unannotatable": false,
+ "unannotatable_reason": "",
+ "id": "N1-05",
+ "reviewer": "anonymous",
+ "updated_at": "2026-12-03T16:39:04",
+ "protocol_sha256": "a195f2277f346292dfcb586719bfdc32f59906fe9f5fca6fbf87a274ff18711e"
+}

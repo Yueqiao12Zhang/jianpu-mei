@@ -1,0 +1,52 @@
+{
+ "map": {
+  "p1": "a1",
+  "p2": "a2",
+  "p3": "a3",
+  "p4": "a4",
+  "p5": "a5",
+  "p6": "a6",
+  "p7": "a7",
+  "p8": "a8",
+  "p9": "a9",
+  "p10": "a10",
+  "p11": "a11",
+  "p12": "a12",
+  "p13": "a13",
+  "p14": "a14",
+  "p15": "a15",
+  "p16": "a16",
+  "p17": "a17",
+  "p18": "a18",
+  "p19": "a19",
+  "p20": "extra"
+ },
+ "ambiguous": {},
+ "diffs": [
+  {
+   "category": "digit",
+   "kind": "extra",
+   "ref": "a19",
+   "pred": "p20",
+   "count": 1,
+   "uncertain": false,
+   "note": "休止符语义规则问题"
+  },
+  {
+   "category": "octave_down",
+   "kind": "missing",
+   "ref": "a1",
+   "pred": "p1",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  }
+ ],
+ "notes": "",
+ "unannotatable": false,
+ "unannotatable_reason": "",
+ "id": "N1-01",
+ "reviewer": "anonymous",
+ "updated_at": "2026-12-03T16:25:18",
+ "protocol_sha256": "a195f2277f346292dfcb586719bfdc32f59906fe9f5fca6fbf87a274ff18711e"
+}

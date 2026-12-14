@@ -3,7 +3,8 @@
     python src/repro/paper_numbers.py            # reads results/ and encodings/; exit 1 if any number differs
     python src/repro/paper_numbers.py --build    # the same, but reads the freshly reproduced build/ outputs
                                                  # (build/roundtrip, build/profile_check, build/dizi_case,
-                                                 # build/verovio, build/fig1, build/verovio_annot_score)
+                                                 # build/verovio, build/fig1, build/verovio_annot_score,
+                                                 # build/n1)
                                                  # where they exist
 
 PAPER_NUMBERS.md says where each number comes from and which command reproduces it.
@@ -74,9 +75,12 @@ def main():
           "0/10, 5/(27+22), 32/40", ", ".join(ctl["paper_form"][k] for k in ("EER", "JNER", "OMR-NED")),
           f"{src('fig1').relative_to(ROOT)}/fig1.json")
 
-    # N1: six real outputs against the annotator's locked labels
-    n1 = json.load(open(RES / "n1/summary.json", encoding="utf-8"))
-    f = "results/n1/summary.json"
+    # N1: the six recognizer outputs against the annotator's locked labels, recomputed by src/repro/n1.py from
+    # encodings/n1/ and encodings/gt30/ (n1.json: the recomputed summary, its comparison with the recorded
+    # results/n1/summary.json, and the disagreements counted by the classes of encodings/n1/readings.json)
+    r1 = json.load(open(src("n1") / "n1.json", encoding="utf-8"))
+    n1 = r1["summary"]
+    f = f"{src('n1').relative_to(ROOT)}/n1.json"
     p = n1["totals"]["alignment_pairs"]
     check("N1 note correspondence", "81/83", f"{p['TP']}/{p['TP'] + p['FN']}", f)
     tk = n1["totals"]["tokens_end_to_end"]["all"]
@@ -84,17 +88,18 @@ def main():
     check("N1 further reports (JNER only)", "57", tk["FP"], f)
     ca = n1["totals"]["category_accuracy"]
     check("N1 'the kind of every shared error'", "61/61", f"{ca['same_category']}/{ca['location_matched_tokens']}", f)
-    extra = Counter()
-    for s in n1["samples"]:
-        for r in s["token_rows"]:
-            if r["jner"] > r["human"]:
-                reason = next(iter(r.get("jner_reason") or {"?": 0}))
-                extra[(s["id"], r["side"], r["category"], reason)] += r["jner"] - r["human"]
-    dropped = sum(v for (i, side, c, why), v in extra.items() if why == "anchor_missing")
-    rules = extra[("N1-01", "FN", "dash", "missing")] + extra[("N1-01", "FP", "digit", "anchor_extra")]
-    check("N1 units of dropped notes", "47", dropped, f + " (token_rows, reason anchor_missing)")
-    check("N1 'the other ten'", "8 + 2", f"{sum(extra.values()) - dropped - rules} + {rules}",
-          f + "; classes in results/n1/report.md §4")
+    g1 = r1["groups"]
+    check("N1 units of dropped notes (granularity)", "47", g1["granularity"]["comparison_only"],
+          f + " (classes of encodings/n1/readings.json)")
+    check("N1 'the other ten': omissions or slips + declared rules", "8 + 2",
+          f"{g1['annotator omission or slip']['comparison_only']} + {g1['declared counting rule']['comparison_only']}",
+          f + " (classes of encodings/n1/readings.json)")
+    rc = r1["recorded_comparison"]
+    same = (not rc["differing_paths"] and rc["summary_md_identical"]
+            and all(h["same"] for h in rc["label_hashes_of_the_locked_files"]))
+    check("N1: n1.py checks; recomputed summary equals the recorded one", "passed; equal",
+          f"{'passed' if not r1['failures'] else 'FAILED'}; {'equal' if same else 'differ'}",
+          f + " vs results/n1/summary.json")
 
     # Dizi: 91 technique annotations in 15 excerpts (from the inputs themselves)
     enc = ROOT / "encodings" / "dizi15"

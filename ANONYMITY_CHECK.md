@@ -17,6 +17,9 @@ the author holds the list.
 | one code comment (`src/jianpu_eval/jner/adapters.py`) | a local folder name removed |
 | program outputs in `results/` | the absolute path of the folder removed |
 | `encodings/fig1/dev10-07.renaissance.w.json` (2026-12-14) | `provenance` rewritten: system name and counts kept, the recognizer and the conversion described in words (the working file held no path or name) |
+| `encodings/n1/*.w.json` (2026-12-14) | the same for the six outputs of the six-output check (the working files held no path or name) |
+| `encodings/n1/*.labels.json` (2026-12-14) | `reviewer` (the annotator's given name) replaced by `"anonymous"`; the UTC offset removed from `updated_at`, which keeps the local time (an offset would hint at a location; the release held none before) |
+| `encodings/n1/manifest.json` (2026-12-14) | written for the release: relative paths only; times without UTC offset; the recognizers named as in the paper's text, without the GitHub user names of their repositories |
 
 After the change every MEI file was written again from the anonymized source records, validated in all four layers
 and read back against those records (`README.md`, "Results of this release"): 92/92 valid, 0 undeclared
@@ -56,6 +59,17 @@ changes to `README.md`, `PAPER_NUMBERS.md`, `paper_numbers.py` and `.gitignore`)
 every category. The whole folder: 0 hits in every category apart from this file's own description of the scan (the
 word for the advisor). `.gitignore` now excludes `.DS_Store` files. The three words the scan cannot know should again
 be searched by the author before the next push.
+
+**Third rerun on 2026-12-14**, after adding the six-output check (`encodings/n1/`: six outputs, six label files,
+`manifest.json`, `readings.json`; `src/repro/n1.py`; six new files in `results/n1/`; changes to `README.md`,
+`PAPER_NUMBERS.md`, `paper_numbers.py`, `results/paper_numbers.txt` and `results/n1/report.md`): over the 266 files git
+will see (245 + 21 new), same categories, case-insensitive, contents and file names. The 28 new or changed files: 0
+hits in every category. The whole folder: 0 hits in every category apart from this file's own description of the
+scan (the word for the advisor). This time the author's GitHub user name (from the working repository's remote) was
+in the scan as well: 0 hits. The label files' only free text is two notes in Chinese (休止符语义规则问题, 整音多余),
+which name no one; the annotator's given name, in their `reviewer` field, was replaced (table above). No timestamp in
+the folder carries a UTC offset. The author's Chinese given name and the advisor's name should again be searched by
+the author before the next push.
 
 ## Informational (not identifying, left as they are)
 

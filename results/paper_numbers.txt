@@ -4,12 +4,13 @@ ok       Fig. 1 OMR-NED                                                         
 ok       Fig. 1: 27 = digits + octave dots + dashes + inner barlines                                 paper 27 = 10 + 10 + 2 + 5               here 27 = 10 + 10 + 2 + 5               [results/fig1/fig1.json (recognizer output, recomputed)]
 ok       Fig. 1: recomputed scores equal the recorded ones                                           paper all equal                          here all equal                          [results/fig1/fig1.json vs results/fig1/T04_metrics.json]
 ok       Fig. 1 controlled example (reference without its 5 inner barlines): EER, JNER, OMR-NED      paper 0/10, 5/(27+22), 32/40             here 0/10, 5/(27+22), 32/40             [results/fig1/fig1.json]
-ok       N1 note correspondence                                                                      paper 81/83                              here 81/83                              [results/n1/summary.json]
-ok       N1 annotator's errors found                                                                 paper 60/62                              here 60/62                              [results/n1/summary.json]
-ok       N1 further reports (JNER only)                                                              paper 57                                 here 57                                 [results/n1/summary.json]
-ok       N1 'the kind of every shared error'                                                         paper 61/61                              here 61/61                              [results/n1/summary.json]
-ok       N1 units of dropped notes                                                                   paper 47                                 here 47                                 [results/n1/summary.json (token_rows, reason anchor_missing)]
-ok       N1 'the other ten'                                                                          paper 8 + 2                              here 8 + 2                              [results/n1/summary.json; classes in results/n1/report.md §4]
+ok       N1 note correspondence                                                                      paper 81/83                              here 81/83                              [results/n1/n1.json]
+ok       N1 annotator's errors found                                                                 paper 60/62                              here 60/62                              [results/n1/n1.json]
+ok       N1 further reports (JNER only)                                                              paper 57                                 here 57                                 [results/n1/n1.json]
+ok       N1 'the kind of every shared error'                                                         paper 61/61                              here 61/61                              [results/n1/n1.json]
+ok       N1 units of dropped notes (granularity)                                                     paper 47                                 here 47                                 [results/n1/n1.json (classes of encodings/n1/readings.json)]
+ok       N1 'the other ten': omissions or slips + declared rules                                     paper 8 + 2                              here 8 + 2                              [results/n1/n1.json (classes of encodings/n1/readings.json)]
+ok       N1: n1.py checks; recomputed summary equals the recorded one                                paper passed; equal                      here passed; equal                      [results/n1/n1.json vs results/n1/summary.json]
 ok       Dizi excerpts                                                                               paper 15                                 here 15                                 [encodings/dizi15/*.w.json, *.case.json]
 ok       Dizi 91 = one note + spans + grace groups + between notes                                   paper 91 = 50 + 23 + 7 + 11              here 91 = 50 + 23 + 7 + 11              [encodings/dizi15/*.w.json, *.case.json]
 ok       Dizi: kaoji legend covers 19 of 25 sign types                                               paper 19/25                              here 19/25                              [results/dizi_case/inventory_types.csv]
@@ -35,4 +36,4 @@ ok       Verovio, annots typed score: spans drawn as a box; single-note annots d
 ok       Profile Schematron: files passing all four layers                                           paper 92/92                              here 92/92                              [results/profile_check/results.json]
 ok       Profile Schematron: errors + warnings                                                       paper 0                                  here 0                                  [results/profile_check/results.json]
 
-36/36 numbers agree
+37/37 numbers agree

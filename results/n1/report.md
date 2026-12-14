@@ -77,6 +77,11 @@ Checked against the GT, the page image and the outputs after the reveal.
 | 5 | rest re-spelling (declared rule) | N1-01 a19 | 1 | 0 | dolce writes `0 –` as `0 0`. The annotator counted one extra rest ("休止符语义规则问题"); v0.1 counts the extra digit and the lost dash (2 units, equal weights). The known T03/A7 issue; a v0.2 question. |
 | 6 | which identical rest is extra (tie-break) | N1-01 p18 vs p20 | 1 | 1 | The output ends `0 0 0` for `0 0–`: three optimal main-cost paths; the §5.2 index-offset criterion names p18, the annotator p20. Same counts either way; also the 2 correspondence FP/FN. Same behaviour as N2 scenario S3. |
 
+*Note for the release (2026-12-14).* Class 2 above is imprecise: a2, the reference rest paired with p3, has three
+dashes, not none, and p3 has nine; the six extra dashes are those beyond a2's three. The count, six, is unchanged.
+Every disagreement, one unit per row with its reading, is in `disagreements.md` and `disagreements.csv`, written by
+`src/repro/n1.py` from `encodings/n1/readings.json`.
+
 Classes 1–4 (55 JNER-only, 1 annotator-only) are units the declared counting rules prescribe; the disagreement is
 on the annotator's side. Classes 5–6 (2 JNER-only, 1 annotator-only, 2 pairs) are declared v0.1 rules. **No
 implementation error was found.**

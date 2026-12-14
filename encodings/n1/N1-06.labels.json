@@ -1,0 +1,173 @@
+{
+ "map": {
+  "p1": "extra",
+  "p2": "a1",
+  "p3": "a2",
+  "p4": "a3",
+  "p5": "a4",
+  "p6": "a14"
+ },
+ "ambiguous": {},
+ "diffs": [
+  {
+   "category": "digit",
+   "kind": "extra",
+   "ref": "",
+   "pred": "p1",
+   "count": 1,
+   "uncertain": false,
+   "note": "整音多余"
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a5",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a6",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a7",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a8",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a9",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a10",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a11",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a12",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a13",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a15",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a16",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "digit",
+   "kind": "missing",
+   "ref": "a17",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a1|a2",
+   "pred": "p2|p3",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a2|a3",
+   "pred": "p3|p4",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a3|a4",
+   "pred": "p4|p5",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a10|a11",
+   "pred": "",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  }
+ ],
+ "notes": "",
+ "unannotatable": false,
+ "unannotatable_reason": "",
+ "id": "N1-06",
+ "reviewer": "anonymous",
+ "updated_at": "2026-12-03T16:41:55",
+ "protocol_sha256": "a195f2277f346292dfcb586719bfdc32f59906fe9f5fca6fbf87a274ff18711e"
+}

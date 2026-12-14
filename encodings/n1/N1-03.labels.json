@@ -1,0 +1,159 @@
+{
+ "map": {
+  "p1": "a1",
+  "p2": "a2",
+  "p3": "a3",
+  "p4": "a4",
+  "p5": "a5",
+  "p6": "a6",
+  "p7": "a7",
+  "p8": "a8",
+  "p9": "a9",
+  "p10": "a10",
+  "p11": "a11",
+  "p12": "a12",
+  "p13": "a13",
+  "p14": "a14",
+  "p15": "a15",
+  "p16": "a16",
+  "p17": "a17",
+  "p18": "a18",
+  "p19": "a19"
+ },
+ "ambiguous": {},
+ "diffs": [
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a2|a3",
+   "pred": "p2|p3",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a4|a5",
+   "pred": "p4|p5",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a5|a6",
+   "pred": "p5|p6",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a6|a7",
+   "pred": "p6|p7",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a7|a8",
+   "pred": "p7|p8",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a8|a9",
+   "pred": "p8|p9",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a9|a10",
+   "pred": "p9|p10",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a11|a12",
+   "pred": "p11|p12",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a13|a14",
+   "pred": "p13|p14",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a15|a16",
+   "pred": "p15|p16",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "barline",
+   "kind": "missing",
+   "ref": "a17|a18",
+   "pred": "p17|p18",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "accidental",
+   "kind": "missing",
+   "ref": "a4",
+   "pred": "p4",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "accidental",
+   "kind": "missing",
+   "ref": "a9",
+   "pred": "p9",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  },
+  {
+   "category": "accidental",
+   "kind": "missing",
+   "ref": "a11",
+   "pred": "p11",
+   "count": 1,
+   "uncertain": false,
+   "note": ""
+  }
+ ],
+ "notes": "",
+ "unannotatable": false,
+ "unannotatable_reason": "",
+ "id": "N1-03",
+ "reviewer": "anonymous",
+ "updated_at": "2026-12-03T16:32:51",
+ "protocol_sha256": "a195f2277f346292dfcb586719bfdc32f59906fe9f5fca6fbf87a274ff18711e"
+}

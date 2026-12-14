@@ -2,8 +2,9 @@
 
 `python src/repro/paper_numbers.py` checks each number below against the files of this release and exits 1 if one
 differs (`results/paper_numbers.txt` is its output; `--build` makes it read freshly reproduced outputs in `build/`).
-"Recomputed" means a command in this release produces the number from released inputs. "Recorded" means the number
-needs material this release does not contain (a recognizer's output); the file holds the recorded result.
+"Recomputed" means a command in this release produces the number from released inputs. "Recorded" meant that the
+number needed material this release did not contain (a recognizer's output) and the file held the recorded result;
+since the third update of 2026-12-14 no number of the paper is recorded only.
 
 Commands are run from the release folder after the installation steps in `README.md`; `PY=.venv/bin/python`.
 
@@ -18,6 +19,10 @@ their numbers and sources are unchanged. Figure 1 is now recomputed: the recogni
 its converted written view (`encodings/fig1/`), and a controlled example built from the reference gives the same
 three scores (note 5). One row was added for what Verovio draws for the technique annotations
 (`results/verovio_annot_score.md`).
+
+**Third update of 2026-12-14.** The six recognizer outputs of the six-output check and the annotator's locked labels
+are now included (`encodings/n1/`), and `src/repro/n1.py` recomputes that section; its six numbers change from
+recorded to recomputed, and one supporting row was added (37 checked numbers).
 
 ## Figure 1 (What a Western Reduction Loses)
 
@@ -40,17 +45,33 @@ recognizer's own event list, which agrees with it (`W_vs_own_events_edits` = 0 i
 
 ## Does the Printed View Locate Real Errors? (six real outputs)
 
-| Paper | Number | Source | Status |
-|---|---|---|---|
-| "81 of 83 pairings of output and printed notes" | note correspondence: TP 81, FN 2 | `results/n1/summary.json` → `totals.alignment_pairs` | recorded |
-| "on the kind of every shared error" | 61/61 categories at shared locations | `totals.category_accuracy` | recorded |
-| "60 of the annotator's 62 errors" | error tokens TP 60, FN 2 | `totals.tokens_end_to_end.all` | recorded |
-| "Its 57 further reports" | FP 57 (reported by the comparison only) | same | recorded |
-| "(47 reports)" | units of notes the recognizer dropped: 21 (N1-05) + 26 (N1-06) | `samples[].token_rows` with reason `anchor_missing`; class 1 of `results/n1/report.md` §4 | recorded |
-| "eight annotator omissions or slips, two declared counting rules" | 8 = 6 dashes hung on another note + 1 half-covered barline + 1 misplaced sharp; 2 = rest re-spelling + tie-break among identical rests | `results/n1/report.md` §4, classes 2–4 and 5–6 (counts also in `token_rows`) | recorded |
+| Paper | Number | Source | Command | Status |
+|---|---|---|---|---|
+| "81 of 83 pairings of output and printed notes" | note correspondence: TP 81, FN 2 | `results/n1/n1.json` → `summary.totals.alignment_pairs` | `$PY src/repro/n1.py` | recomputed |
+| "on the kind of every shared error" | 61/61 categories at shared locations (the comparison run with the annotator's correspondence) | `summary.totals.category_accuracy` | same | recomputed |
+| "60 of the annotator's 62 errors" | error units TP 60, FN 2 | `summary.totals.tokens_end_to_end.all` | same | recomputed |
+| "Its 57 further reports" | FP 57 (reported by the comparison only) | same | same | recomputed |
+| "(47 reports)" | units of notes the recognizer dropped: 21 (N1-05) + 26 (N1-06) | `groups.granularity`: class 1 of `encodings/n1/readings.json`; each note in `results/n1/disagreements.md` | same | recomputed; the class is a reading (below) |
+| "eight annotator omissions or slips, two declared counting rules" | 8 = 6 dashes counted on another note + 1 half-covered barline + 1 misplaced sharp; 2 = rest re-spelling + tie-break among identical rests | `groups`: classes 2–4 and 5–6 of `readings.json`; each item with its reading in `results/n1/disagreements.md` | same | recomputed; the classes are a reading (below) |
+| (supporting) | every output's TP/FP/FN equal the paper's run; the recomputed summary equals the recorded one in every field but the label files' hashes | `results/n1/n1.json` (`recorded_comparison`) against `results/n1/summary.json` and `summary.md` | same | recomputed |
 
-The counts are recomputed by `paper_numbers.py` from `summary.json`; the classification into "omission" and
-"declared rule" is the reading in `report.md` §4. The six outputs and the locked label files are not distributed.
+The inputs are in `encodings/n1/` (since 2026-12-14): the six recognizer outputs as converted to the written view
+by our adapters, and the annotator's labels as locked before any automatic result was shown, with only the
+annotator's name replaced by "anonymous" and the UTC offset removed from the lock time; `manifest.json` lists the
+six samples and their references in `encodings/gt30/`. Until 2026-12-14 these numbers were recorded only. `n1.py` first checks that the release's scoring
+code is byte-identical to the frozen comparison of the paper's run, then recomputes the section with the analysis of
+the paper's run; its summary equals the recorded one (`results/n1/summary.json`) in every field except the label
+files' hashes (the recorded hashes are those of the locked files, which held the annotator's name; `manifest.json`
+keeps them), and the generated `summary.md` is identical to `results/n1/summary.md`.
+
+The counts are computed; their sorting into granularity, annotator omissions or slips, and declared counting rules is
+a reading made after the comparison's results were shown (`encodings/n1/readings.json`, one item per disagreement,
+with the reasons of `results/n1/report.md` §4). `n1.py` checks that the reading covers every recomputed
+disagreement exactly once with the same counts, and that its granularity class is exactly the units the comparison
+lists for notes the annotator recorded as missing. The 59 disagreeing units, one row each with their reading, are
+in `results/n1/disagreements.csv`; `disagreements.md` gives the ten non-granularity reports and the annotator's two
+in full. Writing that table corrected one detail of `report.md` §4 (class 2: the note a2 has three dashes, not
+none; the output note p3 has nine); the count, six, is unchanged (a note in `report.md`).
 
 ## What Dizi Technique Signs Require
 

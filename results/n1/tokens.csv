@@ -1,0 +1,109 @@
+id,system,side,category,location,human,jner,jner_reason,excluded_ambiguous,provisional_class
+N1-01,dolce,FN,octave_down,a1,1,1,"{""missing"": 1}",False,agree
+N1-01,dolce,FN,dash,a19,0,1,"{""missing"": 1}",False,alignment differs here
+N1-01,dolce,FP,digit,p18,0,1,"{""anchor_extra"": 1}",False,alignment differs here
+N1-01,dolce,FP,digit,p20,1,0,,False,alignment differs here
+N1-02,dolce,FN,octave_up,a10,1,1,"{""missing"": 1}",False,agree
+N1-02,dolce,FN,octave_up,a11,1,1,"{""missing"": 1}",False,agree
+N1-02,dolce,FN,octave_up,a12,1,1,"{""missing"": 1}",False,agree
+N1-02,dolce,FN,octave_up,a13,1,1,"{""missing"": 1}",False,agree
+N1-02,dolce,FN,octave_up,a14,1,1,"{""missing"": 1}",False,agree
+N1-02,dolce,FN,octave_up,a18,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a2|a3,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,accidental,a4,1,0,,False,content / counting (to explain)
+N1-03,renaissance-t0.70,FN,barline,a4|a5,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a5|a6,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a6|a7,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,accidental,a7,0,1,"{""unsupported"": 1}",False,content / counting (to explain)
+N1-03,renaissance-t0.70,FN,barline,a7|a8,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a8|a9,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,accidental,a9,1,1,"{""unsupported"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a9|a10,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,accidental,a11,1,1,"{""unsupported"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a11|a12,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a13|a14,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a15|a16,1,1,"{""missing"": 1}",False,agree
+N1-03,renaissance-t0.70,FN,barline,a17|a18,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a1|a2,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a2|a3,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a3|a4,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a4|a5,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a5|a6,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a6|a7,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,underline,a8,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a10|a11,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a16|a17,1,1,"{""missing"": 1}",False,agree
+N1-04,renaissance-t0.70,FN,barline,a17|a18,0,1,"{""missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,barline,a1|a2,1,1,"{""unsupported"": 1}",False,agree
+N1-05,orpheus-cnn,FN,barline,a2|a3,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,digit,a3,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a3,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,digit,a4,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a4,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,underline,a4,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,digit,a5,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a5,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,underline,a5,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,digit,a6,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a6,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,underline,a6,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,digit,a7,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a7,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,underline,a7,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,digit,a8,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a8,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,underline,a8,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,digit,a9,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a9,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,underline,a9,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,barline,a9|a10,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,digit,a10,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a10,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,dash,a10,0,3,"{""anchor_missing"": 3}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,barline,a10|a11,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,digit,a11,1,1,"{""anchor_missing"": 1}",False,agree
+N1-05,orpheus-cnn,FN,octave_up,a11,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FN,dash,a11,0,3,"{""anchor_missing"": 3}",False,content / counting (to explain)
+N1-05,orpheus-cnn,FP,digit,p1,1,1,"{""anchor_extra"": 1}",False,agree
+N1-05,orpheus-cnn,FP,dash,p3,0,6,"{""extra"": 6}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,barline,a1|a2,1,1,"{""unsupported"": 1}",False,agree
+N1-06,orpheus-cnn,FN,barline,a2|a3,1,1,"{""unsupported"": 1}",False,agree
+N1-06,orpheus-cnn,FN,barline,a3|a4,1,1,"{""unsupported"": 1}",False,agree
+N1-06,orpheus-cnn,FN,digit,a5,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a5,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a5,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a6,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a6,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a6,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a7,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a7,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a7,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a8,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a8,0,2,"{""anchor_missing"": 2}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a8,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a9,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a9,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a9,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a10,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a10,0,2,"{""anchor_missing"": 2}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a10,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,barline,a10|a11,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,digit,a11,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a11,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a11,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a12,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a12,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a12,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a13,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a13,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a13,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a15,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a15,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a15,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a16,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a16,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a16,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,digit,a17,1,1,"{""anchor_missing"": 1}",False,agree
+N1-06,orpheus-cnn,FN,octave_up,a17,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FN,underline,a17,0,1,"{""anchor_missing"": 1}",False,content / counting (to explain)
+N1-06,orpheus-cnn,FP,digit,p1,1,1,"{""anchor_extra"": 1}",False,agree

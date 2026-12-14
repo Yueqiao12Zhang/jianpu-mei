@@ -1,0 +1,564 @@
+{
+ "what": "The reading of every disagreement between the annotator's locked labels and the comparison (JNER, scope core) in the six-output check: one item per token key (side, category, location) where the two counts differ. FN = a unit missing from or wrong in the output, at its reference location (a#, or a#|a#+1 for a barline); FP = an extra or wrong unit, at its output location (p#). 'comparison' > 'annotator': reported by the comparison only; the reverse: recorded by the annotator only. Made after the comparison's results were shown (not blind), from the references, the line images and the outputs (results/n1/report.md §4). src/repro/n1.py checks that these items are exactly the recomputed disagreements and counts them by class.",
+ "classes": {
+  "1": {
+   "name": "units of a dropped note not listed",
+   "group": "granularity"
+  },
+  "2": {
+   "name": "dashes counted on another note",
+   "group": "annotator omission or slip"
+  },
+  "3": {
+   "name": "printed barline missed",
+   "group": "annotator omission or slip"
+  },
+  "4": {
+   "name": "location slip",
+   "group": "annotator omission or slip"
+  },
+  "5": {
+   "name": "rest re-spelling",
+   "group": "declared counting rule"
+  },
+  "6": {
+   "name": "which identical rest is extra (tie-break)",
+   "group": "declared counting rule"
+  }
+ },
+ "groups": {
+  "granularity": "The annotator recorded each dropped note by its digit only; under the declared units a dropped note also loses its octave dots, underlines and dashes, which the comparison lists, one report each. Paper: \"(47 reports)\".",
+  "annotator omission or slip": "A unit the declared counting rules prescribe that the annotator did not record, or recorded at the wrong place; the comparison is right. Paper: \"eight annotator omissions or slips\" (the comparison-only units).",
+  "declared counting rule": "The two sides differ because of a rule the comparison declares (equal unit weights for a re-spelt rest; a fixed tie-break among identical notes), not because either misread the page. Paper: \"two declared counting rules\" (the comparison-only units)."
+ },
+ "items": [
+  {
+   "id": "N1-01",
+   "system": "dolce",
+   "side": "FN",
+   "category": "dash",
+   "location": "a19",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "5",
+   "reading": "dolce writes the final '0 -' (a rest held by one dash) as '0 0'. The annotator counted one extra rest (note: 休止符语义规则问题, 'question of the rest rule'); the declared units count the extra digit and the lost dash, two units at equal weight. This is the dash."
+  },
+  {
+   "id": "N1-01",
+   "system": "dolce",
+   "side": "FP",
+   "category": "digit",
+   "location": "p18",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "6",
+   "reading": "The output ends '0 0 0' for the reference's '0 0 -'. Three alignments have the same cost; the declared tie-break names p18 as the extra rest, the annotator p20 (see the item at p20). The counts are the same either way; this choice is also the 2 of 83 pairings on which the two sides differ."
+  },
+  {
+   "id": "N1-01",
+   "system": "dolce",
+   "side": "FP",
+   "category": "digit",
+   "location": "p20",
+   "annotator": 1,
+   "comparison": 0,
+   "class": "6",
+   "reading": "The annotator's extra rest; the comparison's is p18 (see the item at p18)."
+  },
+  {
+   "id": "N1-03",
+   "system": "renaissance-t0.70",
+   "side": "FN",
+   "category": "accidental",
+   "location": "a4",
+   "annotator": 1,
+   "comparison": 0,
+   "class": "4",
+   "reading": "a4 is a rest. The annotator's missing sharp is the one on a7 (see the item at a7), written at the wrong note."
+  },
+  {
+   "id": "N1-03",
+   "system": "renaissance-t0.70",
+   "side": "FN",
+   "category": "accidental",
+   "location": "a7",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "4",
+   "reading": "The printed sharp is on a7 (sharp 4); the output has no sharp there. The annotator recorded this missing sharp at a4 (see the item at a4)."
+  },
+  {
+   "id": "N1-04",
+   "system": "renaissance-t0.70",
+   "side": "FN",
+   "category": "barline",
+   "location": "a17|a18",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "3",
+   "reading": "The barline before the final rest a18 is printed, partly covered by the end of the hairpin and the fff. Reference and comparison have it missing from the output; the annotator did not record it."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a3",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a3 (note 3 with 1 upper dot) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a4",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a4 (note 2 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a4",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a4 (note 2 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a5",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a5 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a5",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a5 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a6",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a6 (note 5 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a6",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a6 (note 5 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a7",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a7 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a7",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a7 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a8",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a8 (note 2 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a8",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a8 (note 2 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a9",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a9 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a9",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a9 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a10",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a10 (note 3 with 1 upper dot, 3 dashes) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "dash",
+   "location": "a10",
+   "annotator": 0,
+   "comparison": 3,
+   "class": "1",
+   "reading": "a10 (note 3 with 1 upper dot, 3 dashes) is not in the output. The annotator recorded its digit missing; the comparison also lists its 3 dashes."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a11",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a11 (note 2 with 1 upper dot, 3 dashes) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "dash",
+   "location": "a11",
+   "annotator": 0,
+   "comparison": 3,
+   "class": "1",
+   "reading": "a11 (note 2 with 1 upper dot, 3 dashes) is not in the output. The annotator recorded its digit missing; the comparison also lists its 3 dashes."
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "side": "FP",
+   "category": "dash",
+   "location": "p3",
+   "annotator": 0,
+   "comparison": 6,
+   "class": "2",
+   "reading": "Output p3, paired with reference a2 (a rest with three dashes), carries nine dashes. The six beyond a2's three match in number the dashes of the dropped notes a10 and a11 (three each), which OrpheusNet wrote after its last detected note. A dash counts on its note, so these are six extra dashes at p3 (the six missing at a10 and a11 are class 1). The annotator did not list them."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a5",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a5 (note 5 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a5",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a5 (note 5 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a6",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a6 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a6",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a6 (note 3 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a7",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a7 (note 5 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a7",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a7 (note 5 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a8",
+   "annotator": 0,
+   "comparison": 2,
+   "class": "1",
+   "reading": "a8 (note 2 with 2 upper dots, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its 2 upper octave dots."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a8",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a8 (note 2 with 2 upper dots, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a9",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a9 (note 6 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a9",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a9 (note 6 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a10",
+   "annotator": 0,
+   "comparison": 2,
+   "class": "1",
+   "reading": "a10 (note 1 with 2 upper dots, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its 2 upper octave dots."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a10",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a10 (note 1 with 2 upper dots, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a11",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a11 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a11",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a11 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a12",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a12 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a12",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a12 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a13",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a13 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a13",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a13 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a15",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a15 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a15",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a15 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a16",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a16 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a16",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a16 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "octave_up",
+   "location": "a17",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a17 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its upper octave dot."
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "side": "FN",
+   "category": "underline",
+   "location": "a17",
+   "annotator": 0,
+   "comparison": 1,
+   "class": "1",
+   "reading": "a17 (note 7 with 1 upper dot, 1 underline) is not in the output. The annotator recorded its digit missing; the comparison also lists its underline."
+  }
+ ]
+}
