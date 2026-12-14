@@ -38,7 +38,7 @@ Status column:
 | Printed accidental (♯ ♭ ♮ 𝄪 𝄫 before a digit) | `jp.acc.none\|sharp\|flat\|natural\|double-sharp\|double-flat` | `@accid.ges`, always written when the pitch is known (`n` included) | token. MEI's written `@accid` is **never** used: a jianpu flat lowers a scale degree, so under `1=D`, ♭7 is C natural, not C♭ (`encodings/examples/accidental.mei`) |
 | Underline (reduction line) under a digit | `jp.ul.N` (number of lines over this note) | enters `@dur` | token |
 | Grouping of underlines (one line across several notes vs separate lines) | not recorded | — | not recorded (MEI `beam` could hold it; not used) |
-| Augmentation dot after a digit | `jp.aug.N` | enters `@dur` / `@dots` | token (MEI's `dot` element exists; not used, so that one token scheme carries every printed mark) |
+| Augmentation dot after a digit | `jp.aug.N` | enters `@dur` / `@dots` | token (MEI's `dot` element exists; not used, so that one token scheme carries every note-level printed mark) |
 | Dash (prolongation line) after a digit | `jp.dash.N` | enters `@dur` / `@dots`; e.g. `5 - -` is `@dur="2" @dots="1"` with `jp.aug.0 jp.dash.2` | token; **not addressable**: a single dash has no identity in MEI |
 | Duration that is not one Western value (e.g. a triplet note, 2.5 beats) | the printed tokens are kept | `@dur` / `@dots` **not written** (the writer warns) | not recorded (no `tuplet` used) |
 | Unknown printed value (e.g. dots unreadable) | `jp.<key>.null`, read back as null, never as 0 | — | token |

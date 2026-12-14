@@ -57,7 +57,7 @@ The counts are recomputed by `paper_numbers.py` from `summary.json`; the classif
 | Paper | Number | Source | Command | Status |
 |---|---|---|---|---|
 | "247 technique errors, one per excerpt copy" | 247 perturbations (the 15 digit controls excluded) | `results/dizi_case/perturbations.csv` | `$PY src/repro/case_study.py --out build/dizi_case` | recomputed |
-| "Note comparisons, converted or not, missed almost all" | JNER core and EER 0 of 247; OMR-NED after conversion 6 of 247 | same (`jner_core_edits`, `eer_edits`, `omr_ned_cost`) | same | recomputed |
+| "Note comparisons caught almost none: EER 0/247, OMR-NED 6/247" | EER 0 of 247 (JNER core also 0 of 247); OMR-NED after conversion 6 of 247 | same (`jner_core_edits`, `eer_edits`, `omr_ned_cost`) | same | recomputed |
 | "caught the 142 errors in single-note signs" | 50 deleted + 47 moved + 45 type confused, all charged by the note-by-note technique comparison (`jner_dizi_edits`) | same | same | recomputed |
 | "none of the 105 in spans, grace groups, and breaths" | 68 span + 16 grace + 21 gap perturbations, none charged | same | same | recomputed |
 | "caught all 247" | `joint_fp_fn` (type + target) or a relation count (`rel_*_fp_fn`) is non-zero for every one | same | same | recomputed |
@@ -70,8 +70,8 @@ and differs from the run before the update only by the row `madi/p0135,mark_drop
 | Paper | Number | Source | Command | Status |
 |---|---|---|---|---|
 | "the 15 exported excerpts … All passed" | 15/15 pass RNG, the subset and full MEI Schematron, 0 warnings | `results/roundtrip/summary.json` → `by_group.dizi` | `$PY src/repro/roundtrip_v03.py --out build/roundtrip` | recomputed |
-| "every value came back except two declared losses" | dizi15: 2,584 values, 2,374 equal, 210 declared (148 + 6 boxes rounded; 56 `rel` not written without 1=), 0 undeclared | same | same | recomputed |
-| "So did the 30 recognizer-test references" | 30/30 pass; 6,990 values, 0 undeclared; declared: 457 boxes and **515 `src` tokens** | `by_group.gt30` | same | recomputed; see note 1 |
+| "the only losses were declared: image boxes rounded to whole pixels, derived pitches omitted without a 1= header" | dizi15: 2,584 values, 2,374 equal, 210 declared (148 + 6 boxes rounded; 56 `rel` not written without 1=), 0 undeclared | same | same | recomputed |
+| "in the 30 recognizer-test references, which also passed, report-only source tokens" | 30/30 pass; 6,990 values, 0 undeclared; declared: 457 boxes and 515 `src` tokens | `by_group.gt30` | same | recomputed; see note 1 |
 | "loaded all 45 files without a warning" | 15 + 30 files loaded, 0 with a log line (both option sets) | `results/verovio/summary.json` | `$PY src/repro/verovio_check.py --out build/verovio` | recomputed |
 | "Verovio 6.4.1" | 6.4.1-fbe8f46 | same (`verovio`) | same | recomputed |
 | "re-importing its MEI export … recovered every recorded value" | `reader_ok` 15 + 30, no reader errors | same | same | recomputed |
@@ -100,12 +100,13 @@ same content as 9 of the dizi excerpts (not part of this release). Both counts p
 
 ## Notes
 
-1. **The 30 references' declared losses are not the same two as the excerpts'.** The text says every value came
-   back "except two declared losses: image boxes rounded to whole pixels, and relative pitches, which MEI cannot
-   spell without a 1= header. So did the 30 recognizer-test references." The 30 references all have a 1= header,
-   so no relative pitch is lost; instead the round trip drops their 515 `src` source tokens (the recognizer-side
-   text a reference note came from, used only in reports; `PROFILE.md` §3, "not carried"). The excerpts have empty
-   `src`, so the loss does not show there. Both are declared losses, so "0 undeclared differences" holds for both.
+1. **The two groups have different declared losses.** The excerpts lose rounded image boxes and the derived pitch
+   of the 11 excerpts without a 1= header (the profile spells a pitch only from the header). The 30 references all
+   have a 1= header, so no pitch is lost; instead the round trip drops their 515 `src` source tokens (the
+   recognizer-side text a reference note came from, used only in reports; `PROFILE.md` §3, "not carried"). The
+   excerpts have empty `src`, so that loss does not show there. Both are declared, so "0 undeclared differences" holds
+   for both. (The paper's text before 2026-12-14 listed the excerpts' two losses for both groups; it now lists them
+   separately.)
 2. Numbers that are citations, not results of this work, are not listed ("hundreds of thousands of jianpu scores",
    the 2025 national standard).
 3. The statement that one recognizer's MusicXML export writes C♭ for ♭7 under 1=D is a finding on that
