@@ -1,0 +1,28 @@
+recorded_as,type,count,excerpts,in_vocabulary,vocabulary_record_as,same_record,scored_by_jner_v01,kept_by_omrned_conversion,adapter_output
+gap,breath,10,kaoji/p0013 madi/p0078 madi/p0081 madi/p0083 madi/p0084 madi/p0178 madi/p0187,True,gap,True,False,False,none
+gap,循环换气,1,madi/p0145,True,gap,True,False,False,none
+grace,单倚音,6,madi/p0079 madi/p0081 madi/p0083 madi/p0178,True,grace,True,False,False,none
+grace,复倚音,1,madi/p0135,True,grace,True,False,False,none
+mark,吐音,12,kaoji/p0025,True,mark,True,False,False,none
+mark,T,10,madi/p0075 madi/p0078,False,,False,False,False,none
+mark,叠音,5,madi/p0084 madi/p0176,True,mark,True,False,False,none
+mark,打音,5,madi/p0084 madi/p0187,True,mark,True,False,False,none
+mark,K,4,madi/p0075 madi/p0078,False,,False,False,False,none
+mark,prall,2,madi/p0176 madi/p0187,False,,False,False,False,none
+mark,accent,1,madi/p0187,True,mark,True,False,False,none
+mark,decresc,1,madi/p0178,True,scope,False,False,False,none
+mark,f,1,madi/p0187,True,mark,True,False,False,none
+mark,mp,1,madi/p0178,True,mark,True,False,False,none
+mark,trill,1,madi/p0176,True,mark,True,True,True,none
+mark,上历音,1,madi/p0079,True,mark,True,False,False,none
+mark,上滑音,1,madi/p0178,True,scope|mark,True,False,False,none
+mark,剁音,1,madi/p0083,True,mark,True,False,False,none
+mark,指揉音,1,madi/p0133,False,,False,False,False,none
+mark,气震音,1,madi/p0134,False,,False,False,False,none
+mark,花舌,1,madi/p0178,True,mark,True,False,False,none
+mark,装饰性滑音,1,madi/p0135,False,,False,False,False,none
+mark,赠音,1,madi/p0083,False,,False,False,False,none
+scope,slur,13,kaoji/p0013 kaoji/p0025 madi/p0176 madi/p0178,True,scope,True,False,False,none
+scope,下滑音,4,madi/p0081 madi/p0135 madi/p0178,True,scope|mark,True,False,False,none
+scope,tie,3,kaoji/p0013 madi/p0081,True,scope,True,False,False,none
+scope,上滑音,3,madi/p0081 madi/p0178,True,scope|mark,True,False,False,none

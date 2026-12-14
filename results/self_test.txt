@@ -1,0 +1,58 @@
+ok   valid file passes (rng, sch_subset, sch_full): encodings/examples/dev10-01.mei
+ok   rng rejects: unknown attribute
+ok   rng rejects: deg out of range
+ok   sch_subset rejects: trill without startid
+ok   sch_full rejects: trill without startid
+ok   sch_subset rejects: dangling startid
+ok   sch_full rejects: dangling startid
+ok   sch_subset rejects: dangling facs
+ok   sch_full rejects: dangling facs
+ok   sch_subset rejects: staffDef without lines
+ok   sch_full rejects: staffDef without lines
+ok   sch_subset rejects: meiversion below the root
+ok   sch_full rejects: meiversion below the root
+ok   sch_subset rejects: accid.ges equal to accid
+ok   sch_full rejects: accid.ges equal to accid
+ok   writer output (profile_fixture) passes all four layers
+ok   encodings/examples/dev10-01.mei passes all four layers
+profile rules with a bad copy: P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13
+ok   P1: duplicate jp.up token  [sch_profile: P1-one-each; also rejected by: none]
+ok   P1: anchor without jp.dash  [sch_profile: P1-one-each; also rejected by: none]
+ok   P1: jp.acc.bogus  [sch_profile: P1-acc-value; also rejected by: none]
+ok   P1: negative count jp.ul.-1  [sch_profile: P1-count-value; also rejected by: none]
+ok   P1: jp.digit.null on a note anchor  [sch_profile: P1-digit-null; also rejected by: none]
+ok   P2: grace note with @dur  [sch_profile: P2-no-derived; also rejected by: none]
+ok   P2: grace note with jp.aug.0  [sch_profile: P2-no-aug-dash; also rejected by: none]
+ok   P2: grace note with @deg and jp.digit.null  [sch_profile: P2-digit; also rejected by: none]
+ok   P3: @deg="3+" (Humdrum-style suffix)  [sch_profile: P3-deg; also rejected by: none]
+ok   P3: rest with @deg  [sch_profile: P3-rest; also rejected by: rng]
+ok   P4: note with written @accid  [sch_profile: P4-accid; also rejected by: none]
+ok   P5: derived pitch without @oct  [sch_profile: P5-all-or-none; also rejected by: none]
+ok   P5: @pname not on the digit's letter  [sch_profile: P5-letter; also rejected by: none]
+ok   P5: derived pitch without 1=X (keySig removed)  [sch_profile: P5-needs-deg-tonic; also rejected by: none]
+ok   P6: keySig with @sig  [sch_profile: P6-no-sig; also rejected by: sch_subset]
+ok   P6: staffDef lines.visible="true"  [sch_profile: P6-invisible; also rejected by: none]
+ok   P7: measure right="dashed" (not in BARS)  [sch_profile: P7-values; also rejected by: none]
+ok   P7: @left on a later measure  [sch_profile: P7-left-first; also rejected by: none]
+ok   P8: graceGrp grace="acc"  [sch_profile: P8-grace; also rejected by: none]
+ok   P8: graceGrp attach="unknown"  [sch_profile: P8-attach; also rejected by: none]
+ok   P8: 0.2-style attach="pre" on a before-grace at the start of a layer  [sch_profile: P8-main-note; also rejected by: none]
+ok   P8: graceGrp @type with a second token  [sch_profile: P8-type; also rejected by: none]
+ok   P8: extMeta label jp-mei/0.2  [sch_profile: P8-profile; also rejected by: none]
+ok   P9: jp.scope annot without @endid  [sch_profile: P9-scope-ends; also rejected by: none]
+ok   P9: jp.text.note outside notesStmt  [sch_profile: P9-text-place; also rejected by: none]
+ok   P9: jp.text.note with xml:id  [sch_profile: P9-text-noid; also rejected by: none]
+ok   P9: jp.text.note with empty text  [sch_profile: P9-text-nonempty; also rejected by: none]
+ok   P9: target-unknown mark with @plist  [sch_profile: P9-unknown-noref; also rejected by: none]
+ok   P9: gap annot placed by @startid  [sch_profile: P9-gap-plist; also rejected by: none]
+ok   P9: gap breath with jp.bar.middle  [sch_profile: P9-breath-tokens; also rejected by: none]
+ok   P9: annot with no role (jp.target.single dropped)  [sch_profile: P9-role; also rejected by: none]
+ok   P9: breath placed by @tstamp  [sch_profile: P9-breath-startid; also rejected by: sch_subset]
+ok   P10: prall mordent form="lower"  [sch_profile: P10-form; also rejected by: none]
+ok   P10: mordent without jp.mark.prall  [sch_profile: P10-type; also rejected by: none]
+ok   P11: jp.foo.1  [sch_profile: P11-form, P11-place; also rejected by: none]
+ok   P11: jp.* token on a trill  [sch_profile: P11-place; also rejected by: none]
+ok   P11: token without value (jp.mark.)  [sch_profile: P11-form; also rejected by: none]
+ok   P12: fermata without xml:id  [sch_profile: P12-id; also rejected by: none]
+ok   P13: candidates with different @cert  [sch_profile: P13-cert; also rejected by: none]
+ok   P13: candidate ids not <id>-1, <id>-2  [sch_profile: P13-ids; also rejected by: none]

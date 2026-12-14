@@ -1,0 +1,136 @@
+{
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a1",
+   "end": "a3",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s2",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a14",
+   "end": "a16",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "b1",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a2",
+   "bar": null,
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s3",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a6",
+   "end": "a2",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s4",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a22",
+   "end": "a29",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s5",
+   "kind": "scope",
+   "type": "上滑音",
+   "start": "a3",
+   "end": "a4",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s6",
+   "kind": "scope",
+   "type": "上滑音",
+   "start": "a12",
+   "end": "a19",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s7",
+   "kind": "scope",
+   "type": "下滑音",
+   "start": "a19",
+   "end": "a13",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "b2",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a29",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "g1",
+   "kind": "grace",
+   "type": "单倚音",
+   "target": "a19",
+   "side": "before",
+   "notes": [
+    {
+     "id": "a12",
+     "digit": 7,
+     "octave_up": 0,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 1,
+     "bbox": [
+      1312.5,
+      1315.6,
+      1328.7,
+      1344.2
+     ]
+    }
+   ],
+   "cert": "high"
+  },
+  {
+   "id": "g2",
+   "kind": "grace",
+   "type": "单倚音",
+   "target": "a24",
+   "side": "before",
+   "notes": [
+    {
+     "id": "a23",
+     "digit": 2,
+     "octave_up": 0,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 1,
+     "bbox": [
+      299.4,
+      1608,
+      316.7,
+      1633.4
+     ]
+    }
+   ],
+   "cert": "high"
+  }
+ ],
+ "header_text": "来源p0177: 1=A（E调笛筒音作2）",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "madi-p0178"
+}

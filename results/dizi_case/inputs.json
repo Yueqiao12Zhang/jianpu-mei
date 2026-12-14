@@ -1,0 +1,125 @@
+{
+ "excerpts": {
+  "kaoji/p0013": {
+   "kaoji_p0013.w.json": "ba5b2b5e5c35fa42bc3500ee405a34d259761e2261bda748c65caf6cff4dee14",
+   "kaoji_p0013.case.json": "0f94730de6763ef88944c75dbc431f78dc6dc7ea642d15c750f7cd1bbbbdc084"
+  },
+  "kaoji/p0025": {
+   "kaoji_p0025.w.json": "7a891e1d12390d6002cafd24a7a92a9356babf3846476895fd7b191b0d903015",
+   "kaoji_p0025.case.json": "d56062524601a094a382f55c17a14abfd8b7f7af82fb41313386e9b00c4f754d"
+  },
+  "madi/p0075": {
+   "madi_p0075.w.json": "9366a5f3f55e2432afd1f355806eb2b3e52faf370c604eea060d627c6035b612",
+   "madi_p0075.case.json": "0d994b53c7e21192a8a350bebea8853de58fd142d2a2cffce48141794d60cbae"
+  },
+  "madi/p0078": {
+   "madi_p0078.w.json": "a68593ab0f5c0918e28e42f7fb39bf818bfe22b2956b5ffd3607a70eb002ad5c",
+   "madi_p0078.case.json": "70cc585cf8f88cbc37255f9140573a97db75402513114cf5c40e5461fcb3d881"
+  },
+  "madi/p0079": {
+   "madi_p0079.w.json": "15754694185af2788c2a7f52eb3970064d545e5d313ee6e8f3bb7d61742f3c39",
+   "madi_p0079.case.json": "a82e493b806be7582e4ec7423d624ac675eadd2a3648e772745f284ddccfebde"
+  },
+  "madi/p0081": {
+   "madi_p0081.w.json": "dedb57ace795eeb2fdc6d86d4034e1b88059702beaac2a5c476ba516a276481b",
+   "madi_p0081.case.json": "421ac92af1749ef3ffc35743353c39cb337b2e8d8d70178148609ef40227bba4"
+  },
+  "madi/p0083": {
+   "madi_p0083.w.json": "ba3f44d9400975f736cadc769a235f62f2f8cbbb699e22503ebba158d13208d8",
+   "madi_p0083.case.json": "cb27e4200b645dfaa1d04dadff79b5d18d6e254519f88478f530acf99fe970da"
+  },
+  "madi/p0084": {
+   "madi_p0084.w.json": "5a398563b9c807146ccbc86f142f6cac79373920b52900aa170aa848a760345c",
+   "madi_p0084.case.json": "67e8f096c1f3781c9105ba43deaa93ff2bb3525eba32baf88e78524ccb500eca"
+  },
+  "madi/p0133": {
+   "madi_p0133.w.json": "a2ade1ac36cc63f080d68b0cad7ee5b5c03eb59b9ab95c8d29dcdac2e9fac6a3",
+   "madi_p0133.case.json": "a03c448773a941205376f70f593ca47e37550b7270fb43e3d5884cc343f28f4a"
+  },
+  "madi/p0134": {
+   "madi_p0134.w.json": "30e78a16b94858db040e8bf3540e0cfe36be69f248acae5bd7308dce8f9eef26",
+   "madi_p0134.case.json": "51216cee5fc34241f59be1d39db25be6ac825528a76f87cf8c7ef5c6dc6c9508"
+  },
+  "madi/p0135": {
+   "madi_p0135.w.json": "d7a5370602da6471bc5847e060fc416f6b1645baace438dd54b9c04bd1cbabd3",
+   "madi_p0135.case.json": "c2fd4b3ab85282370eb4bd5ad6642efa7ed9d056d7115adcb333cf6b5f88787a"
+  },
+  "madi/p0145": {
+   "madi_p0145.w.json": "b89c5d3dc4f034c85d7936a35be274039838348ead79b1dcc02a97d364b5c7c0",
+   "madi_p0145.case.json": "23b9d2315ec0c50724796026cc70fe6623f61d909f31e7f518a843689f46972d"
+  },
+  "madi/p0176": {
+   "madi_p0176.w.json": "d1a2869303dd64375ea7cb0e40c0109a17b052fb77a1726a7f9abffa76583ca1",
+   "madi_p0176.case.json": "438a93d57d0e6dc447da4932fdb483476856ecc0cef1a4280e552eb10a2428e3"
+  },
+  "madi/p0178": {
+   "madi_p0178.w.json": "bb291911974dfe1091cd8dd028937b87a34b96248837d6defd382734cb10b8e0",
+   "madi_p0178.case.json": "f01ab6bc5adf8eee61d6d81d1ffce8a2da2de60cb907f0970a84fdb1c1cb7211"
+  },
+  "madi/p0187": {
+   "madi_p0187.w.json": "8e345e0917f5867405916c09ad9b9760f0b1216421a5b8ec7a6829359423766e",
+   "madi_p0187.case.json": "b02832d2095fe50dbe61c6d6f0bbe8c16d8b923627431a763083d6f0bd247361"
+  }
+ },
+ "pending": [],
+ "vocabulary": "7d402d4531e74d120d9ecf86bd1c1b9523d5a90136b29458d1ce68394cd791f6",
+ "scorer": {
+  "src/jianpu_eval/jner/scoring.py": "006ce7041e53272307999cdb2890ccf628003b032fe1460eeffab407c23b2e82",
+  "src/jianpu_eval/jner/align.py": "bf572f65ab5dafb05cb7ed12f4573e5a5b76434ec1c75fced1191de6696521ce",
+  "src/jianpu_eval/jner/model.py": "d9b6b85187f87ad0ca541b2b103d1e8c3cad410bdf9f0c9a61d1ba03279ec33f",
+  "src/jianpu_eval/jner/baselines.py": "5af2a3b458973d45456bbb570070d5d18384fe125d5bd685be38ee057f7a185e",
+  "src/jianpu_eval/score.py": "11d3b68cf9e76e608ea344bc6c0ec2ba46c0d374a876ed7774787969d687e61a",
+  "src/jianpu_eval/jner/mei.py": "33f6f9de05dda8423239ede48cf5c96cfc2d4f70773c123e7ff48fdc60e450b4"
+ },
+ "dizi_scope": {
+  "name": "core+dizi (exploratory)",
+  "categories": [
+   "digit",
+   "octave_up",
+   "octave_down",
+   "accidental",
+   "underline",
+   "aug_dot",
+   "dash",
+   "barline",
+   "mark:K",
+   "mark:T",
+   "mark:accent",
+   "mark:cresc",
+   "mark:decresc",
+   "mark:f",
+   "mark:ff",
+   "mark:fff",
+   "mark:mf",
+   "mark:mp",
+   "mark:p",
+   "mark:pp",
+   "mark:ppp",
+   "mark:prall",
+   "mark:staccato",
+   "mark:trill",
+   "mark:上历音",
+   "mark:上揉音",
+   "mark:上滑音",
+   "mark:下历音",
+   "mark:下揉音",
+   "mark:下滑音",
+   "mark:剁音",
+   "mark:单吐",
+   "mark:压揉音",
+   "mark:叠音",
+   "mark:吐音",
+   "mark:喉音",
+   "mark:打音",
+   "mark:抹音",
+   "mark:指揉音",
+   "mark:气震音",
+   "mark:花舌",
+   "mark:装饰性滑音",
+   "mark:赠音",
+   "mark:飞指"
+  ],
+  "barline_typed": true
+ },
+ "derived_in_memory": []
+}

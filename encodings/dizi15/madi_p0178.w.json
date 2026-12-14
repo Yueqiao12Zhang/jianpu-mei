@@ -1,0 +1,641 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "madi-p0178",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1/2",
+   "bbox": [
+    666.8,
+    1378.1,
+    686.9,
+    1418.3
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    705.9,
+    1377.6,
+    733.3,
+    1417.7
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1/2",
+   "bbox": [
+    778.6,
+    1378,
+    796.4,
+    1419.7
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1/2",
+   "bbox": [
+    817.7,
+    1370.5,
+    844.7,
+    1419.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a18",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    891.2,
+    1362.1,
+    933.1,
+    1433.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "flat",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 10,
+   "dur": "1/2",
+   "bbox": [
+    1023.2,
+    1376.4,
+    1050.1,
+    1416.7
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/2",
+   "bbox": [
+    1068,
+    1376.2,
+    1089.9,
+    1416.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 1,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "3/4",
+   "bbox": [
+    1176,
+    1379.7,
+    1198.7,
+    1414.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/8",
+   "bbox": [
+    1217.2,
+    1376.1,
+    1241.9,
+    1416.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/8",
+   "bbox": [
+    1240.7,
+    1375.7,
+    1264.7,
+    1415
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1/2",
+   "bbox": [
+    1297.9,
+    1374.9,
+    1319.5,
+    1418.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a19",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1/2",
+   "bbox": [
+    1342.6,
+    1376.5,
+    1361.8,
+    1419.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a13",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/2",
+   "bbox": [
+    1421.9,
+    1374.7,
+    1447.1,
+    1415.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a14",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    1462.8,
+    1373.8,
+    1488,
+    1416.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a15",
+   "kind": "note",
+   "digit": 4,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 5,
+   "dur": "1/2",
+   "bbox": [
+    1551.1,
+    1375.8,
+    1574.7,
+    1414.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a16",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    1593.9,
+    1375.4,
+    1613.7,
+    1414.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 1,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "3/4",
+   "bbox": [
+    148.6,
+    1637.4,
+    172.3,
+    1676.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a20",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/8",
+   "bbox": [
+    191.4,
+    1636.9,
+    212.4,
+    1681.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a21",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/8",
+   "bbox": [
+    214.4,
+    1638.2,
+    237.8,
+    1675.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a22",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    274.8,
+    1633.7,
+    300.1,
+    1677.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a24",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    321.3,
+    1638.9,
+    341.4,
+    1677.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a30",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/2",
+   "bbox": [
+    381.6,
+    1639.9,
+    403.9,
+    1676.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a25",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 1,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "3/8",
+   "bbox": [
+    423.2,
+    1631.3,
+    449.8,
+    1677.3
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a26",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/8",
+   "bbox": [
+    460,
+    1635.6,
+    481.3,
+    1675.7
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a27",
+   "kind": "note",
+   "digit": 4,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 5,
+   "dur": "1/2",
+   "bbox": [
+    523,
+    1631.6,
+    545.4,
+    1676.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a28",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    558.9,
+    1629.2,
+    588.1,
+    1674.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a29",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": 2,
+   "dur": "4",
+   "bbox": [
+    659.6,
+    1630.7,
+    688.4,
+    1676.7
+   ],
+   "src": "",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a7",
+   "right": "a8",
+   "type": "|"
+  },
+  {
+   "left": "a16",
+   "right": "a2",
+   "type": "|"
+  },
+  {
+   "left": "a28",
+   "right": "a29",
+   "type": "|"
+  }
+ ],
+ "marks": [
+  {
+   "id": "m1",
+   "type": "上滑音",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m4",
+   "type": "花舌",
+   "target": "a25",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m3",
+   "type": "mp",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m5",
+   "type": "decresc",
+   "target": "a29",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "A",
+ "meter": "4/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation of a scanned page",
+  "source_book": "笛子基础教程-马迪-单册分级",
+  "pdf_page": 178,
+  "page_tags_dpi": 274,
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-12-03T16:48:47"
+ }
+}

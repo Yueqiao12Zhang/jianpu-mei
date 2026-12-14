@@ -1,0 +1,55 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "p0133",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": 10,
+   "dur": "4",
+   "bbox": [
+    650.5,
+    617.5,
+    681.3,
+    663
+   ],
+   "src": "",
+   "note": ""
+  }
+ ],
+ "boundaries": [],
+ "marks": [
+  {
+   "id": "m1",
+   "type": "指揉音",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": null,
+ "meter": null,
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation",
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-11-27T15:48:26"
+ }
+}

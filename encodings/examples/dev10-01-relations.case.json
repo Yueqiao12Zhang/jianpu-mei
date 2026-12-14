@@ -1,0 +1,26 @@
+{
+ "schema": "jner-case-rel/0.1",
+ "score_id": "dev10-01-relations",
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a9",
+   "end": "a10",
+   "cert": "high",
+   "basis": "label fragment.jly writes 3' ( | 3' ); the arc is drawn on page.png (checked by eye)"
+  },
+  {
+   "id": "u1",
+   "kind": "attachment",
+   "type": "trill",
+   "candidates": [
+    "a12",
+    "a13"
+   ],
+   "cert": "low",
+   "basis": "hand-authored fixture"
+  }
+ ]
+}

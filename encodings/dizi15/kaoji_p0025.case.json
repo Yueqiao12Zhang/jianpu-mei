@@ -1,0 +1,25 @@
+{
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a1",
+   "end": "a2",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s2",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a9",
+   "end": "a10",
+   "cert": "high",
+   "basis": ""
+  }
+ ],
+ "header_text": "",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "p0025"
+}

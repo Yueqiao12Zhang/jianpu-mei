@@ -1,0 +1,34 @@
+{
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a1",
+   "end": "a9",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s2",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a18",
+   "end": "a12",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s3",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a11",
+   "end": "a10",
+   "cert": "high",
+   "basis": ""
+  }
+ ],
+ "header_text": "来源p0175：1=G（G调箫筒音作5）",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "madi-p0176"
+}

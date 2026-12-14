@@ -1,0 +1,285 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "test20-16",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": 9,
+   "dur": "4",
+   "bbox": [
+    195.4,
+    86.6,
+    208.1,
+    109.5
+   ],
+   "src": "6",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": null,
+   "dur": "4",
+   "bbox": [
+    328.2,
+    86.6,
+    340.9,
+    109.5
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1",
+   "bbox": [
+    443.2,
+    86.6,
+    455.9,
+    109.5
+   ],
+   "src": "3'",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 14,
+   "dur": "1/2",
+   "bbox": [
+    473.6,
+    86.6,
+    486.3,
+    109.5
+   ],
+   "src": "2'q",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    494.7,
+    86.6,
+    507.4,
+    109.5
+   ],
+   "src": "3'q",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 19,
+   "dur": "1/2",
+   "bbox": [
+    515.7,
+    86.6,
+    528.4,
+    109.5
+   ],
+   "src": "5'q",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    536.8,
+    86.6,
+    549.5,
+    109.5
+   ],
+   "src": "3'q",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 14,
+   "dur": "1/2",
+   "bbox": [
+    557.9,
+    86.6,
+    570.5,
+    109.5
+   ],
+   "src": "2'q",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    578.9,
+    86.6,
+    591.6,
+    109.5
+   ],
+   "src": "3'q",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": 16,
+   "dur": "4",
+   "bbox": [
+    611.3,
+    86.6,
+    624,
+    109.5
+   ],
+   "src": "3'",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": 14,
+   "dur": "4",
+   "bbox": [
+    744.1,
+    86.6,
+    756.8,
+    109.5
+   ],
+   "src": "2'",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a1",
+   "right": "a2",
+   "type": "|"
+  },
+  {
+   "left": "a2",
+   "right": "a3",
+   "type": "|"
+  },
+  {
+   "left": "a9",
+   "right": "a10",
+   "type": "|"
+  },
+  {
+   "left": "a10",
+   "right": "a11",
+   "type": "|"
+  }
+ ],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "Eb",
+ "meter": "4/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "rendered fragment (jianpu-ly 1.891, LilyPond 2.24.4, 150 dpi)",
+  "other_marks": [],
+  "source_sample": "new-QmfTdk6oEGu3uFpkyssiJpJ45bZcbNQx98ouRTAENKj1bE_P2",
+  "part": "QmfTdk6oEGu3uFpkyssiJpJ45bZcbNQx98ouRTAENKj1bE_P2",
+  "bars": [
+   3,
+   7
+  ],
+  "end_barline_rule": "as in the source piece"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "fields": {},
+  "disputes": [],
+  "checked_at": "2026-11-12T15:11:11"
+ }
+}

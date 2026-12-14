@@ -1,0 +1,259 @@
+{
+ "note": "Figure 1 (audit case T04): reference dev10-07 (encodings/gt30/dev10-07.w.json) against one recognizer's output. The output itself is not distributed; these are the recorded scores.",
+ "case": {
+  "case": "T04",
+  "system": "renaissance-t0.70",
+  "set": "dev10",
+  "frag": "dev10-07",
+  "arms": [
+   "-"
+  ],
+  "question": "EER is 0 (every event right) but bar lines are missed: does JNER locate exactly the missing boundaries?"
+ },
+ "metrics": {
+  "run_status": "success",
+  "JNER_core": [
+   5,
+   49
+  ],
+  "N_G": 27,
+  "N_P": 22,
+  "TP": 22,
+  "FP": 0,
+  "FN": 5,
+  "EER": [
+   0,
+   10
+  ],
+  "EER_SDI": [
+   0,
+   0,
+   0
+  ],
+  "SER_written_core": [
+   5,
+   27
+  ],
+  "SER_written_full": [
+   5,
+   27
+  ],
+  "OMR_NED": [
+   32,
+   40
+  ],
+  "boundary_F1": "0",
+  "boundary_counts": {
+   "TP": 0,
+   "FP": 0,
+   "FN": 5,
+   "F1": "0"
+  },
+  "boundary_cond": {
+   "eligible_gaps": 9,
+   "reference_gaps": 9,
+   "TP": 0,
+   "FP": 0,
+   "FN": 5,
+   "F1": "0"
+  },
+  "groups": {
+   "digit": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "N_G": 10,
+    "N_P": 10
+   },
+   "octave": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "N_G": 10,
+    "N_P": 10
+   },
+   "accidental": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "N_G": 0,
+    "N_P": 0
+   },
+   "rhythm": {
+    "TP": 2,
+    "FP": 0,
+    "FN": 0,
+    "N_G": 2,
+    "N_P": 2
+   },
+   "boundary": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 5,
+    "N_G": 5,
+    "N_P": 0
+   }
+  },
+  "optimal_paths": [
+   1,
+   1
+  ],
+  "ambiguous": false,
+  "tonic": [
+   "C",
+   null
+  ],
+  "meter": [
+   "2/4",
+   null
+  ],
+  "W_vs_own_events_edits": 0
+ },
+ "objects": [
+  {
+   "kind": "boundary",
+   "where": 1.6,
+   "ref": "a2|a3",
+   "pred": null,
+   "FN": 1,
+   "FP": 0,
+   "cats": {
+    "barline": 1
+   },
+   "reasons": {
+    "FN:missing": 1
+   },
+   "values": [
+    "FN barline=|"
+   ],
+   "category": "barline",
+   "sig": [
+    "boundary",
+    "a2|a3",
+    null,
+    "barline",
+    1,
+    0,
+    [
+     "FN barline=|"
+    ]
+   ]
+  },
+  {
+   "kind": "boundary",
+   "where": 2.6,
+   "ref": "a3|a4",
+   "pred": null,
+   "FN": 1,
+   "FP": 0,
+   "cats": {
+    "barline": 1
+   },
+   "reasons": {
+    "FN:missing": 1
+   },
+   "values": [
+    "FN barline=|"
+   ],
+   "category": "barline",
+   "sig": [
+    "boundary",
+    "a3|a4",
+    null,
+    "barline",
+    1,
+    0,
+    [
+     "FN barline=|"
+    ]
+   ]
+  },
+  {
+   "kind": "boundary",
+   "where": 4.6,
+   "ref": "a5|a6",
+   "pred": null,
+   "FN": 1,
+   "FP": 0,
+   "cats": {
+    "barline": 1
+   },
+   "reasons": {
+    "FN:missing": 1
+   },
+   "values": [
+    "FN barline=|"
+   ],
+   "category": "barline",
+   "sig": [
+    "boundary",
+    "a5|a6",
+    null,
+    "barline",
+    1,
+    0,
+    [
+     "FN barline=|"
+    ]
+   ]
+  },
+  {
+   "kind": "boundary",
+   "where": 6.6,
+   "ref": "a7|a8",
+   "pred": null,
+   "FN": 1,
+   "FP": 0,
+   "cats": {
+    "barline": 1
+   },
+   "reasons": {
+    "FN:missing": 1
+   },
+   "values": [
+    "FN barline=|"
+   ],
+   "category": "barline",
+   "sig": [
+    "boundary",
+    "a7|a8",
+    null,
+    "barline",
+    1,
+    0,
+    [
+     "FN barline=|"
+    ]
+   ]
+  },
+  {
+   "kind": "boundary",
+   "where": 8.6,
+   "ref": "a9|a10",
+   "pred": null,
+   "FN": 1,
+   "FP": 0,
+   "cats": {
+    "barline": 1
+   },
+   "reasons": {
+    "FN:missing": 1
+   },
+   "values": [
+    "FN barline=|"
+   ],
+   "category": "barline",
+   "sig": [
+    "boundary",
+    "a9|a10",
+    null,
+    "barline",
+    1,
+    0,
+    [
+     "FN barline=|"
+    ]
+   ]
+  }
+ ]
+}

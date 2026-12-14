@@ -1,0 +1,1261 @@
+{
+ "headline": {
+  "dizi": {
+   "files": 15,
+   "rng_pass": 15,
+   "subset_pass": 15,
+   "full_pass": 15,
+   "full_errors": 0,
+   "full_warnings": 0,
+   "compared": 2588,
+   "equal": 2378,
+   "declared": {
+    "bbox rounded outward to integer pixels": 148,
+    "rel not written (profile §3: no 1= tonic, no single Western value, ...)": 56,
+    "grace bbox rounded outward to integer pixels": 6
+   },
+   "DIFF": 0,
+   "profile_pass": 15
+  },
+  "gt30": {
+   "files": 30,
+   "rng_pass": 30,
+   "subset_pass": 30,
+   "full_pass": 30,
+   "full_errors": 0,
+   "full_warnings": 0,
+   "compared": 6990,
+   "equal": 6018,
+   "declared": {
+    "bbox rounded outward to integer pixels": 457,
+    "src not carried": 515
+   },
+   "DIFF": 0,
+   "profile_pass": 30
+  },
+  "fixtures": {
+   "files": 7,
+   "rng_pass": 7,
+   "subset_pass": 7,
+   "full_pass": 7,
+   "full_errors": 0,
+   "full_warnings": 0,
+   "compared": 559,
+   "equal": 557,
+   "declared": {
+    "text XML 1.0 cannot hold, refused with a warning": 2
+   },
+   "DIFF": 0,
+   "profile_pass": 7
+  },
+  "dizi_text": {
+   "anchor note": {
+    "items": 150,
+    "nonempty": 17,
+    "nonempty_equal": 17,
+    "nonempty_declared_refusal": 0
+   },
+   "mark note": {
+    "items": 51,
+    "nonempty": 2,
+    "nonempty_equal": 2,
+    "nonempty_declared_refusal": 0
+   },
+   "relation basis": {
+    "items": 41,
+    "nonempty": 0,
+    "nonempty_equal": 0,
+    "nonempty_declared_refusal": 0
+   },
+   "header text": {
+    "items": 15,
+    "nonempty": 4,
+    "nonempty_equal": 4,
+    "nonempty_declared_refusal": 0
+   }
+  },
+  "dizi_uncertainty_present": {
+   "relations_cert_not_high": 0,
+   "candidate_attachments": 0,
+   "relations_with_basis": 0,
+   "marks_target_unknown": 0
+  }
+ },
+ "by_group": {
+  "dizi": {
+   "files": 15,
+   "rng_pass": 15,
+   "subset_pass": 15,
+   "full_pass": 15,
+   "full_errors": 0,
+   "full_warnings": 0,
+   "compared": 2588,
+   "equal": 2378,
+   "declared": {
+    "bbox rounded outward to integer pixels": 148,
+    "rel not written (profile §3: no 1= tonic, no single Western value, ...)": 56,
+    "grace bbox rounded outward to integer pixels": 6
+   },
+   "DIFF": [],
+   "fields": {
+    "anchor.accidental": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.aug_dots": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.bbox": {
+     "compared": 150,
+     "equal": 2,
+     "declared": 148,
+     "DIFF": 0
+    },
+    "anchor.dashes": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.digit": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.dur": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.id": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.kind": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.note": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.octave_down": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.octave_up": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.order": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.rel": {
+     "compared": 150,
+     "equal": 94,
+     "declared": 56,
+     "DIFF": 0
+    },
+    "anchor.src": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.underline": {
+     "compared": 150,
+     "equal": 150,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "boundary": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "capabilities": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.basis": {
+     "compared": 41,
+     "equal": 41,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.gap": {
+     "compared": 11,
+     "equal": 11,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.grace": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.grace.bbox": {
+     "compared": 7,
+     "equal": 1,
+     "declared": 6,
+     "DIFF": 0
+    },
+    "case.header_text": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.scope": {
+     "compared": 23,
+     "equal": 23,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "end_barline": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.note": {
+     "compared": 51,
+     "equal": 51,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.src": {
+     "compared": 51,
+     "equal": 51,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.target": {
+     "compared": 51,
+     "equal": 51,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.type": {
+     "compared": 51,
+     "equal": 51,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "meter": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "provenance": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "review": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "score_id": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "side": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "start_barline": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "status": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "tonic": {
+     "compared": 15,
+     "equal": 15,
+     "declared": 0,
+     "DIFF": 0
+    }
+   },
+   "profile_pass": 15
+  },
+  "gt30": {
+   "files": 30,
+   "rng_pass": 30,
+   "subset_pass": 30,
+   "full_pass": 30,
+   "full_errors": 0,
+   "full_warnings": 0,
+   "compared": 6990,
+   "equal": 6018,
+   "declared": {
+    "bbox rounded outward to integer pixels": 457,
+    "src not carried": 515
+   },
+   "DIFF": [],
+   "fields": {
+    "anchor.accidental": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.aug_dots": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.bbox": {
+     "compared": 457,
+     "equal": 0,
+     "declared": 457,
+     "DIFF": 0
+    },
+    "anchor.dashes": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.digit": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.dur": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.id": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.kind": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.note": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.octave_down": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.octave_up": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.order": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.rel": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.src": {
+     "compared": 457,
+     "equal": 0,
+     "declared": 457,
+     "DIFF": 0
+    },
+    "anchor.underline": {
+     "compared": 457,
+     "equal": 457,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "boundary": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "capabilities": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "end_barline": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.note": {
+     "compared": 58,
+     "equal": 58,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.src": {
+     "compared": 58,
+     "equal": 0,
+     "declared": 58,
+     "DIFF": 0
+    },
+    "mark.target": {
+     "compared": 58,
+     "equal": 58,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.type": {
+     "compared": 58,
+     "equal": 58,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "meter": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "provenance": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "review": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "score_id": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "side": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "start_barline": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "status": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "tonic": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    }
+   },
+   "profile_pass": 30
+  },
+  "fixtures": {
+   "files": 7,
+   "rng_pass": 7,
+   "subset_pass": 7,
+   "full_pass": 7,
+   "full_errors": 0,
+   "full_warnings": 0,
+   "compared": 559,
+   "equal": 557,
+   "declared": {
+    "text XML 1.0 cannot hold, refused with a warning": 2
+   },
+   "DIFF": [],
+   "fields": {
+    "anchor.accidental": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.aug_dots": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.bbox": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.dashes": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.digit": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.dur": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.id": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.kind": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.note": {
+     "compared": 30,
+     "equal": 28,
+     "declared": 2,
+     "DIFF": 0
+    },
+    "anchor.octave_down": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.octave_up": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.order": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.rel": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.src": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "anchor.underline": {
+     "compared": 30,
+     "equal": 30,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "boundary": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "capabilities": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.basis": {
+     "compared": 12,
+     "equal": 12,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.candidates": {
+     "compared": 4,
+     "equal": 4,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.gap": {
+     "compared": 2,
+     "equal": 2,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.grace": {
+     "compared": 2,
+     "equal": 2,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.grace.bbox": {
+     "compared": 2,
+     "equal": 2,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.header_text": {
+     "compared": 5,
+     "equal": 5,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "case.scope": {
+     "compared": 4,
+     "equal": 4,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "end_barline": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.note": {
+     "compared": 6,
+     "equal": 6,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.src": {
+     "compared": 6,
+     "equal": 6,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.target": {
+     "compared": 6,
+     "equal": 6,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "mark.type": {
+     "compared": 6,
+     "equal": 6,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "meter": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "provenance": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "review": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "score_id": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "side": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "start_barline": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "status": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    },
+    "tonic": {
+     "compared": 7,
+     "equal": 7,
+     "declared": 0,
+     "DIFF": 0
+    }
+   },
+   "profile_pass": 7
+  }
+ },
+ "dizi_marks_by_type": {
+  "K": {
+   "mark.type.compared": 4,
+   "mark.type.equal": 4,
+   "mark.target.compared": 4,
+   "mark.target.equal": 4,
+   "mark.note.compared": 4,
+   "mark.note.equal": 4,
+   "note.nonempty": 0
+  },
+  "T": {
+   "mark.type.compared": 10,
+   "mark.type.equal": 10,
+   "mark.target.compared": 10,
+   "mark.target.equal": 10,
+   "mark.note.compared": 10,
+   "mark.note.equal": 10,
+   "note.nonempty": 0
+  },
+  "accent": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "decresc": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "f": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "mp": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "prall": {
+   "mark.type.compared": 2,
+   "mark.type.equal": 2,
+   "mark.target.compared": 2,
+   "mark.target.equal": 2,
+   "mark.note.compared": 2,
+   "mark.note.equal": 2,
+   "note.nonempty": 2
+  },
+  "trill": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "上历音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "上滑音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "剁音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "叠音": {
+   "mark.type.compared": 5,
+   "mark.type.equal": 5,
+   "mark.target.compared": 5,
+   "mark.target.equal": 5,
+   "mark.note.compared": 5,
+   "mark.note.equal": 5,
+   "note.nonempty": 0
+  },
+  "吐音": {
+   "mark.type.compared": 12,
+   "mark.type.equal": 12,
+   "mark.target.compared": 12,
+   "mark.target.equal": 12,
+   "mark.note.compared": 12,
+   "mark.note.equal": 12,
+   "note.nonempty": 0
+  },
+  "打音": {
+   "mark.type.compared": 5,
+   "mark.type.equal": 5,
+   "mark.target.compared": 5,
+   "mark.target.equal": 5,
+   "mark.note.compared": 5,
+   "mark.note.equal": 5,
+   "note.nonempty": 0
+  },
+  "指揉音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "气震音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "花舌": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "装饰性滑音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  },
+  "赠音": {
+   "mark.type.compared": 1,
+   "mark.type.equal": 1,
+   "mark.target.compared": 1,
+   "mark.target.equal": 1,
+   "mark.note.compared": 1,
+   "mark.note.equal": 1,
+   "note.nonempty": 0
+  }
+ },
+ "dizi_relations_by_kind_type": {
+  "gap:breath": {
+   "type.compared": 10,
+   "type.equal": 10,
+   "after.compared": 10,
+   "after.equal": 10,
+   "bar.compared": 10,
+   "bar.equal": 10,
+   "cert.compared": 10,
+   "cert.equal": 10,
+   "basis.compared": 10,
+   "basis.equal": 10
+  },
+  "gap:循环换气": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "after.compared": 1,
+   "after.equal": 1,
+   "bar.compared": 1,
+   "bar.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "grace:单倚音": {
+   "type.compared": 6,
+   "type.equal": 6,
+   "target.compared": 6,
+   "target.equal": 6,
+   "side.compared": 6,
+   "side.equal": 6,
+   "cert.compared": 6,
+   "cert.equal": 6,
+   "notes.compared": 6,
+   "notes.equal": 6,
+   "basis.compared": 6,
+   "basis.equal": 6
+  },
+  "grace:复倚音": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "target.compared": 1,
+   "target.equal": 1,
+   "side.compared": 1,
+   "side.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "notes.compared": 1,
+   "notes.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "scope:slur": {
+   "type.compared": 13,
+   "type.equal": 13,
+   "start.compared": 13,
+   "start.equal": 13,
+   "end.compared": 13,
+   "end.equal": 13,
+   "cert.compared": 13,
+   "cert.equal": 13,
+   "basis.compared": 13,
+   "basis.equal": 13
+  },
+  "scope:tie": {
+   "type.compared": 3,
+   "type.equal": 3,
+   "start.compared": 3,
+   "start.equal": 3,
+   "end.compared": 3,
+   "end.equal": 3,
+   "cert.compared": 3,
+   "cert.equal": 3,
+   "basis.compared": 3,
+   "basis.equal": 3
+  },
+  "scope:上滑音": {
+   "type.compared": 3,
+   "type.equal": 3,
+   "start.compared": 3,
+   "start.equal": 3,
+   "end.compared": 3,
+   "end.equal": 3,
+   "cert.compared": 3,
+   "cert.equal": 3,
+   "basis.compared": 3,
+   "basis.equal": 3
+  },
+  "scope:下滑音": {
+   "type.compared": 4,
+   "type.equal": 4,
+   "start.compared": 4,
+   "start.equal": 4,
+   "end.compared": 4,
+   "end.equal": 4,
+   "cert.compared": 4,
+   "cert.equal": 4,
+   "basis.compared": 4,
+   "basis.equal": 4
+  }
+ },
+ "fixture_relations": {
+  "attachment:fermata:medium": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "candidates.compared": 1,
+   "candidates.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "attachment:staccato:unknown": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "candidates.compared": 1,
+   "candidates.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "attachment:trill:low": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "candidates.compared": 1,
+   "candidates.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "attachment:打音:medium": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "candidates.compared": 1,
+   "candidates.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "gap:breath:low": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "after.compared": 1,
+   "after.equal": 1,
+   "bar.compared": 1,
+   "bar.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "gap:循环换气:medium": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "after.compared": 1,
+   "after.equal": 1,
+   "bar.compared": 1,
+   "bar.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "grace:单倚音:medium": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "target.compared": 1,
+   "target.equal": 1,
+   "side.compared": 1,
+   "side.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "notes.compared": 1,
+   "notes.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "grace:复倚音:low": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "target.compared": 1,
+   "target.equal": 1,
+   "side.compared": 1,
+   "side.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "notes.compared": 1,
+   "notes.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "scope:slur:high": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "start.compared": 1,
+   "start.equal": 1,
+   "end.compared": 1,
+   "end.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "scope:slur:medium": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "start.compared": 1,
+   "start.equal": 1,
+   "end.compared": 1,
+   "end.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "scope:tie:low": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "start.compared": 1,
+   "start.equal": 1,
+   "end.compared": 1,
+   "end.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  },
+  "scope:下滑音:low": {
+   "type.compared": 1,
+   "type.equal": 1,
+   "start.compared": 1,
+   "start.equal": 1,
+   "end.compared": 1,
+   "end.equal": 1,
+   "cert.compared": 1,
+   "cert.equal": 1,
+   "basis.compared": 1,
+   "basis.equal": 1
+  }
+ },
+ "text": {
+  "dizi": {
+   "anchor note": {
+    "items": 150,
+    "nonempty": 17,
+    "nonempty_equal": 17,
+    "nonempty_declared_refusal": 0
+   },
+   "mark note": {
+    "items": 51,
+    "nonempty": 2,
+    "nonempty_equal": 2,
+    "nonempty_declared_refusal": 0
+   },
+   "relation basis": {
+    "items": 41,
+    "nonempty": 0,
+    "nonempty_equal": 0,
+    "nonempty_declared_refusal": 0
+   },
+   "header text": {
+    "items": 15,
+    "nonempty": 4,
+    "nonempty_equal": 4,
+    "nonempty_declared_refusal": 0
+   }
+  },
+  "fixtures": {
+   "anchor note": {
+    "items": 30,
+    "nonempty": 7,
+    "nonempty_equal": 5,
+    "nonempty_declared_refusal": 2
+   },
+   "mark note": {
+    "items": 6,
+    "nonempty": 6,
+    "nonempty_equal": 6,
+    "nonempty_declared_refusal": 0
+   },
+   "relation basis": {
+    "items": 12,
+    "nonempty": 11,
+    "nonempty_equal": 11,
+    "nonempty_declared_refusal": 0
+   },
+   "header text": {
+    "items": 5,
+    "nonempty": 1,
+    "nonempty_equal": 1,
+    "nonempty_declared_refusal": 0
+   }
+  },
+  "gt30": {
+   "anchor note": {
+    "items": 457,
+    "nonempty": 0,
+    "nonempty_equal": 0,
+    "nonempty_declared_refusal": 0
+   },
+   "mark note": {
+    "items": 58,
+    "nonempty": 0,
+    "nonempty_equal": 0,
+    "nonempty_declared_refusal": 0
+   },
+   "relation basis": {
+    "items": 0,
+    "nonempty": 0,
+    "nonempty_equal": 0,
+    "nonempty_declared_refusal": 0
+   },
+   "header text": {
+    "items": 0,
+    "nonempty": 0,
+    "nonempty_equal": 0,
+    "nonempty_declared_refusal": 0
+   }
+  }
+ },
+ "dizi_uncertainty_present": {
+  "relations_cert_not_high": 0,
+  "candidate_attachments": 0,
+  "relations_with_basis": 0,
+  "marks_target_unknown": 0
+ }
+}

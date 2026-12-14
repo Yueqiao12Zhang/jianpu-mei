@@ -1,0 +1,453 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "p0025",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    89.5,
+    661.6,
+    106.1,
+    682.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -12,
+   "dur": "1/4",
+   "bbox": [
+    106,
+    660.5,
+    119.5,
+    682.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/4",
+   "bbox": [
+    119.1,
+    661,
+    135,
+    683.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/4",
+   "bbox": [
+    135.5,
+    661.5,
+    150.8,
+    682.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1/4",
+   "bbox": [
+    176.7,
+    662,
+    192.3,
+    683.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/4",
+   "bbox": [
+    191.9,
+    660.4,
+    206.3,
+    683.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/4",
+   "bbox": [
+    207.1,
+    660.9,
+    219.4,
+    682.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    223.1,
+    661.9,
+    234.5,
+    682.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    259.9,
+    662.4,
+    277.6,
+    683.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/4",
+   "bbox": [
+    277.9,
+    662.9,
+    291.4,
+    682.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/4",
+   "bbox": [
+    292.4,
+    662.9,
+    304.3,
+    682
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a12",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/4",
+   "bbox": [
+    305.7,
+    662.4,
+    318.8,
+    682.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a13",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1/4",
+   "bbox": [
+    349.2,
+    662.4,
+    361.2,
+    682.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a14",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/4",
+   "bbox": [
+    364.4,
+    662.4,
+    377.4,
+    683.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a15",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/4",
+   "bbox": [
+    378.9,
+    661.9,
+    391.2,
+    682.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a16",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    393.5,
+    664.4,
+    405.2,
+    683.4
+   ],
+   "src": "",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a8",
+   "right": "a9",
+   "type": "|"
+  }
+ ],
+ "marks": [
+  {
+   "id": "m1",
+   "type": "吐音",
+   "target": "a3",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m2",
+   "type": "吐音",
+   "target": "a4",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m3",
+   "type": "吐音",
+   "target": "a5",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m4",
+   "type": "吐音",
+   "target": "a6",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m5",
+   "type": "吐音",
+   "target": "a7",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m6",
+   "type": "吐音",
+   "target": "a8",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m7",
+   "type": "吐音",
+   "target": "a11",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m8",
+   "type": "吐音",
+   "target": "a12",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m9",
+   "type": "吐音",
+   "target": "a13",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m10",
+   "type": "吐音",
+   "target": "a14",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m11",
+   "type": "吐音",
+   "target": "a15",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m12",
+   "type": "吐音",
+   "target": "a16",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": null,
+ "meter": null,
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation",
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-11-27T15:48:42"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "relations": [
+  {
+   "id": "b1",
+   "kind": "gap",
+   "type": "循环换气",
+   "after": "a1",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  }
+ ],
+ "header_text": "",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "p0145"
+}

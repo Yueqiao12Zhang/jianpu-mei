@@ -1,0 +1,16 @@
+{
+ "relations": [
+  {
+   "id": "b1",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a6",
+   "bar": null,
+   "cert": "high",
+   "basis": ""
+  }
+ ],
+ "header_text": "1=C（C调曲笛 筒音作5）",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "madi-p0187"
+}

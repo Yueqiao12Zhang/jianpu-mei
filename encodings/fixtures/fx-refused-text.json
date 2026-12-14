@@ -1,0 +1,56 @@
+{
+ "purpose": "text XML 1.0 cannot hold unchanged: the writer must refuse it with a warning (expected loss)",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-refused-text",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 0,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": "windows\r\nline end"
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 2,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 2,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": "bell\u0007"
+   }
+  ],
+  "boundaries": [],
+  "marks": [],
+  "start_barline": null,
+  "end_barline": null,
+  "tonic": "C",
+  "meter": null,
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": null
+}

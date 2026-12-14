@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>fx-uncertain-scope</title>
+   </titleStmt>
+   <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.basis" plist="#s1">arc end is above the gap between a3 and a4; read as a3</annot>
+    <annot type="jp.text.basis" plist="#s2">same pitch? the printed a4 is 4, so a tie is unlikely; kept as printed</annot>
+    <annot type="jp.text.basis" plist="#s3">下滑音 line could end on a5 or a6</annot>
+   </notesStmt>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material_type": "hand_authored_fixture", "experiment": "mei_extension_v01"}, "review": {}}</extMeta>
+ </meiHead>
+ <music>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false">
+        <keySig pname="c" />
+        <meterSig count="3" unit="4" />
+       </staffDef>
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="1" pname="c" oct="4" accid.ges="n" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a2" deg="2" pname="d" oct="4" accid.ges="n" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a3" deg="3" pname="e" oct="4" accid.ges="n" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <unclear cert="medium">
+        <slur xml:id="s1" startid="#a1" endid="#a3" staff="1" />
+       </unclear>
+       <unclear cert="low">
+        <tie xml:id="s2" startid="#a3" endid="#a4" staff="1" />
+       </unclear>
+      </measure>
+      <measure right="end">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a4" deg="4" pname="f" oct="4" accid.ges="n" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a5" deg="5" pname="g" oct="4" accid.ges="n" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a6" deg="6" pname="a" oct="4" accid.ges="n" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <unclear cert="low">
+        <annot xml:id="s3" startid="#a4" endid="#a6" type="jp.scope.下滑音" />
+       </unclear>
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

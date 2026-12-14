@@ -1,0 +1,264 @@
+excerpt,family,object,detail,jner_core,jner_core_edits,jner_dizi,jner_dizi_edits,ser_dizi,ser_dizi_edits,omr_ned,omr_ned_cost,eer_edits,presence_fp_fn,joint_fp_fn,rel_scope_fp_fn,rel_grace_fp_fn,rel_gap_fp_fn,rel_attachment_fp_fn,ambiguous_alignment
+kaoji/p0013,scope_end_shift,s1,slur a1..a8 -> a1..a9,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_confuse,s1,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_drop,s1,slur a1..a8 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0013,scope_end_shift,s2,slur a9..a17 -> a9..a20,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_confuse,s2,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_drop,s2,slur a9..a17 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0013,gap_shift,b1,breath after a8 -> after a7,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+kaoji/p0013,gap_drop,b1,breath after a8 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+kaoji/p0013,gap_shift,b2,breath after a17 -> after a16,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+kaoji/p0013,gap_drop,b2,breath after a17 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+kaoji/p0013,scope_end_shift,s3,slur a20..a29 -> a20..a30,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_confuse,s3,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_drop,s3,slur a20..a29 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0013,scope_end_shift,s4,slur a30..a37 -> a30..a38,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_confuse,s4,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_drop,s4,slur a30..a37 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0013,scope_end_shift,s5,tie a36..a37 -> a36..a38,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_confuse,s5,tie -> slur,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0013,scope_drop,s5,tie a36..a37 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0013,gap_shift,b3,breath after a29 -> after a28,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+kaoji/p0013,gap_drop,b3,breath after a29 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+kaoji/p0013,core_digit,a1,6 -> 7,0.012,2,0.012,2,0.012,1,0.030,6,1,0,0,0,0,0,0,False
+kaoji/p0025,mark_drop,m1,吐音@a3 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m1,吐音@a3 -> @a4,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m1,吐音 -> 单吐@a3,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m2,吐音@a4 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m2,吐音@a4 -> @a5,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m2,吐音 -> 单吐@a4,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m3,吐音@a5 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m3,吐音@a5 -> @a6,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m3,吐音 -> 单吐@a5,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m4,吐音@a6 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m4,吐音@a6 -> @a7,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m4,吐音 -> 单吐@a6,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m5,吐音@a7 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m5,吐音@a7 -> @a8,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m5,吐音 -> 单吐@a7,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m6,吐音@a8 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m6,吐音@a8 -> @a9,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m6,吐音 -> 单吐@a8,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m7,吐音@a11 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m7,吐音@a11 -> @a12,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m7,吐音 -> 单吐@a11,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m8,吐音@a12 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m8,吐音@a12 -> @a13,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m8,吐音 -> 单吐@a12,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m9,吐音@a13 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m9,吐音@a13 -> @a14,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m9,吐音 -> 单吐@a13,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m10,吐音@a14 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m10,吐音@a14 -> @a15,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m10,吐音 -> 单吐@a14,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m11,吐音@a15 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m11,吐音@a15 -> @a16,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m11,吐音 -> 单吐@a15,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,mark_drop,m12,吐音@a16 deleted,0.000,0,0.008,1,0.015,1,0.000,0,0,1,1,0,0,0,0,False
+kaoji/p0025,mark_retarget,m12,吐音@a16 -> @a15,0.000,0,0.015,2,0.030,2,0.000,0,0,0,2,0,0,0,0,False
+kaoji/p0025,mark_confuse,m12,吐音 -> 单吐@a16,0.000,0,0.015,2,0.015,1,0.000,0,0,2,2,0,0,0,0,False
+kaoji/p0025,scope_end_shift,s1,slur a1..a2 -> a1..a3,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0025,scope_confuse,s1,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0025,scope_drop,s1,slur a1..a2 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0025,scope_end_shift,s2,slur a9..a10 -> a9..a11,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0025,scope_confuse,s2,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+kaoji/p0025,scope_drop,s2,slur a9..a10 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+kaoji/p0025,core_digit,a1,6 -> 7,0.019,2,0.015,2,0.015,1,0.062,8,1,0,0,0,0,0,0,False
+madi/p0075,mark_drop,m9,T@a1 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m9,T@a1 -> @a2,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m9,T -> K@a1,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m10,T@a2 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m10,T@a2 -> @a3,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m10,T -> K@a2,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m11,T@a3 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m11,T@a3 -> @a4,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m11,T -> K@a3,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m12,T@a4 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m12,T@a4 -> @a5,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m12,T -> K@a4,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m13,T@a5 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m13,T@a5 -> @a6,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m13,T -> K@a5,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m14,K@a6 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m14,K@a6 -> @a7,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m14,K -> T@a6,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m15,T@a7 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m15,T@a7 -> @a8,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m15,T -> K@a7,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,mark_drop,m8,K@a8 deleted,0.000,0,0.015,1,0.030,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0075,mark_retarget,m8,K@a8 -> @a7,0.000,0,0.030,2,0.061,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0075,mark_confuse,m8,K -> T@a8,0.000,0,0.030,2,0.030,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0075,core_digit,a1,7 -> 1,0.040,2,0.030,2,0.030,1,0.500,24,1,0,0,0,0,0,0,False
+madi/p0078,mark_drop,m7,T@a1 deleted,0.000,0,0.018,1,0.036,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0078,mark_retarget,m7,T@a1 -> @a2,0.000,0,0.036,2,0.071,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0078,mark_confuse,m7,T -> K@a1,0.000,0,0.036,2,0.036,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0078,mark_drop,m8,T@a2 deleted,0.000,0,0.018,1,0.036,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0078,mark_retarget,m8,T@a2 -> @a3,0.000,0,0.036,2,0.071,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0078,mark_confuse,m8,T -> K@a2,0.000,0,0.036,2,0.036,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0078,mark_drop,m9,K@a3 deleted,0.000,0,0.018,1,0.036,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0078,mark_retarget,m9,K@a3 -> @a4,0.000,0,0.036,2,0.071,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0078,mark_confuse,m9,K -> T@a3,0.000,0,0.036,2,0.036,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0078,mark_drop,m10,T@a4 deleted,0.000,0,0.018,1,0.036,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0078,mark_retarget,m10,T@a4 -> @a5,0.000,0,0.036,2,0.071,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0078,mark_confuse,m10,T -> K@a4,0.000,0,0.036,2,0.036,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0078,mark_drop,m11,T@a5 deleted,0.000,0,0.018,1,0.036,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0078,mark_retarget,m11,T@a5 -> @a6,0.000,0,0.036,2,0.071,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0078,mark_confuse,m11,T -> K@a5,0.000,0,0.036,2,0.036,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0078,mark_drop,m6,K@a6 deleted,0.000,0,0.018,1,0.036,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0078,mark_retarget,m6,K@a6 -> @a5,0.000,0,0.036,2,0.071,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0078,mark_confuse,m6,K -> T@a6,0.000,0,0.036,2,0.036,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0078,gap_shift,b1,breath after a1 -> after a2,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0078,gap_drop,b1,breath after a1 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0078,core_digit,a1,6 -> 7,0.045,2,0.036,2,0.036,1,0.136,6,1,0,0,0,0,0,0,False
+madi/p0079,mark_drop,m1,上历音@a1 deleted,0.000,0,0.143,1,0.250,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0079,mark_confuse,m1,上历音 -> 下历音@a1,0.000,0,0.250,2,0.250,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0079,grace_digit,g1,grace a2 5 -> 6,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0079,grace_drop,g1,单倚音 on a1 deleted (1 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,1,0,0,False
+madi/p0079,core_digit,a1,1 -> 2,0.333,2,0.250,2,0.250,1,1.000,4,1,0,0,0,0,0,0,False
+madi/p0081,scope_end_shift,s1,下滑音 a8..a9 -> a8..a10,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_confuse,s1,下滑音 -> 上滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_drop,s1,下滑音 a8..a9 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0081,scope_end_shift,s2,下滑音 a1..a2 -> a1..a3,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_confuse,s2,下滑音 -> 上滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_drop,s2,下滑音 a1..a2 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0081,scope_end_shift,s3,上滑音 a4..a5 -> a4..a6,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_confuse,s3,上滑音 -> 下滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_drop,s3,上滑音 a4..a5 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0081,scope_end_shift,s4,tie a5..a6 -> a5..a7,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_confuse,s4,tie -> slur,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_drop,s4,tie a5..a6 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0081,scope_end_shift,s5,tie a6..a7 -> a6..a9,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_confuse,s5,tie -> slur,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0081,scope_drop,s5,tie a6..a7 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0081,gap_shift,b1,breath after a7 -> after a6,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0081,gap_drop,b1,breath after a7 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0081,grace_digit,g1,grace a8 4 -> 5,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0081,grace_drop,g1,单倚音 on a9 deleted (1 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,1,0,0,False
+madi/p0081,core_digit,a1,1 -> 2,0.036,2,0.036,2,0.036,1,0.115,6,1,0,0,0,0,0,0,False
+madi/p0083,mark_drop,m1,赠音@a1 deleted,0.000,0,0.040,1,0.077,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0083,mark_retarget,m1,赠音@a1 -> @a3,0.000,0,0.077,2,0.154,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0083,mark_drop,m2,剁音@a3 deleted,0.000,0,0.040,1,0.077,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0083,mark_retarget,m2,剁音@a3 -> @a1,0.000,0,0.077,2,0.154,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0083,gap_shift,b1,breath after a2 -> after a3,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0083,gap_drop,b1,breath after a2 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0083,grace_digit,g1,grace a2 1 -> 2,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0083,grace_drop,g1,单倚音 on a1 deleted (1 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,1,1,0,False
+madi/p0083,grace_retarget,g2,单倚音 (before) a3 -> a1,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0083,grace_digit,g2,grace a4 1 -> 2,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0083,grace_drop,g2,单倚音 on a3 deleted (1 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,1,0,0,False
+madi/p0083,core_digit,a1,5 -> 6,0.091,2,0.077,2,0.077,1,0.182,4,1,0,0,0,0,0,0,False
+madi/p0084,mark_drop,m1,打音@a2 deleted,0.000,0,0.020,1,0.038,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0084,mark_retarget,m1,打音@a2 -> @a3,0.000,0,0.038,2,0.077,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0084,mark_confuse,m1,打音 -> 叠音@a2,0.000,0,0.038,2,0.038,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0084,mark_drop,m2,打音@a3 deleted,0.000,0,0.020,1,0.038,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0084,mark_retarget,m2,打音@a3 -> @a4,0.000,0,0.038,2,0.077,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0084,mark_confuse,m2,打音 -> 叠音@a3,0.000,0,0.038,2,0.038,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0084,mark_drop,m3,打音@a4 deleted,0.000,0,0.020,1,0.038,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0084,mark_retarget,m3,打音@a4 -> @a5,0.000,0,0.038,2,0.077,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0084,mark_confuse,m3,打音 -> 叠音@a4,0.000,0,0.038,2,0.038,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0084,mark_drop,m4,叠音@a7 deleted,0.000,0,0.020,1,0.038,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0084,mark_retarget,m4,叠音@a7 -> @a8,0.000,0,0.038,2,0.077,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0084,mark_confuse,m4,叠音 -> 打音@a7,0.000,0,0.038,2,0.038,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0084,mark_drop,m5,叠音@a9 deleted,0.000,0,0.020,1,0.038,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0084,mark_retarget,m5,叠音@a9 -> @a8,0.000,0,0.038,2,0.077,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0084,mark_confuse,m5,叠音 -> 打音@a9,0.000,0,0.038,2,0.038,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0084,gap_shift,b1,breath after a5 -> after a4,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0084,gap_drop,b1,breath after a5 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0084,core_digit,a1,1 -> 2,0.048,2,0.038,2,0.038,1,0.083,4,1,0,0,0,0,0,0,False
+madi/p0133,mark_drop,m1,指揉音@a1 deleted,0.000,0,0.091,1,0.167,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0133,core_digit,a1,7 -> 1,0.200,2,0.167,2,0.167,1,1.000,6,1,0,0,0,0,0,0,False
+madi/p0134,mark_drop,m1,气震音@a1 deleted,0.000,0,0.091,1,0.167,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0134,core_digit,a1,5 -> 6,0.200,2,0.167,2,0.167,1,1.000,4,1,0,0,0,0,0,0,False
+madi/p0135,mark_drop,m1,装饰性滑音@a1 deleted,0.000,0,0.333,1,0.500,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0135,scope_confuse,s1,下滑音 -> 上滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0135,scope_drop,s1,下滑音 a3..a1 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0135,grace_digit,g1,grace a3 3 -> 4,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0135,grace_drop,g1,复倚音 on a1 deleted (2 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,1,0,0,False
+madi/p0135,core_digit,a1,3 -> 4,1.000,2,0.500,2,0.500,1,1.000,4,1,0,0,0,0,0,0,False
+madi/p0145,gap_drop,b1,循环换气 after a1 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0145,core_digit,a1,5 -> 6,0.250,2,0.250,2,0.250,1,1.000,4,1,0,0,0,0,0,0,False
+madi/p0176,mark_drop,m5,trill@a16 deleted,0.000,0,0.010,1,0.019,1,0.009,1,0,1,1,0,0,0,0,False
+madi/p0176,mark_retarget,m5,trill@a16 -> @a15,0.000,0,0.019,2,0.038,2,0.017,2,0,0,2,0,0,0,0,False
+madi/p0176,mark_confuse,m5,trill -> prall@a16,0.000,0,0.019,2,0.019,1,0.009,1,0,2,2,0,0,0,0,False
+madi/p0176,mark_drop,m7,prall@a4 deleted,0.000,0,0.010,1,0.019,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0176,mark_retarget,m7,prall@a4 -> @a5,0.000,0,0.019,2,0.038,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0176,mark_confuse,m7,prall -> trill@a4,0.000,0,0.019,2,0.019,1,0.008,1,0,2,2,0,0,0,0,False
+madi/p0176,mark_drop,m6,叠音@a10 deleted,0.000,0,0.010,1,0.019,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0176,mark_retarget,m6,叠音@a10 -> @a1,0.000,0,0.019,2,0.038,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0176,mark_confuse,m6,叠音 -> 打音@a10,0.000,0,0.019,2,0.019,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0176,mark_drop,m8,叠音@a7 deleted,0.000,0,0.010,1,0.019,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0176,mark_retarget,m8,叠音@a7 -> @a8,0.000,0,0.019,2,0.038,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0176,mark_confuse,m8,叠音 -> 打音@a7,0.000,0,0.019,2,0.019,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0176,mark_drop,m9,叠音@a9 deleted,0.000,0,0.010,1,0.019,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0176,mark_retarget,m9,叠音@a9 -> @a8,0.000,0,0.019,2,0.038,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0176,mark_confuse,m9,叠音 -> 打音@a9,0.000,0,0.019,2,0.019,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0176,scope_end_shift,s1,slur a1..a9 -> a10..a9,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0176,scope_confuse,s1,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0176,scope_drop,s1,slur a1..a9 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0176,scope_end_shift,s2,slur a18..a12 -> a18..a11,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0176,scope_confuse,s2,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0176,scope_drop,s2,slur a18..a12 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0176,scope_end_shift,s3,slur a11..a10 -> a11..a1,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0176,scope_confuse,s3,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0176,scope_drop,s3,slur a11..a10 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0176,core_digit,a18,5 -> 6,0.021,2,0.019,2,0.019,1,0.034,4,1,0,0,0,0,0,0,False
+madi/p0178,mark_drop,m1,上滑音@a1 deleted,0.000,0,0.006,1,0.012,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0178,mark_retarget,m1,上滑音@a1 -> @a3,0.000,0,0.012,2,0.025,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0178,mark_confuse,m1,上滑音 -> 下滑音@a1,0.000,0,0.012,2,0.012,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0178,mark_drop,m4,花舌@a25 deleted,0.000,0,0.006,1,0.012,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0178,mark_retarget,m4,花舌@a25 -> @a26,0.000,0,0.012,2,0.025,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0178,mark_drop,m3,mp@a1 deleted,0.000,0,0.006,1,0.012,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0178,mark_retarget,m3,mp@a1 -> @a3,0.000,0,0.012,2,0.025,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0178,mark_confuse,m3,mp -> mf@a1,0.000,0,0.012,2,0.012,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0178,mark_drop,m5,decresc@a29 deleted,0.000,0,0.006,1,0.012,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0178,mark_retarget,m5,decresc@a29 -> @a28,0.000,0,0.012,2,0.025,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0178,mark_confuse,m5,decresc -> cresc@a29,0.000,0,0.012,2,0.012,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0178,scope_end_shift,s1,slur a1..a3 -> a1..a4,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s1,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s1,slur a1..a3 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,scope_end_shift,s2,slur a14..a16 -> a14..a2,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s2,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s2,slur a14..a16 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,gap_shift,b1,breath after a2 -> after a16,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0178,gap_drop,b1,breath after a2 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0178,scope_end_shift,s3,slur a6..a2 -> a6..a20,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s3,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s3,slur a6..a2 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,scope_end_shift,s4,slur a22..a29 -> a21..a29,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s4,slur -> tie,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s4,slur a22..a29 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,scope_end_shift,s5,上滑音 a3..a4 -> a3..a5,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s5,上滑音 -> 下滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s5,上滑音 a3..a4 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,scope_end_shift,s6,上滑音 a12..a19 -> a12..a13,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s6,上滑音 -> 下滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s6,上滑音 a12..a19 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,scope_end_shift,s7,下滑音 a19..a13 -> a19..a14,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_confuse,s7,下滑音 -> 上滑音,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,2,0,0,0,False
+madi/p0178,scope_drop,s7,下滑音 a19..a13 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,0,0,0,False
+madi/p0178,gap_shift,b2,breath after a29 -> after a28,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0178,gap_drop,b2,breath after a29 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0178,grace_digit,g1,grace a12 7 -> 1,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0178,grace_drop,g1,单倚音 on a19 deleted (1 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,1,1,0,0,False
+madi/p0178,grace_retarget,g2,单倚音 (before) a24 -> a30,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0178,grace_digit,g2,grace a23 2 -> 3,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,2,0,0,False
+madi/p0178,grace_drop,g2,单倚音 on a24 deleted (1 notes),0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,1,0,0,False
+madi/p0178,core_digit,a1,1 -> 2,0.013,2,0.012,2,0.012,1,0.032,6,1,0,0,0,0,0,0,False
+madi/p0187,mark_drop,m1,打音@a5 deleted,0.000,0,0.014,1,0.027,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0187,mark_retarget,m1,打音@a5 -> @a6,0.000,0,0.027,2,0.054,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0187,mark_confuse,m1,打音 -> 叠音@a5,0.000,0,0.027,2,0.027,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0187,mark_drop,m2,accent@a1 deleted,0.000,0,0.014,1,0.027,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0187,mark_retarget,m2,accent@a1 -> @a2,0.000,0,0.027,2,0.054,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0187,mark_confuse,m2,accent -> staccato@a1,0.000,0,0.027,2,0.054,2,0.015,1,0,2,2,0,0,0,0,False
+madi/p0187,mark_drop,m3,打音@a6 deleted,0.000,0,0.014,1,0.027,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0187,mark_retarget,m3,打音@a6 -> @a7,0.000,0,0.027,2,0.054,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0187,mark_confuse,m3,打音 -> 叠音@a6,0.000,0,0.027,2,0.027,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0187,mark_drop,m4,prall@a7 deleted,0.000,0,0.014,1,0.027,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0187,mark_retarget,m4,prall@a7 -> @a8,0.000,0,0.027,2,0.054,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0187,mark_confuse,m4,prall -> trill@a7,0.000,0,0.027,2,0.027,1,0.015,1,0,2,2,0,0,0,0,False
+madi/p0187,mark_drop,m5,f@a1 deleted,0.000,0,0.014,1,0.027,1,0.000,0,0,1,1,0,0,0,0,False
+madi/p0187,mark_retarget,m5,f@a1 -> @a2,0.000,0,0.027,2,0.054,2,0.000,0,0,0,2,0,0,0,0,False
+madi/p0187,mark_confuse,m5,f -> ff@a1,0.000,0,0.027,2,0.027,1,0.000,0,0,2,2,0,0,0,0,False
+madi/p0187,gap_shift,b1,breath after a6 -> after a5,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,2,0,False
+madi/p0187,gap_drop,b1,breath after a6 deleted,0.000,0,0.000,0,0.000,0,0.000,0,0,0,0,0,0,1,0,False
+madi/p0187,core_digit,a1,3 -> 4,0.031,2,0.027,2,0.027,1,0.125,8,1,0,0,0,0,0,0,False

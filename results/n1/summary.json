@@ -1,0 +1,5026 @@
+{
+ "jner_freeze": "jner-v0.1-f84cffdddac1",
+ "locked": 6,
+ "of": 6,
+ "left_out": [],
+ "totals": {
+  "tokens_end_to_end": {
+   "all": {
+    "TP": 60,
+    "FP": 57,
+    "FN": 2,
+    "precision": 0.5128,
+    "recall": 0.9677,
+    "F1": 0.6704,
+    "note": null
+   },
+   "category:digit": {
+    "TP": 23,
+    "FP": 1,
+    "FN": 1,
+    "precision": 0.9583,
+    "recall": 0.9583,
+    "F1": 0.9583,
+    "note": null
+   },
+   "category:octave_up": {
+    "TP": 6,
+    "FP": 23,
+    "FN": 0,
+    "precision": 0.2069,
+    "recall": 1.0,
+    "F1": 0.3429,
+    "note": null
+   },
+   "category:octave_down": {
+    "TP": 1,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "note": null
+   },
+   "category:accidental": {
+    "TP": 2,
+    "FP": 1,
+    "FN": 1,
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "F1": 0.6667,
+    "note": null
+   },
+   "category:underline": {
+    "TP": 1,
+    "FP": 18,
+    "FN": 0,
+    "precision": 0.0526,
+    "recall": 1.0,
+    "F1": 0.1,
+    "note": null
+   },
+   "category:aug_dot": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "F1": null,
+    "note": "no tokens on either side"
+   },
+   "category:dash": {
+    "TP": 0,
+    "FP": 13,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "F1": 0.0,
+    "note": null
+   },
+   "category:barline": {
+    "TP": 27,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9643,
+    "recall": 1.0,
+    "F1": 0.9818,
+    "note": null
+   },
+   "side:FN": {
+    "TP": 58,
+    "FP": 50,
+    "FN": 1,
+    "precision": 0.537,
+    "recall": 0.9831,
+    "F1": 0.6946,
+    "note": null
+   },
+   "side:FP": {
+    "TP": 2,
+    "FP": 7,
+    "FN": 1,
+    "precision": 0.2222,
+    "recall": 0.6667,
+    "F1": 0.3333,
+    "note": null
+   },
+   "location:anchor": {
+    "TP": 33,
+    "FP": 56,
+    "FN": 2,
+    "precision": 0.3708,
+    "recall": 0.9429,
+    "F1": 0.5323,
+    "note": null
+   },
+   "location:gap": {
+    "TP": 27,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9643,
+    "recall": 1.0,
+    "F1": 0.9818,
+    "note": null
+   }
+  },
+  "tokens_without_ambiguous": {
+   "all": {
+    "TP": 60,
+    "FP": 57,
+    "FN": 2,
+    "precision": 0.5128,
+    "recall": 0.9677,
+    "F1": 0.6704,
+    "note": null
+   },
+   "category:digit": {
+    "TP": 23,
+    "FP": 1,
+    "FN": 1,
+    "precision": 0.9583,
+    "recall": 0.9583,
+    "F1": 0.9583,
+    "note": null
+   },
+   "category:octave_up": {
+    "TP": 6,
+    "FP": 23,
+    "FN": 0,
+    "precision": 0.2069,
+    "recall": 1.0,
+    "F1": 0.3429,
+    "note": null
+   },
+   "category:octave_down": {
+    "TP": 1,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "note": null
+   },
+   "category:accidental": {
+    "TP": 2,
+    "FP": 1,
+    "FN": 1,
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "F1": 0.6667,
+    "note": null
+   },
+   "category:underline": {
+    "TP": 1,
+    "FP": 18,
+    "FN": 0,
+    "precision": 0.0526,
+    "recall": 1.0,
+    "F1": 0.1,
+    "note": null
+   },
+   "category:aug_dot": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "F1": null,
+    "note": "no tokens on either side"
+   },
+   "category:dash": {
+    "TP": 0,
+    "FP": 13,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "F1": 0.0,
+    "note": null
+   },
+   "category:barline": {
+    "TP": 27,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9643,
+    "recall": 1.0,
+    "F1": 0.9818,
+    "note": null
+   },
+   "side:FN": {
+    "TP": 58,
+    "FP": 50,
+    "FN": 1,
+    "precision": 0.537,
+    "recall": 0.9831,
+    "F1": 0.6946,
+    "note": null
+   },
+   "side:FP": {
+    "TP": 2,
+    "FP": 7,
+    "FN": 1,
+    "precision": 0.2222,
+    "recall": 0.6667,
+    "F1": 0.3333,
+    "note": null
+   },
+   "location:anchor": {
+    "TP": 33,
+    "FP": 56,
+    "FN": 2,
+    "precision": 0.3708,
+    "recall": 0.9429,
+    "F1": 0.5323,
+    "note": null
+   },
+   "location:gap": {
+    "TP": 27,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9643,
+    "recall": 1.0,
+    "F1": 0.9818,
+    "note": null
+   }
+  },
+  "alignment_pairs": {
+   "TP": 81,
+   "FP": 2,
+   "FN": 2,
+   "precision": 0.9759,
+   "recall": 0.9759,
+   "F1": 0.9759,
+   "note": null
+  },
+  "alignment_pairs_alt_accepted": {
+   "TP": 81,
+   "FP": 2,
+   "FN": 2,
+   "precision": 0.9759,
+   "recall": 0.9759,
+   "F1": 0.9759,
+   "note": null
+  },
+  "under_human_alignment": {
+   "all": {
+    "TP": 61,
+    "FP": 56,
+    "FN": 1,
+    "precision": 0.5214,
+    "recall": 0.9839,
+    "F1": 0.6816,
+    "note": null
+   },
+   "category:digit": {
+    "TP": 24,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "note": null
+   },
+   "category:octave_up": {
+    "TP": 6,
+    "FP": 23,
+    "FN": 0,
+    "precision": 0.2069,
+    "recall": 1.0,
+    "F1": 0.3429,
+    "note": null
+   },
+   "category:octave_down": {
+    "TP": 1,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "note": null
+   },
+   "category:accidental": {
+    "TP": 2,
+    "FP": 1,
+    "FN": 1,
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "F1": 0.6667,
+    "note": null
+   },
+   "category:underline": {
+    "TP": 1,
+    "FP": 18,
+    "FN": 0,
+    "precision": 0.0526,
+    "recall": 1.0,
+    "F1": 0.1,
+    "note": null
+   },
+   "category:aug_dot": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "F1": null,
+    "note": "no tokens on either side"
+   },
+   "category:dash": {
+    "TP": 0,
+    "FP": 13,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "F1": 0.0,
+    "note": null
+   },
+   "category:barline": {
+    "TP": 27,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9643,
+    "recall": 1.0,
+    "F1": 0.9818,
+    "note": null
+   },
+   "side:FN": {
+    "TP": 58,
+    "FP": 50,
+    "FN": 1,
+    "precision": 0.537,
+    "recall": 0.9831,
+    "F1": 0.6946,
+    "note": null
+   },
+   "side:FP": {
+    "TP": 3,
+    "FP": 6,
+    "FN": 0,
+    "precision": 0.3333,
+    "recall": 1.0,
+    "F1": 0.5,
+    "note": null
+   },
+   "location:anchor": {
+    "TP": 34,
+    "FP": 55,
+    "FN": 1,
+    "precision": 0.382,
+    "recall": 0.9714,
+    "F1": 0.5484,
+    "note": null
+   },
+   "location:gap": {
+    "TP": 27,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9643,
+    "recall": 1.0,
+    "F1": 0.9818,
+    "note": null
+   }
+  },
+  "category_accuracy": {
+   "location_matched_tokens": 61,
+   "same_category": 61,
+   "accuracy": 1.0
+  }
+ },
+ "samples": [
+  {
+   "id": "N1-01",
+   "system": "dolce",
+   "frag": "test20-12",
+   "arm": "A=B",
+   "run_status": "success",
+   "label_sha256": "3d0729421b6597c1856633a2b65f9916db0b3ea4aa4a1751c64c0064723320ab",
+   "frozen_counts_reproduced": true,
+   "jner_counts": {
+    "TP": 36,
+    "FP": 1,
+    "FN": 2,
+    "N_G": 38,
+    "N_P": 37
+   },
+   "jner": 0.04,
+   "alignment": {
+    "pairs": {
+     "TP": 17,
+     "FP": 2,
+     "FN": 2,
+     "precision": 0.8947,
+     "recall": 0.8947,
+     "F1": 0.8947,
+     "note": null
+    },
+    "pairs_alt_accepted": {
+     "TP": 17,
+     "FP": 2,
+     "FN": 2,
+     "precision": 0.8947,
+     "recall": 0.8947,
+     "F1": 0.8947,
+     "note": null
+    },
+    "pairs_without_ambiguous": {
+     "TP": 17,
+     "FP": 2,
+     "FN": 2,
+     "precision": 0.8947,
+     "recall": 0.8947,
+     "F1": 0.8947,
+     "note": null
+    },
+    "deleted": {
+     "human": [],
+     "jner": []
+    },
+    "inserted": {
+     "human": [
+      "p20"
+     ],
+     "jner": [
+      "p18"
+     ]
+    },
+    "jner_ambiguous_full": false,
+    "jner_optimal_paths_main": 3
+   },
+   "alignment_rows": [
+    {
+     "pred": "p1",
+     "human": "a1",
+     "jner": "a1",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p2",
+     "human": "a2",
+     "jner": "a2",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p3",
+     "human": "a3",
+     "jner": "a3",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p4",
+     "human": "a4",
+     "jner": "a4",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p5",
+     "human": "a5",
+     "jner": "a5",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p6",
+     "human": "a6",
+     "jner": "a6",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p7",
+     "human": "a7",
+     "jner": "a7",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p8",
+     "human": "a8",
+     "jner": "a8",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p9",
+     "human": "a9",
+     "jner": "a9",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p10",
+     "human": "a10",
+     "jner": "a10",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p11",
+     "human": "a11",
+     "jner": "a11",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p12",
+     "human": "a12",
+     "jner": "a12",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p13",
+     "human": "a13",
+     "jner": "a13",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p14",
+     "human": "a14",
+     "jner": "a14",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p15",
+     "human": "a15",
+     "jner": "a15",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p16",
+     "human": "a16",
+     "jner": "a16",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p17",
+     "human": "a17",
+     "jner": "a17",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p18",
+     "human": "a18",
+     "jner": "extra",
+     "agree": false,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p19",
+     "human": "a19",
+     "jner": "a18",
+     "agree": false,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p20",
+     "human": "extra",
+     "jner": "a19",
+     "agree": false,
+     "ambiguous": false,
+     "alt": null
+    }
+   ],
+   "tokens_end_to_end": {
+    "all": {
+     "TP": 1,
+     "FP": 2,
+     "FN": 1,
+     "precision": 0.3333,
+     "recall": 0.5,
+     "F1": 0.4,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_down": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:barline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "side:FN": {
+     "TP": 1,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.5,
+     "recall": 1.0,
+     "F1": 0.6667,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "F1": 0.0,
+     "note": null
+    },
+    "location:anchor": {
+     "TP": 1,
+     "FP": 2,
+     "FN": 1,
+     "precision": 0.3333,
+     "recall": 0.5,
+     "F1": 0.4,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    }
+   },
+   "tokens_without_ambiguous": {
+    "all": {
+     "TP": 1,
+     "FP": 2,
+     "FN": 1,
+     "precision": 0.3333,
+     "recall": 0.5,
+     "F1": 0.4,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_down": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:barline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "side:FN": {
+     "TP": 1,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.5,
+     "recall": 1.0,
+     "F1": 0.6667,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "F1": 0.0,
+     "note": null
+    },
+    "location:anchor": {
+     "TP": 1,
+     "FP": 2,
+     "FN": 1,
+     "precision": 0.3333,
+     "recall": 0.5,
+     "F1": 0.4,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    }
+   },
+   "under_human_alignment": {
+    "tokens": {
+     "all": {
+      "TP": 2,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.6667,
+      "recall": 1.0,
+      "F1": 0.8,
+      "note": null
+     },
+     "category:digit": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:octave_up": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:octave_down": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:accidental": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:underline": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:aug_dot": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:dash": {
+      "TP": 0,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": null,
+      "F1": 0.0,
+      "note": null
+     },
+     "category:barline": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "side:FN": {
+      "TP": 1,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "F1": 0.6667,
+      "note": null
+     },
+     "side:FP": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "location:anchor": {
+      "TP": 2,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.6667,
+      "recall": 1.0,
+      "F1": 0.8,
+      "note": null
+     },
+     "location:gap": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     }
+    },
+    "category_accuracy": {
+     "location_matched_tokens": 2,
+     "same_category": 2,
+     "accuracy": 1.0,
+     "note": null
+    },
+    "confusions": [],
+    "jner_counts_under_human_alignment": {
+     "TP": 36,
+     "FP": 1,
+     "FN": 2
+    }
+   },
+   "token_rows": [
+    {
+     "side": "FN",
+     "category": "octave_down",
+     "location": "a1",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "dash",
+     "location": "a19",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "alignment differs here"
+    },
+    {
+     "side": "FP",
+     "category": "digit",
+     "location": "p18",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_extra": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "alignment differs here"
+    },
+    {
+     "side": "FP",
+     "category": "digit",
+     "location": "p20",
+     "human": 1,
+     "jner": 0,
+     "jner_reason": null,
+     "excluded_ambiguous": false,
+     "provisional_class": "alignment differs here"
+    }
+   ],
+   "human_units": 2,
+   "jner_units": 3
+  },
+  {
+   "id": "N1-02",
+   "system": "dolce",
+   "frag": "test20-17",
+   "arm": "A=B",
+   "run_status": "success",
+   "label_sha256": "bad9fb77512108b071a78d86cb3162fed74fc9cfece2fd766f933d6f3fbc8f22",
+   "frozen_counts_reproduced": true,
+   "jner_counts": {
+    "TP": 59,
+    "FP": 0,
+    "FN": 6,
+    "N_G": 65,
+    "N_P": 59
+   },
+   "jner": 0.04838709677419355,
+   "alignment": {
+    "pairs": {
+     "TP": 20,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_alt_accepted": {
+     "TP": 20,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_without_ambiguous": {
+     "TP": 20,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "deleted": {
+     "human": [],
+     "jner": []
+    },
+    "inserted": {
+     "human": [],
+     "jner": []
+    },
+    "jner_ambiguous_full": false,
+    "jner_optimal_paths_main": 1
+   },
+   "alignment_rows": [
+    {
+     "pred": "p1",
+     "human": "a1",
+     "jner": "a1",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p2",
+     "human": "a2",
+     "jner": "a2",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p3",
+     "human": "a3",
+     "jner": "a3",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p4",
+     "human": "a4",
+     "jner": "a4",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p5",
+     "human": "a5",
+     "jner": "a5",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p6",
+     "human": "a6",
+     "jner": "a6",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p7",
+     "human": "a7",
+     "jner": "a7",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p8",
+     "human": "a8",
+     "jner": "a8",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p9",
+     "human": "a9",
+     "jner": "a9",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p10",
+     "human": "a10",
+     "jner": "a10",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p11",
+     "human": "a11",
+     "jner": "a11",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p12",
+     "human": "a12",
+     "jner": "a12",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p13",
+     "human": "a13",
+     "jner": "a13",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p14",
+     "human": "a14",
+     "jner": "a14",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p15",
+     "human": "a15",
+     "jner": "a15",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p16",
+     "human": "a16",
+     "jner": "a16",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p17",
+     "human": "a17",
+     "jner": "a17",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p18",
+     "human": "a18",
+     "jner": "a18",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p19",
+     "human": "a19",
+     "jner": "a19",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p20",
+     "human": "a20",
+     "jner": "a20",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    }
+   ],
+   "tokens_end_to_end": {
+    "all": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_up": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "side:FN": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "location:anchor": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    }
+   },
+   "tokens_without_ambiguous": {
+    "all": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_up": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "side:FN": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "location:anchor": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    }
+   },
+   "under_human_alignment": {
+    "tokens": {
+     "all": {
+      "TP": 6,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:digit": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:octave_up": {
+      "TP": 6,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:octave_down": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:accidental": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:underline": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:aug_dot": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:dash": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:barline": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "side:FN": {
+      "TP": 6,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "side:FP": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "location:anchor": {
+      "TP": 6,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "location:gap": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     }
+    },
+    "category_accuracy": {
+     "location_matched_tokens": 6,
+     "same_category": 6,
+     "accuracy": 1.0,
+     "note": null
+    },
+    "confusions": [],
+    "jner_counts_under_human_alignment": {
+     "TP": 59,
+     "FP": 0,
+     "FN": 6
+    }
+   },
+   "token_rows": [
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a10",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a12",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a13",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a14",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a18",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    }
+   ],
+   "human_units": 6,
+   "jner_units": 6
+  },
+  {
+   "id": "N1-03",
+   "system": "renaissance-t0.70",
+   "frag": "test20-06",
+   "arm": "A=B",
+   "run_status": "success",
+   "label_sha256": "ed0fd26957bcbef9f6d24bb9c922ec906fa303a6a2d80da388e0ada0a1206cb9",
+   "frozen_counts_reproduced": true,
+   "jner_counts": {
+    "TP": 26,
+    "FP": 0,
+    "FN": 14,
+    "N_G": 40,
+    "N_P": 26
+   },
+   "jner": 0.21212121212121213,
+   "alignment": {
+    "pairs": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_alt_accepted": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_without_ambiguous": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "deleted": {
+     "human": [],
+     "jner": []
+    },
+    "inserted": {
+     "human": [],
+     "jner": []
+    },
+    "jner_ambiguous_full": false,
+    "jner_optimal_paths_main": 1
+   },
+   "alignment_rows": [
+    {
+     "pred": "p1",
+     "human": "a1",
+     "jner": "a1",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p2",
+     "human": "a2",
+     "jner": "a2",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p3",
+     "human": "a3",
+     "jner": "a3",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p4",
+     "human": "a4",
+     "jner": "a4",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p5",
+     "human": "a5",
+     "jner": "a5",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p6",
+     "human": "a6",
+     "jner": "a6",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p7",
+     "human": "a7",
+     "jner": "a7",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p8",
+     "human": "a8",
+     "jner": "a8",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p9",
+     "human": "a9",
+     "jner": "a9",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p10",
+     "human": "a10",
+     "jner": "a10",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p11",
+     "human": "a11",
+     "jner": "a11",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p12",
+     "human": "a12",
+     "jner": "a12",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p13",
+     "human": "a13",
+     "jner": "a13",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p14",
+     "human": "a14",
+     "jner": "a14",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p15",
+     "human": "a15",
+     "jner": "a15",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p16",
+     "human": "a16",
+     "jner": "a16",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p17",
+     "human": "a17",
+     "jner": "a17",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p18",
+     "human": "a18",
+     "jner": "a18",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p19",
+     "human": "a19",
+     "jner": "a19",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    }
+   ],
+   "tokens_end_to_end": {
+    "all": {
+     "TP": 13,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.9286,
+     "recall": 0.9286,
+     "F1": 0.9286,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 2,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.6667,
+     "recall": 0.6667,
+     "F1": 0.6667,
+     "note": null
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 11,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 13,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.9286,
+     "recall": 0.9286,
+     "F1": 0.9286,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "location:anchor": {
+     "TP": 2,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.6667,
+     "recall": 0.6667,
+     "F1": 0.6667,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 11,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    }
+   },
+   "tokens_without_ambiguous": {
+    "all": {
+     "TP": 13,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.9286,
+     "recall": 0.9286,
+     "F1": 0.9286,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 2,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.6667,
+     "recall": 0.6667,
+     "F1": 0.6667,
+     "note": null
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 11,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 13,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.9286,
+     "recall": 0.9286,
+     "F1": 0.9286,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "location:anchor": {
+     "TP": 2,
+     "FP": 1,
+     "FN": 1,
+     "precision": 0.6667,
+     "recall": 0.6667,
+     "F1": 0.6667,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 11,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    }
+   },
+   "under_human_alignment": {
+    "tokens": {
+     "all": {
+      "TP": 13,
+      "FP": 1,
+      "FN": 1,
+      "precision": 0.9286,
+      "recall": 0.9286,
+      "F1": 0.9286,
+      "note": null
+     },
+     "category:digit": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:octave_up": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:octave_down": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:accidental": {
+      "TP": 2,
+      "FP": 1,
+      "FN": 1,
+      "precision": 0.6667,
+      "recall": 0.6667,
+      "F1": 0.6667,
+      "note": null
+     },
+     "category:underline": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:aug_dot": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:dash": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:barline": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "side:FN": {
+      "TP": 13,
+      "FP": 1,
+      "FN": 1,
+      "precision": 0.9286,
+      "recall": 0.9286,
+      "F1": 0.9286,
+      "note": null
+     },
+     "side:FP": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "location:anchor": {
+      "TP": 2,
+      "FP": 1,
+      "FN": 1,
+      "precision": 0.6667,
+      "recall": 0.6667,
+      "F1": 0.6667,
+      "note": null
+     },
+     "location:gap": {
+      "TP": 11,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     }
+    },
+    "category_accuracy": {
+     "location_matched_tokens": 13,
+     "same_category": 13,
+     "accuracy": 1.0,
+     "note": null
+    },
+    "confusions": [],
+    "jner_counts_under_human_alignment": {
+     "TP": 26,
+     "FP": 0,
+     "FN": 14
+    }
+   },
+   "token_rows": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a2|a3",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "accidental",
+     "location": "a4",
+     "human": 1,
+     "jner": 0,
+     "jner_reason": null,
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a4|a5",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a5|a6",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a6|a7",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "accidental",
+     "location": "a7",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a7|a8",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a8|a9",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "accidental",
+     "location": "a9",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a9|a10",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "accidental",
+     "location": "a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a11|a12",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a13|a14",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a15|a16",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a17|a18",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    }
+   ],
+   "human_units": 14,
+   "jner_units": 14
+  },
+  {
+   "id": "N1-04",
+   "system": "renaissance-t0.70",
+   "frag": "test20-04",
+   "arm": "A=B",
+   "run_status": "success",
+   "label_sha256": "c6ed6788323454bd005be329d2b617397364d2acbd3aa25582b6557c43d3cc3b",
+   "frozen_counts_reproduced": true,
+   "jner_counts": {
+    "TP": 54,
+    "FP": 0,
+    "FN": 10,
+    "N_G": 64,
+    "N_P": 54
+   },
+   "jner": 0.0847457627118644,
+   "alignment": {
+    "pairs": {
+     "TP": 18,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_alt_accepted": {
+     "TP": 18,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_without_ambiguous": {
+     "TP": 18,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "deleted": {
+     "human": [],
+     "jner": []
+    },
+    "inserted": {
+     "human": [],
+     "jner": []
+    },
+    "jner_ambiguous_full": false,
+    "jner_optimal_paths_main": 1
+   },
+   "alignment_rows": [
+    {
+     "pred": "p1",
+     "human": "a1",
+     "jner": "a1",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p2",
+     "human": "a2",
+     "jner": "a2",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p3",
+     "human": "a3",
+     "jner": "a3",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p4",
+     "human": "a4",
+     "jner": "a4",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p5",
+     "human": "a5",
+     "jner": "a5",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p6",
+     "human": "a6",
+     "jner": "a6",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p7",
+     "human": "a7",
+     "jner": "a7",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p8",
+     "human": "a8",
+     "jner": "a8",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p9",
+     "human": "a9",
+     "jner": "a9",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p10",
+     "human": "a10",
+     "jner": "a10",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p11",
+     "human": "a11",
+     "jner": "a11",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p12",
+     "human": "a12",
+     "jner": "a12",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p13",
+     "human": "a13",
+     "jner": "a13",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p14",
+     "human": "a14",
+     "jner": "a14",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p15",
+     "human": "a15",
+     "jner": "a15",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p16",
+     "human": "a16",
+     "jner": "a16",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p17",
+     "human": "a17",
+     "jner": "a17",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p18",
+     "human": "a18",
+     "jner": "a18",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    }
+   ],
+   "tokens_end_to_end": {
+    "all": {
+     "TP": 9,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.9,
+     "recall": 1.0,
+     "F1": 0.9474,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 8,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.8889,
+     "recall": 1.0,
+     "F1": 0.9412,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 9,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.9,
+     "recall": 1.0,
+     "F1": 0.9474,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "location:anchor": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 8,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.8889,
+     "recall": 1.0,
+     "F1": 0.9412,
+     "note": null
+    }
+   },
+   "tokens_without_ambiguous": {
+    "all": {
+     "TP": 9,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.9,
+     "recall": 1.0,
+     "F1": 0.9474,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 8,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.8889,
+     "recall": 1.0,
+     "F1": 0.9412,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 9,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.9,
+     "recall": 1.0,
+     "F1": 0.9474,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "location:anchor": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 8,
+     "FP": 1,
+     "FN": 0,
+     "precision": 0.8889,
+     "recall": 1.0,
+     "F1": 0.9412,
+     "note": null
+    }
+   },
+   "under_human_alignment": {
+    "tokens": {
+     "all": {
+      "TP": 9,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.9,
+      "recall": 1.0,
+      "F1": 0.9474,
+      "note": null
+     },
+     "category:digit": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:octave_up": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:octave_down": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:accidental": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:underline": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:aug_dot": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:dash": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:barline": {
+      "TP": 8,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.8889,
+      "recall": 1.0,
+      "F1": 0.9412,
+      "note": null
+     },
+     "side:FN": {
+      "TP": 9,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.9,
+      "recall": 1.0,
+      "F1": 0.9474,
+      "note": null
+     },
+     "side:FP": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "location:anchor": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "location:gap": {
+      "TP": 8,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.8889,
+      "recall": 1.0,
+      "F1": 0.9412,
+      "note": null
+     }
+    },
+    "category_accuracy": {
+     "location_matched_tokens": 9,
+     "same_category": 9,
+     "accuracy": 1.0,
+     "note": null
+    },
+    "confusions": [],
+    "jner_counts_under_human_alignment": {
+     "TP": 54,
+     "FP": 0,
+     "FN": 10
+    }
+   },
+   "token_rows": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a1|a2",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a2|a3",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a3|a4",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a4|a5",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a5|a6",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a6|a7",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a8",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a10|a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a16|a17",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a17|a18",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    }
+   ],
+   "human_units": 9,
+   "jner_units": 10
+  },
+  {
+   "id": "N1-05",
+   "system": "orpheus-cnn",
+   "frag": "test20-16",
+   "arm": "A=B",
+   "run_status": "success",
+   "label_sha256": "3e4775baba5de0dcc92c06ef55bddc94b096c8e44b4f4512e18694f599e7979c",
+   "frozen_counts_reproduced": true,
+   "jner_counts": {
+    "TP": 8,
+    "FP": 7,
+    "FN": 34,
+    "N_G": 42,
+    "N_P": 15
+   },
+   "jner": 0.7192982456140351,
+   "alignment": {
+    "pairs": {
+     "TP": 2,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_alt_accepted": {
+     "TP": 2,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_without_ambiguous": {
+     "TP": 2,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "deleted": {
+     "human": [
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11"
+     ],
+     "jner": [
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11"
+     ]
+    },
+    "inserted": {
+     "human": [
+      "p1"
+     ],
+     "jner": [
+      "p1"
+     ]
+    },
+    "jner_ambiguous_full": false,
+    "jner_optimal_paths_main": 175
+   },
+   "alignment_rows": [
+    {
+     "pred": "p1",
+     "human": "extra",
+     "jner": "extra",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p2",
+     "human": "a1",
+     "jner": "a1",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p3",
+     "human": "a2",
+     "jner": "a2",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    }
+   ],
+   "tokens_end_to_end": {
+    "all": {
+     "TP": 14,
+     "FP": 27,
+     "FN": 0,
+     "precision": 0.3415,
+     "recall": 1.0,
+     "F1": 0.5091,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 10,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 9,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 6,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 12,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:barline": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 13,
+     "FP": 21,
+     "FN": 0,
+     "precision": 0.3824,
+     "recall": 1.0,
+     "F1": 0.5532,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 1,
+     "FP": 6,
+     "FN": 0,
+     "precision": 0.1429,
+     "recall": 1.0,
+     "F1": 0.25,
+     "note": null
+    },
+    "location:anchor": {
+     "TP": 10,
+     "FP": 27,
+     "FN": 0,
+     "precision": 0.2703,
+     "recall": 1.0,
+     "F1": 0.4255,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    }
+   },
+   "tokens_without_ambiguous": {
+    "all": {
+     "TP": 14,
+     "FP": 27,
+     "FN": 0,
+     "precision": 0.3415,
+     "recall": 1.0,
+     "F1": 0.5091,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 10,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 9,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 6,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 12,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:barline": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 13,
+     "FP": 21,
+     "FN": 0,
+     "precision": 0.3824,
+     "recall": 1.0,
+     "F1": 0.5532,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 1,
+     "FP": 6,
+     "FN": 0,
+     "precision": 0.1429,
+     "recall": 1.0,
+     "F1": 0.25,
+     "note": null
+    },
+    "location:anchor": {
+     "TP": 10,
+     "FP": 27,
+     "FN": 0,
+     "precision": 0.2703,
+     "recall": 1.0,
+     "F1": 0.4255,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    }
+   },
+   "under_human_alignment": {
+    "tokens": {
+     "all": {
+      "TP": 14,
+      "FP": 27,
+      "FN": 0,
+      "precision": 0.3415,
+      "recall": 1.0,
+      "F1": 0.5091,
+      "note": null
+     },
+     "category:digit": {
+      "TP": 10,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:octave_up": {
+      "TP": 0,
+      "FP": 9,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": null,
+      "F1": 0.0,
+      "note": null
+     },
+     "category:octave_down": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:accidental": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:underline": {
+      "TP": 0,
+      "FP": 6,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": null,
+      "F1": 0.0,
+      "note": null
+     },
+     "category:aug_dot": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:dash": {
+      "TP": 0,
+      "FP": 12,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": null,
+      "F1": 0.0,
+      "note": null
+     },
+     "category:barline": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "side:FN": {
+      "TP": 13,
+      "FP": 21,
+      "FN": 0,
+      "precision": 0.3824,
+      "recall": 1.0,
+      "F1": 0.5532,
+      "note": null
+     },
+     "side:FP": {
+      "TP": 1,
+      "FP": 6,
+      "FN": 0,
+      "precision": 0.1429,
+      "recall": 1.0,
+      "F1": 0.25,
+      "note": null
+     },
+     "location:anchor": {
+      "TP": 10,
+      "FP": 27,
+      "FN": 0,
+      "precision": 0.2703,
+      "recall": 1.0,
+      "F1": 0.4255,
+      "note": null
+     },
+     "location:gap": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     }
+    },
+    "category_accuracy": {
+     "location_matched_tokens": 14,
+     "same_category": 14,
+     "accuracy": 1.0,
+     "note": null
+    },
+    "confusions": [],
+    "jner_counts_under_human_alignment": {
+     "TP": 8,
+     "FP": 7,
+     "FN": 34
+    }
+   },
+   "token_rows": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a1|a2",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a2|a3",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a3",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a3",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a4",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a4",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a4",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a5",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a5",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a5",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a6",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a6",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a6",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a7",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a7",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a7",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a8",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a8",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a8",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a9",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a9",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a9",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a9|a10",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a10",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a10",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "dash",
+     "location": "a10",
+     "human": 0,
+     "jner": 3,
+     "jner_reason": {
+      "anchor_missing": 3
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a10|a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a11",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "dash",
+     "location": "a11",
+     "human": 0,
+     "jner": 3,
+     "jner_reason": {
+      "anchor_missing": 3
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FP",
+     "category": "digit",
+     "location": "p1",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_extra": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FP",
+     "category": "dash",
+     "location": "p3",
+     "human": 0,
+     "jner": 6,
+     "jner_reason": {
+      "extra": 6
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    }
+   ],
+   "human_units": 14,
+   "jner_units": 41
+  },
+  {
+   "id": "N1-06",
+   "system": "orpheus-cnn",
+   "frag": "test20-11",
+   "arm": "A=B",
+   "run_status": "success",
+   "label_sha256": "8a10d81e2cba6783d83481145204d0e53d5cdcfdff483439c3c966473a6a273a",
+   "frozen_counts_reproduced": true,
+   "jner_counts": {
+    "TP": 14,
+    "FP": 1,
+    "FN": 42,
+    "N_G": 56,
+    "N_P": 15
+   },
+   "jner": 0.6056338028169014,
+   "alignment": {
+    "pairs": {
+     "TP": 5,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_alt_accepted": {
+     "TP": 5,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "pairs_without_ambiguous": {
+     "TP": 5,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "deleted": {
+     "human": [
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12",
+      "a13",
+      "a15",
+      "a16",
+      "a17"
+     ],
+     "jner": [
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12",
+      "a13",
+      "a15",
+      "a16",
+      "a17"
+     ]
+    },
+    "inserted": {
+     "human": [
+      "p1"
+     ],
+     "jner": [
+      "p1"
+     ]
+    },
+    "jner_ambiguous_full": false,
+    "jner_optimal_paths_main": 1
+   },
+   "alignment_rows": [
+    {
+     "pred": "p1",
+     "human": "extra",
+     "jner": "extra",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p2",
+     "human": "a1",
+     "jner": "a1",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p3",
+     "human": "a2",
+     "jner": "a2",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p4",
+     "human": "a3",
+     "jner": "a3",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p5",
+     "human": "a4",
+     "jner": "a4",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    },
+    {
+     "pred": "p6",
+     "human": "a14",
+     "jner": "a14",
+     "agree": true,
+     "ambiguous": false,
+     "alt": null
+    }
+   ],
+   "tokens_end_to_end": {
+    "all": {
+     "TP": 17,
+     "FP": 26,
+     "FN": 0,
+     "precision": 0.3953,
+     "recall": 1.0,
+     "F1": 0.5667,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 13,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 14,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 12,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 16,
+     "FP": 26,
+     "FN": 0,
+     "precision": 0.381,
+     "recall": 1.0,
+     "F1": 0.5517,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "location:anchor": {
+     "TP": 13,
+     "FP": 26,
+     "FN": 0,
+     "precision": 0.3333,
+     "recall": 1.0,
+     "F1": 0.5,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    }
+   },
+   "tokens_without_ambiguous": {
+    "all": {
+     "TP": 17,
+     "FP": 26,
+     "FN": 0,
+     "precision": 0.3953,
+     "recall": 1.0,
+     "F1": 0.5667,
+     "note": null
+    },
+    "category:digit": {
+     "TP": 13,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "category:octave_up": {
+     "TP": 0,
+     "FP": 14,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:octave_down": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:accidental": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:underline": {
+     "TP": 0,
+     "FP": 12,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "F1": 0.0,
+     "note": null
+    },
+    "category:aug_dot": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:dash": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "F1": null,
+     "note": "no tokens on either side"
+    },
+    "category:barline": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "side:FN": {
+     "TP": 16,
+     "FP": 26,
+     "FN": 0,
+     "precision": 0.381,
+     "recall": 1.0,
+     "F1": 0.5517,
+     "note": null
+    },
+    "side:FP": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    },
+    "location:anchor": {
+     "TP": 13,
+     "FP": 26,
+     "FN": 0,
+     "precision": 0.3333,
+     "recall": 1.0,
+     "F1": 0.5,
+     "note": null
+    },
+    "location:gap": {
+     "TP": 4,
+     "FP": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "F1": 1.0,
+     "note": null
+    }
+   },
+   "under_human_alignment": {
+    "tokens": {
+     "all": {
+      "TP": 17,
+      "FP": 26,
+      "FN": 0,
+      "precision": 0.3953,
+      "recall": 1.0,
+      "F1": 0.5667,
+      "note": null
+     },
+     "category:digit": {
+      "TP": 13,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "category:octave_up": {
+      "TP": 0,
+      "FP": 14,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": null,
+      "F1": 0.0,
+      "note": null
+     },
+     "category:octave_down": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:accidental": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:underline": {
+      "TP": 0,
+      "FP": 12,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": null,
+      "F1": 0.0,
+      "note": null
+     },
+     "category:aug_dot": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:dash": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "F1": null,
+      "note": "no tokens on either side"
+     },
+     "category:barline": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "side:FN": {
+      "TP": 16,
+      "FP": 26,
+      "FN": 0,
+      "precision": 0.381,
+      "recall": 1.0,
+      "F1": 0.5517,
+      "note": null
+     },
+     "side:FP": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     },
+     "location:anchor": {
+      "TP": 13,
+      "FP": 26,
+      "FN": 0,
+      "precision": 0.3333,
+      "recall": 1.0,
+      "F1": 0.5,
+      "note": null
+     },
+     "location:gap": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "note": null
+     }
+    },
+    "category_accuracy": {
+     "location_matched_tokens": 17,
+     "same_category": 17,
+     "accuracy": 1.0,
+     "note": null
+    },
+    "confusions": [],
+    "jner_counts_under_human_alignment": {
+     "TP": 14,
+     "FP": 1,
+     "FN": 42
+    }
+   },
+   "token_rows": [
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a1|a2",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a2|a3",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a3|a4",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "unsupported": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a5",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a5",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a5",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a6",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a6",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a6",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a7",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a7",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a7",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a8",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a8",
+     "human": 0,
+     "jner": 2,
+     "jner_reason": {
+      "anchor_missing": 2
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a8",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a9",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a9",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a9",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a10",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a10",
+     "human": 0,
+     "jner": 2,
+     "jner_reason": {
+      "anchor_missing": 2
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a10",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "barline",
+     "location": "a10|a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a11",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a11",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a11",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a12",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a12",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a12",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a13",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a13",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a13",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a15",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a15",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a15",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a16",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a16",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a16",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "digit",
+     "location": "a17",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    },
+    {
+     "side": "FN",
+     "category": "octave_up",
+     "location": "a17",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FN",
+     "category": "underline",
+     "location": "a17",
+     "human": 0,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_missing": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "content / counting (to explain)"
+    },
+    {
+     "side": "FP",
+     "category": "digit",
+     "location": "p1",
+     "human": 1,
+     "jner": 1,
+     "jner_reason": {
+      "anchor_extra": 1
+     },
+     "excluded_ambiguous": false,
+     "provisional_class": "agree"
+    }
+   ],
+   "human_units": 17,
+   "jner_units": 43
+  }
+ ]
+}

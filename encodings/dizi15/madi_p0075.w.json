@@ -1,0 +1,257 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "p0075",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    184.4,
+    2353.6,
+    219.9,
+    2403.7
+   ],
+   "src": "",
+   "note": "单吐"
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    234.3,
+    2354.3,
+    272.6,
+    2401
+   ],
+   "src": "",
+   "note": "单吐"
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    311,
+    2352,
+    352.1,
+    2405.5
+   ],
+   "src": "",
+   "note": "单吐"
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    370.7,
+    2351.9,
+    405.9,
+    2401.5
+   ],
+   "src": "",
+   "note": "单吐"
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    487.7,
+    2355.5,
+    531.2,
+    2403.9
+   ],
+   "src": "",
+   "note": "双吐"
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    547.2,
+    2355.4,
+    579.1,
+    2401.5
+   ],
+   "src": "",
+   "note": "双吐"
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    632.2,
+    2355.3,
+    665.9,
+    2402.6
+   ],
+   "src": "",
+   "note": "双吐"
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -1,
+   "dur": "1/2",
+   "bbox": [
+    683.4,
+    2355.2,
+    718,
+    2401.4
+   ],
+   "src": "",
+   "note": "双吐"
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a4",
+   "right": "a5",
+   "type": "|"
+  }
+ ],
+ "marks": [
+  {
+   "id": "m9",
+   "type": "T",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m10",
+   "type": "T",
+   "target": "a2",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m11",
+   "type": "T",
+   "target": "a3",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m12",
+   "type": "T",
+   "target": "a4",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m13",
+   "type": "T",
+   "target": "a5",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m14",
+   "type": "K",
+   "target": "a6",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m15",
+   "type": "T",
+   "target": "a7",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m8",
+   "type": "K",
+   "target": "a8",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": null,
+ "meter": null,
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation",
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-11-27T15:58:43"
+ }
+}

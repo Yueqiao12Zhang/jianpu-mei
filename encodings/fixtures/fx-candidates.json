@@ -1,0 +1,143 @@
+{
+ "purpose": "candidate-target attachments (native trill, vocabulary 打音, artic staccato) with basis; one empty",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-candidates",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 0,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 2,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 2,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a3",
+    "kind": "note",
+    "digit": 3,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 4,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a4",
+    "kind": "note",
+    "digit": 4,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 5,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a5",
+    "kind": "note",
+    "digit": 5,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 7,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   }
+  ],
+  "boundaries": [],
+  "marks": [],
+  "start_barline": null,
+  "end_barline": null,
+  "tonic": "C",
+  "meter": null,
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": {
+  "schema": "jner-case-rel/0.1",
+  "score_id": "fx-candidates",
+  "relations": [
+   {
+    "id": "u1",
+    "kind": "attachment",
+    "type": "trill",
+    "candidates": [
+     "a1",
+     "a2"
+    ],
+    "cert": "low",
+    "basis": "tr printed between a1 and a2"
+   },
+   {
+    "id": "u2",
+    "kind": "attachment",
+    "type": "打音",
+    "candidates": [
+     "a3",
+     "a4",
+     "a5"
+    ],
+    "cert": "medium",
+    "basis": "打音 sign over the beam of three notes"
+   },
+   {
+    "id": "u3",
+    "kind": "attachment",
+    "type": "staccato",
+    "candidates": [
+     "a4",
+     "a5"
+    ],
+    "cert": "unknown",
+    "basis": ""
+   }
+  ]
+ }
+}

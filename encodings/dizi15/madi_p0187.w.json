@@ -1,0 +1,254 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "madi-p0187",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 1,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "3/4",
+   "bbox": [
+    1264.6,
+    2675.1,
+    1289.1,
+    2715.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/8",
+   "bbox": [
+    1305,
+    2671.4,
+    1330.7,
+    2716.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 3,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/8",
+   "bbox": [
+    1328.3,
+    2671.4,
+    1355.2,
+    2718
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    1390.8,
+    2670.2,
+    1415.3,
+    2714.3
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    1434.9,
+    2671.4,
+    1461.9,
+    2714.3
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    1517,
+    2669,
+    1550.1,
+    2718
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 19,
+   "dur": "1/2",
+   "bbox": [
+    1566,
+    2670.2,
+    1593,
+    2716.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 4,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 17,
+   "dur": "1/2",
+   "bbox": [
+    1649.3,
+    2669,
+    1675.1,
+    2715.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 14,
+   "dur": "1/2",
+   "bbox": [
+    1692.2,
+    2669,
+    1720.4,
+    2716.8
+   ],
+   "src": "",
+   "note": ""
+  }
+ ],
+ "boundaries": [],
+ "marks": [
+  {
+   "id": "m1",
+   "type": "打音",
+   "target": "a5",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m2",
+   "type": "accent",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m3",
+   "type": "打音",
+   "target": "a6",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m4",
+   "type": "prall",
+   "target": "a7",
+   "src": "",
+   "note": "上波音：本音–上方音–本音一次"
+  },
+  {
+   "id": "m5",
+   "type": "f",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "C",
+ "meter": "4/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation of a scanned page",
+  "source_book": "笛子基础教程-马迪-单册分级",
+  "pdf_page": 187,
+  "page_tags_dpi": 274,
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-12-03T16:48:37"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "下滑音",
+   "start": "a3",
+   "end": "a1",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "g1",
+   "kind": "grace",
+   "type": "复倚音",
+   "target": "a1",
+   "side": "before",
+   "notes": [
+    {
+     "id": "a3",
+     "digit": 3,
+     "octave_up": 0,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 2,
+     "bbox": [
+      149.4,
+      2104.7,
+      167.4,
+      2131.7
+     ]
+    },
+    {
+     "id": "a2",
+     "digit": 5,
+     "octave_up": 0,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 2,
+     "bbox": [
+      167.4,
+      2100.3,
+      184.3,
+      2132.8
+     ]
+    }
+   ],
+   "cert": "high"
+  }
+ ],
+ "header_text": "",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "p0135"
+}

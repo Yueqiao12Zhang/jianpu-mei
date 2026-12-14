@@ -1,0 +1,148 @@
+{
+ "purpose": "grace groups with cert low/medium and basis",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-uncertain-grace",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 5,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 7,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 6,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 9,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a3",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 1,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 12,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a4",
+    "kind": "note",
+    "digit": 2,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 2,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   }
+  ],
+  "boundaries": [
+   {
+    "left": "a2",
+    "right": "a3",
+    "type": "|"
+   }
+  ],
+  "marks": [],
+  "start_barline": null,
+  "end_barline": null,
+  "tonic": "C",
+  "meter": null,
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": {
+  "schema": "jner-case-rel/0.1",
+  "score_id": "fx-uncertain-grace",
+  "relations": [
+   {
+    "id": "g1",
+    "kind": "grace",
+    "type": "复倚音",
+    "target": "a2",
+    "side": "before",
+    "cert": "low",
+    "notes": [
+     {
+      "id": "n1",
+      "digit": 1,
+      "octave_up": 1,
+      "octave_down": 0,
+      "accidental": "none",
+      "underline": 2,
+      "bbox": null
+     },
+     {
+      "id": "n2",
+      "digit": 2,
+      "octave_up": 0,
+      "octave_down": 0,
+      "accidental": "sharp",
+      "underline": 0,
+      "bbox": null
+     }
+    ],
+    "basis": "small digits might be fingering numbers"
+   },
+   {
+    "id": "g2",
+    "kind": "grace",
+    "type": "单倚音",
+    "target": "a4",
+    "side": "after",
+    "cert": "medium",
+    "notes": [
+     {
+      "id": "n3",
+      "digit": 5,
+      "octave_up": 0,
+      "octave_down": 0,
+      "accidental": "none",
+      "underline": 1,
+      "bbox": null
+     }
+    ],
+    "basis": "赠音 or the next bar's grace note"
+   }
+  ]
+ }
+}

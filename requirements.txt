@@ -1,0 +1,7 @@
+# Versions used for the paper's runs (music21 10.5.0, musicdiff 5.2, converter21 4.0.1; Verovio 6.4.1).
+# The MEI validation, the round trip and the tests need only the Python standard library, xmllint and Java.
+music21==10.5.0
+musicdiff==5.2
+converter21==4.0.1
+verovio==6.4.1
+pytest

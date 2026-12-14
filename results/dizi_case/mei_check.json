@@ -1,0 +1,138 @@
+{
+ "kaoji/p0013": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.bbox": 38
+  }
+ },
+ "kaoji/p0025": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 16,
+   "anchor.bbox": 16
+  }
+ },
+ "madi/p0075": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 8,
+   "anchor.bbox": 8
+  }
+ },
+ "madi/p0078": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 6,
+   "anchor.bbox": 6
+  }
+ },
+ "madi/p0079": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 1,
+   "anchor.bbox": 1,
+   "case.grace.bbox": 1
+  }
+ },
+ "madi/p0081": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 10,
+   "anchor.bbox": 10,
+   "case.grace.bbox": 1
+  }
+ },
+ "madi/p0083": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 2,
+   "anchor.bbox": 2,
+   "case.grace.bbox": 1
+  }
+ },
+ "madi/p0084": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 9,
+   "anchor.bbox": 9
+  }
+ },
+ "madi/p0133": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 1,
+   "anchor.bbox": 1
+  }
+ },
+ "madi/p0134": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 1,
+   "anchor.bbox": 1
+  }
+ },
+ "madi/p0135": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 1,
+   "anchor.bbox": 1,
+   "case.grace.bbox": 1
+  }
+ },
+ "madi/p0145": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.rel (not written)": 1,
+   "anchor.bbox": 1
+  }
+ },
+ "madi/p0176": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.bbox": 18
+  }
+ },
+ "madi/p0178": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.bbox": 27,
+   "case.grace.bbox": 2
+  }
+ },
+ "madi/p0187": {
+  "rng_ok": true,
+  "schematron_subset_ok": true,
+  "diffs": [],
+  "declared_losses": {
+   "anchor.bbox": 9
+  }
+ }
+}

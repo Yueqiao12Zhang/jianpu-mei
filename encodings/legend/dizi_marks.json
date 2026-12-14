@@ -1,0 +1,781 @@
+{
+ "schema": "dizi-legend/0.1",
+ "source": {
+  "book": "《中国笛子考级曲集》",
+  "title": "附录一：笛子常用技术符号索引表",
+  "pdf_pages": [
+   231,
+   232,
+   233,
+   234
+  ],
+  "printed_pages": [
+   220,
+   221,
+   222,
+   223
+  ],
+  "image_note": "The legend rows are cut from the book's page scans; the scans and crops are not distributed (copyright). box and symbol_box are pixel boxes on those scans."
+ },
+ "conventions": {
+  "type": "W mark type / case-relation type. Generic Western-style marks keep the English tokens already used by W v0.1 and the MEI profile (trill, accent, breath, slur, tie, dynamics). Dizi techniques use the book's own term, unchanged (docs/mei_profile.md §6; tests/test_mei.py uses 叠音).",
+  "record_as": "mark = one mark on the note it is printed on (W marks; 其他标记 / 技法按钮 in the review tool). scope = a span from a first to a last note (case record, kind scope). gap = printed in a gap after a note, attached to no note (case record, kind gap). A mark printed on a note can still be a gap in another score; record what the page shows. grace = the small notes of 单倚音/复倚音: each grace note is its own row in the review tool (倚音 column: 前倚/后倚), saved as a case relation of kind grace (target = the main note) and written to MEI as <graceGrp>.",
+  "glyph": "What the review tool's jianpu preview draws. glyph_is_print = false means the glyph is a stand-in (an abbreviation of the term), not the printed symbol; compare with the legend crop.",
+  "scored": "JNER v0.1 scores only trill, fermata and staccato marks (model.CATEGORIES). Everything else here is kept for the dizi case study and the MEI profile, not scored.",
+  "place": "below = the preview draws the mark under the note (dynamics). Otherwise above.",
+  "also_mark": "A scope type with also_mark = true may also be a mark on the note it ends on, when its start note is not in the annotated excerpt."
+ },
+ "rows": [
+  {
+   "id": "breath",
+   "term": "吸气记号",
+   "pdf_page": 231,
+   "box": [
+    90,
+    250,
+    965,
+    290
+   ],
+   "symbol_box": [
+    90,
+    250,
+    200,
+    290
+   ],
+   "summary": "在标记处快速吸一口气。",
+   "types": [
+    {
+     "type": "breath",
+     "glyph": "∨",
+     "glyph_is_print": true,
+     "record_as": "gap"
+    }
+   ],
+   "note": "印在两音之间或小节线前时记为空隙标记（关系栏）；明确印在某个音上时才记为该音的 breath 标记。MEI 原生 <breath>。"
+  },
+  {
+   "id": "dynamics",
+   "term": "力度记号（最弱…最强）",
+   "pdf_page": 231,
+   "box": [
+    90,
+    290,
+    965,
+    597
+   ],
+   "symbol_box": [
+    90,
+    290,
+    200,
+    597
+   ],
+   "summary": "音量由横膈膜控制的用气量决定，强奏用气多、弱奏用气少。",
+   "types": [
+    {
+     "type": "ppp",
+     "glyph": "ppp",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "pp",
+     "glyph": "pp",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "p",
+     "glyph": "p",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "mp",
+     "glyph": "mp",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "mf",
+     "glyph": "mf",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "f",
+     "glyph": "f",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "ff",
+     "glyph": "ff",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    },
+    {
+     "type": "fff",
+     "glyph": "fff",
+     "glyph_is_print": true,
+     "record_as": "mark",
+     "place": "below"
+    }
+   ],
+   "note": "印在音符下方；记在力度记号正上方（或紧挨着）的那个音上。画框只框数字，不要把力度记号框进去（W 的标记没有 bbox）。profile 目前写成 annot，没有用 MEI 的 <dynam>。"
+  },
+  {
+   "id": "cresc",
+   "term": "渐强记号",
+   "pdf_page": 231,
+   "box": [
+    90,
+    597,
+    965,
+    640
+   ],
+   "symbol_box": [
+    90,
+    597,
+    200,
+    640
+   ],
+   "summary": "逐渐响起来。",
+   "types": [
+    {
+     "type": "cresc",
+     "glyph": "cresc",
+     "glyph_is_print": false,
+     "record_as": "scope"
+    }
+   ],
+   "note": "范围 = 楔形起点下的音到终点下的音。MEI 有原生 <hairpin form=\"cres\">，profile 尚未采用，目前写成 annot jp.scope.cresc。"
+  },
+  {
+   "id": "decresc",
+   "term": "渐弱记号",
+   "pdf_page": 231,
+   "box": [
+    90,
+    640,
+    965,
+    682
+   ],
+   "symbol_box": [
+    90,
+    640,
+    200,
+    682
+   ],
+   "summary": "逐渐轻下去。",
+   "types": [
+    {
+     "type": "decresc",
+     "glyph": "decresc",
+     "glyph_is_print": false,
+     "record_as": "scope"
+    }
+   ],
+   "note": "同渐强记号；原生候选 <hairpin form=\"dim\">，尚未采用。"
+  },
+  {
+   "id": "accent",
+   "term": "重音记号",
+   "pdf_page": 231,
+   "box": [
+    90,
+    682,
+    965,
+    728
+   ],
+   "symbol_box": [
+    90,
+    682,
+    200,
+    728
+   ],
+   "summary": "这个音要吹得坚强有力。",
+   "types": [
+    {
+     "type": "accent",
+     "glyph": ">",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "MEI 原生 <artic artic=\"acc\">。"
+  },
+  {
+   "id": "slur",
+   "term": "连线",
+   "pdf_page": 231,
+   "box": [
+    90,
+    728,
+    965,
+    1060
+   ],
+   "symbol_box": [
+    90,
+    728,
+    200,
+    1060
+   ],
+   "summary": "两种作用：加在同音高的音上表示奏成一个音（延音线）；加在不同音高的音上表示圆滑地一口气吹完（连音线）。",
+   "types": [
+    {
+     "type": "tie",
+     "glyph": "⌒",
+     "glyph_is_print": true,
+     "record_as": "scope"
+    },
+    {
+     "type": "slur",
+     "glyph": "⌒",
+     "glyph_is_print": true,
+     "record_as": "scope"
+    }
+   ],
+   "note": "同一个弧线符号，按书中的两种作用分记 tie / slur；同音高跨小节线时看不出区别的，确定度不要填 high。MEI 原生 <tie> / <slur>。"
+  },
+  {
+   "id": "xunhuan",
+   "term": "循环换气",
+   "pdf_page": 231,
+   "box": [
+    90,
+    1060,
+    965,
+    1123
+   ],
+   "symbol_box": [
+    90,
+    1060,
+    200,
+    1123
+   ],
+   "summary": "气将尽时用口腔内存气吹奏，同时用鼻孔吸气，维持气流不断。",
+   "types": [
+    {
+     "type": "循环换气",
+     "glyph": "循",
+     "glyph_is_print": false,
+     "record_as": "gap"
+    }
+   ],
+   "note": "马迪《笛子基础教程》p0145（循环换气一节）的谱例三处都把符号印在小节线前的空隙里（圈内一个 V），所以默认记为空隙标记（关系栏 ＋ 空隙标记，类型改为 循环换气）；明确印在某个音上方时才记为该音的标记（2026-11-27，用户核对）。符号与喉音很像，扫描质量差时请对照原图。"
+  },
+  {
+   "id": "houyin",
+   "term": "喉音",
+   "pdf_page": 231,
+   "box": [
+    90,
+    1123,
+    965,
+    1162
+   ],
+   "symbol_box": [
+    90,
+    1123,
+    200,
+    1162
+   ],
+   "summary": "气息外冲时震动喉头，喉音与笛音糅合在一起。",
+   "types": [
+    {
+     "type": "喉音",
+     "glyph": "⊗",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "图例没有谱例；默认记在符号所在的音上。"
+  },
+  {
+   "id": "dan_yiyin",
+   "term": "单倚音",
+   "pdf_page": 231,
+   "box": [
+    90,
+    1162,
+    965,
+    1385
+   ],
+   "symbol_box": [
+    90,
+    1162,
+    200,
+    1385
+   ],
+   "summary": "原音左上角一个小音符，用连线与原音相连。",
+   "types": [
+    {
+     "type": "单倚音",
+     "glyph": "倚",
+     "glyph_is_print": false,
+     "record_as": "grace"
+    }
+   ],
+   "note": "至少两个音高：小音符 + 原音。小音符单独占一行，在“倚音”列选“前倚”（印在原音左上方）或“后倚”（右上方），画框框住小音符的数字；它自动挂到相邻的原音上。保存为 case 记录 kind grace，MEI 写成 <graceGrp grace=\"unknown\">：前倚 attach=\"post\"（挂到后面的原音），后倚 attach=\"pre\"（挂到前面的原音；MEI 5.1 的 pre/post 指所挂的事件在前/在后，jp-mei/0.3 起，D40），不声明倚音从哪个音借时值。倚音不计分。 马迪谱里小音符旁常带一道斜线（如 p0178 的 ⁷/、²ˋ），这道斜线属于倚音写法，不另记技法；框只框小音符的数字。"
+  },
+  {
+   "id": "fu_yiyin",
+   "term": "复倚音",
+   "pdf_page": 232,
+   "box": [
+    110,
+    180,
+    978,
+    512
+   ],
+   "symbol_box": [
+    110,
+    180,
+    222,
+    512
+   ],
+   "summary": "原音左上角两个以上的小音符，用连线与原音相连。",
+   "types": [
+    {
+     "type": "复倚音",
+     "glyph": "复倚",
+     "glyph_is_print": false,
+     "record_as": "grace"
+    }
+   ],
+   "note": "同单倚音，两个以上的小音符各占一行；连续的前倚行合成一组。1 个小音符存为“单倚音”，2 个以上存为“复倚音”。"
+  },
+  {
+   "id": "trill",
+   "term": "颤音",
+   "pdf_page": 232,
+   "box": [
+    110,
+    512,
+    978,
+    728
+   ],
+   "symbol_box": [
+    110,
+    512,
+    222,
+    728
+   ],
+   "summary": "手指在发音孔上一上一下地颤动。",
+   "types": [
+    {
+     "type": "trill",
+     "glyph": "tr",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "v0.1 计分类别（表格里的 trill 勾选框）。tr 后的波浪延长线若只覆盖本音及其延时线，仍是这个音的 trill；若跨到后面的音，另加一个范围（类型 trill）。MEI 原生 <trill>。 马迪谱里印在音上方的短波浪 〰（没有 tr）不是气震音（用户 2026-11-27 核对 p0176）。一般乐理里这个记号叫上波音（prall：主音—上方音—主音一次），与 tr（颤音，整个时值内反复交替）是两个记号；书中未见定义，所以按印刷记号记 prall，备注写演奏上的理解（如“作者：近似短颤音”），不并入 trill：分开记以后还能合并，合并了就分不回来。同一本书里印在延时线位置上的波浪线是气震音（p0134）；形状相近，要看位置。"
+  },
+  {
+   "id": "shang_huayin",
+   "term": "上滑音",
+   "pdf_page": 232,
+   "box": [
+    110,
+    728,
+    978,
+    842
+   ],
+   "symbol_box": [
+    110,
+    728,
+    222,
+    842
+   ],
+   "summary": "由低音向高音滑去，滑到本音为止（例：5↗i 由 5 滑到 i）。",
+   "types": [
+    {
+     "type": "上滑音",
+     "glyph": "↗",
+     "glyph_is_print": true,
+     "record_as": "scope",
+     "also_mark": true
+    }
+   ],
+   "note": "两个音高：从起点音低音滑到高音（终点，“滑到本音为止”）。起点音在已标注的片段里时，按范围记：起点 = 滑出的音（可以是前一个主音或倚音），终点 = 滑到的音。起点音不在片段里时（例如马迪 p0178 第一个 1̇ 是从上一行谱末的 5 滑上来的），只在终点上记一个单音标记，备注“起点音不在已标注的片段里”。这种情况常见。在工具里选中终点那一行：“上滑音（上一行 → 本行）”记范围，“起点在片段外”记单音标记。MEI：范围写成 annot jp.scope.<类型>，startid 可以指向倚音；单音标记写成 annot jp.mark.<类型>。没有换成 <gliss>，含义未逐一核对。"
+  },
+  {
+   "id": "xia_huayin",
+   "term": "下滑音",
+   "pdf_page": 232,
+   "box": [
+    110,
+    842,
+    978,
+    968
+   ],
+   "symbol_box": [
+    110,
+    842,
+    222,
+    968
+   ],
+   "summary": "由较高的音向低音滑去，滑到本音为止（例：i↘6 由 i 滑到 6）。",
+   "types": [
+    {
+     "type": "下滑音",
+     "glyph": "↘",
+     "glyph_is_print": true,
+     "record_as": "scope",
+     "also_mark": true
+    }
+   ],
+   "note": "两个音高：从起点音高音滑到低音（终点，“滑到本音为止”）。起点音在已标注的片段里时，按范围记：起点 = 滑出的音（可以是前一个主音或倚音），终点 = 滑到的音。起点音不在片段里时（例如马迪 p0178 第一个 1̇ 是从上一行谱末的 5 滑上来的），只在终点上记一个单音标记，备注“起点音不在已标注的片段里”。这种情况常见。在工具里选中终点那一行：“上滑音（上一行 → 本行）”记范围，“起点在片段外”记单音标记。MEI：范围写成 annot jp.scope.<类型>，startid 可以指向倚音；单音标记写成 annot jp.mark.<类型>。没有换成 <gliss>，含义未逐一核对。"
+  },
+  {
+   "id": "shang_liyin",
+   "term": "上历音",
+   "pdf_page": 232,
+   "box": [
+    110,
+    968,
+    978,
+    1355
+   ],
+   "symbol_box": [
+    110,
+    968,
+    222,
+    1355
+   ],
+   "summary": "从原音前某音开始自下而上急速级进到原音，所占时间极短。",
+   "types": [
+    {
+     "type": "上历音",
+     "glyph": "/",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "记在原音（符号右下方的音）上。"
+  },
+  {
+   "id": "xia_liyin",
+   "term": "下历音",
+   "pdf_page": 233,
+   "box": [
+    90,
+    188,
+    955,
+    497
+   ],
+   "symbol_box": [
+    90,
+    188,
+    200,
+    497
+   ],
+   "summary": "自上而下急速级进到原音，依指迅速有力地按闭音孔。",
+   "types": [
+    {
+     "type": "下历音",
+     "glyph": "\\",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "谱例中符号前还有一个起始小音符：下历音记在原音上；起始小音符按倚音（前倚）单独记一行。"
+  },
+  {
+   "id": "dayin",
+   "term": "打音",
+   "pdf_page": 233,
+   "box": [
+    90,
+    497,
+    955,
+    612
+   ],
+   "symbol_box": [
+    90,
+    497,
+    200,
+    612
+   ],
+   "summary": "手指在本按音孔上轻轻打一下。",
+   "types": [
+    {
+     "type": "打音",
+     "glyph": "扌",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "图例写作“扌或丁”，两种写法记同一类型；印的是哪一个，可写在备注。"
+  },
+  {
+   "id": "dieyin",
+   "term": "叠音",
+   "pdf_page": 233,
+   "box": [
+    90,
+    612,
+    955,
+    686
+   ],
+   "symbol_box": [
+    90,
+    612,
+    200,
+    686
+   ],
+   "summary": "连续同度音中，吹后一个同度音时把上方二度或三度音位的按指迅速抬起立即按下。",
+   "types": [
+    {
+     "type": "叠音",
+     "glyph": "又",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "记在符号下方的音上。不要映射成西方倚音/波音。"
+  },
+  {
+   "id": "duoyin",
+   "term": "剁音",
+   "pdf_page": 233,
+   "box": [
+    90,
+    686,
+    955,
+    724
+   ],
+   "symbol_box": [
+    90,
+    686,
+    200,
+    724
+   ],
+   "summary": "强烈的气冲音与叠音手法相结合，出音干脆利落。",
+   "types": [
+    {
+     "type": "剁音",
+     "glyph": "剁",
+     "glyph_is_print": false,
+     "record_as": "mark"
+    }
+   ],
+   "note": "印刷符号没有对应的文字字符，预览用“剁”代替；对照原图。"
+  },
+  {
+   "id": "rouyin",
+   "term": "揉音",
+   "pdf_page": 233,
+   "box": [
+    90,
+    724,
+    955,
+    940
+   ],
+   "symbol_box": [
+    90,
+    724,
+    200,
+    940
+   ],
+   "summary": "借鉴拉弦乐器揉弦的新技法：上揉音 W 向上方 1/4 孔半开闭揉动；下揉音 M 在发音孔下方约 1/4 音开闭揉动；压揉音 Z 在上揉音基础上加大幅度。",
+   "types": [
+    {
+     "type": "上揉音",
+     "glyph": "W",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    },
+    {
+     "type": "下揉音",
+     "glyph": "M",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    },
+    {
+     "type": "压揉音",
+     "glyph": "Z",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "三个字母各记各的类型（用书中的名称），不要都记成“揉音”。"
+  },
+  {
+   "id": "feizhi",
+   "term": "飞指",
+   "pdf_page": 233,
+   "box": [
+    90,
+    940,
+    955,
+    983
+   ],
+   "symbol_box": [
+    90,
+    940,
+    200,
+    983
+   ],
+   "summary": "用下把位手指在开着的指孔上左右来回飞速抹动。",
+   "types": [
+    {
+     "type": "飞指",
+     "glyph": "飞",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "moyin",
+   "term": "抹音",
+   "pdf_page": 233,
+   "box": [
+    90,
+    983,
+    955,
+    1025
+   ],
+   "symbol_box": [
+    90,
+    983,
+    200,
+    1025
+   ],
+   "summary": "手指左右抹动。",
+   "types": [
+    {
+     "type": "抹音",
+     "glyph": "抹",
+     "glyph_is_print": false,
+     "record_as": "mark"
+    }
+   ],
+   "note": "印刷符号近似“≒”，没有可靠的文字字符，预览用“抹”代替。"
+  },
+  {
+   "id": "dantu",
+   "term": "单吐",
+   "pdf_page": 233,
+   "box": [
+    90,
+    1025,
+    955,
+    1385
+   ],
+   "symbol_box": [
+    90,
+    1025,
+    200,
+    1385
+   ],
+   "summary": "读“嗒”字的发音姿势，舌尖顶上齿龈后放开形成爆破音；一般比普通音符时值吹短一半或更短。",
+   "types": [
+    {
+     "type": "单吐",
+     "glyph": "▼",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    },
+    {
+     "type": "吐音",
+     "glyph": "▼",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "图例写作“▼或T”。⚠ 考级曲集里单个 ▼ 既可表示单吐，也可表示双吐（用户确认，2026-11-26；decisions.md D22 修订）。谱面能确定时：单吐逐音记 `单吐`，双吐按范围记 `双吐`（见下一行）。不能确定时逐音记 `吐音`（项目约定类型，不是图例中的符号，意为“印出 ▼，单吐或双吐未定”），不自动选择。⚠ 与工具里的 staccato（▼）写法相同：jianpu-ly 片段的 ▼ 是 LilyPond staccato（decisions.md D8），扫描页上的 ▼ 不勾 staccato。"
+  },
+  {
+   "id": "shuangtu",
+   "term": "双吐",
+   "pdf_page": 234,
+   "box": [
+    105,
+    180,
+    970,
+    382
+   ],
+   "symbol_box": [
+    105,
+    180,
+    215,
+    382
+   ],
+   "summary": "在单吐“嗒”后加“格”字（舌后部抵软腭后放开），嗒格交替吐奏。",
+   "types": [
+    {
+     "type": "双吐",
+     "glyph": "▼▼",
+     "glyph_is_print": true,
+     "record_as": "scope"
+    }
+   ],
+   "note": "图例符号为两个 ▼（或字母写法，扫描不清），没有谱例。按范围记（第一个到最后一个吐奏的音）。考级曲集里双吐也可能逐音只印单个 ▼（用户确认，2026-11-26）：能确定是双吐时按范围记 `双吐`；不能确定时逐音记 `吐音`，不再默认记单吐。"
+  },
+  {
+   "id": "santu",
+   "term": "三吐",
+   "pdf_page": 234,
+   "box": [
+    105,
+    382,
+    970,
+    810
+   ],
+   "symbol_box": [
+    105,
+    382,
+    215,
+    810
+   ],
+   "summary": "单吐与双吐结合（嗒嗒格），图例给出三种节奏，其中第二种为常用。",
+   "types": [
+    {
+     "type": "三吐",
+     "glyph": "▼▼▼",
+     "glyph_is_print": true,
+     "record_as": "scope"
+    }
+   ],
+   "note": "图例符号是带“3”的弧线下三个 ▼，按范围记（三连音组的首音到末音）。三连音弧线本身不是 W 的书写单位。"
+  },
+  {
+   "id": "huashe",
+   "term": "花舌",
+   "pdf_page": 234,
+   "box": [
+    105,
+    810,
+    970,
+    1025
+   ],
+   "symbol_box": [
+    105,
+    810,
+    215,
+    1025
+   ],
+   "summary": "气流冲击翘起的舌头使之滚动，产生碎音效果，民间称“打嘟噜”。",
+   "types": [
+    {
+     "type": "花舌",
+     "glyph": "*",
+     "glyph_is_print": true,
+     "record_as": "mark"
+    }
+   ],
+   "note": "* 后的波浪延长线只覆盖本音（及其延时线）时，记一个花舌标记；跨到后面的音时，另加一个范围（类型 花舌）。"
+  }
+ ]
+}

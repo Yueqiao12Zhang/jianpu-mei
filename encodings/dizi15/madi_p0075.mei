@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>p0075</title>
+   </titleStmt>
+   <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.note" plist="#a1">单吐</annot>
+    <annot type="jp.text.note" plist="#a2">单吐</annot>
+    <annot type="jp.text.note" plist="#a3">单吐</annot>
+    <annot type="jp.text.note" plist="#a4">单吐</annot>
+    <annot type="jp.text.note" plist="#a5">双吐</annot>
+    <annot type="jp.text.note" plist="#a6">双吐</annot>
+    <annot type="jp.text.note" plist="#a7">双吐</annot>
+    <annot type="jp.text.note" plist="#a8">双吐</annot>
+   </notesStmt>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation", "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-11-27T15:58:43"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="184" uly="2353" lrx="220" lry="2404" />
+    <zone xml:id="z-a2" ulx="234" uly="2354" lrx="273" lry="2401" />
+    <zone xml:id="z-a3" ulx="311" uly="2352" lrx="353" lry="2406" />
+    <zone xml:id="z-a4" ulx="370" uly="2351" lrx="406" lry="2402" />
+    <zone xml:id="z-a5" ulx="487" uly="2355" lrx="532" lry="2404" />
+    <zone xml:id="z-a6" ulx="547" uly="2355" lrx="580" lry="2402" />
+    <zone xml:id="z-a7" ulx="632" uly="2355" lrx="666" lry="2403" />
+    <zone xml:id="z-a8" ulx="683" uly="2355" lrx="718" lry="2402" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false" />
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="7" dur="8" facs="#z-a1" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a2" deg="7" dur="8" facs="#z-a2" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a3" deg="7" dur="8" facs="#z-a3" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a4" deg="7" dur="8" facs="#z-a4" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="m9" plist="#a1" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m10" plist="#a2" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m11" plist="#a3" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m12" plist="#a4" type="jp.mark.T jp.target.single" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a5" deg="7" dur="8" facs="#z-a5" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a6" deg="7" dur="8" facs="#z-a6" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a7" deg="7" dur="8" facs="#z-a7" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a8" deg="7" dur="8" facs="#z-a8" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="m13" plist="#a5" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m14" plist="#a6" type="jp.mark.K jp.target.single" />
+       <annot xml:id="m15" plist="#a7" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m8" plist="#a8" type="jp.mark.K jp.target.single" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

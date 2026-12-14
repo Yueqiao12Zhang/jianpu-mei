@@ -1,0 +1,158 @@
+{
+ "purpose": "scope cert medium/low on slur, tie and a vocabulary scope, each with a basis",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-uncertain-scope",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 0,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 2,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 2,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a3",
+    "kind": "note",
+    "digit": 3,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 4,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a4",
+    "kind": "note",
+    "digit": 4,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 5,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a5",
+    "kind": "note",
+    "digit": 5,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 7,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a6",
+    "kind": "note",
+    "digit": 6,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 9,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   }
+  ],
+  "boundaries": [
+   {
+    "left": "a3",
+    "right": "a4",
+    "type": "|"
+   }
+  ],
+  "marks": [],
+  "start_barline": null,
+  "end_barline": "|.",
+  "tonic": "C",
+  "meter": "3/4",
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": {
+  "schema": "jner-case-rel/0.1",
+  "score_id": "fx-uncertain-scope",
+  "relations": [
+   {
+    "id": "s1",
+    "kind": "scope",
+    "type": "slur",
+    "start": "a1",
+    "end": "a3",
+    "cert": "medium",
+    "basis": "arc end is above the gap between a3 and a4; read as a3"
+   },
+   {
+    "id": "s2",
+    "kind": "scope",
+    "type": "tie",
+    "start": "a3",
+    "end": "a4",
+    "cert": "low",
+    "basis": "same pitch? the printed a4 is 4, so a tie is unlikely; kept as printed"
+   },
+   {
+    "id": "s3",
+    "kind": "scope",
+    "type": "下滑音",
+    "start": "a4",
+    "end": "a6",
+    "cert": "low",
+    "basis": "下滑音 line could end on a5 or a6"
+   }
+  ]
+ }
+}

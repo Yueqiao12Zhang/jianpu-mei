@@ -1,0 +1,85 @@
+{
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "下滑音",
+   "start": "a8",
+   "end": "a9",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s2",
+   "kind": "scope",
+   "type": "下滑音",
+   "start": "a1",
+   "end": "a2",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s3",
+   "kind": "scope",
+   "type": "上滑音",
+   "start": "a4",
+   "end": "a5",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s4",
+   "kind": "scope",
+   "type": "tie",
+   "start": "a5",
+   "end": "a6",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s5",
+   "kind": "scope",
+   "type": "tie",
+   "start": "a6",
+   "end": "a7",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "b1",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a7",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "g1",
+   "kind": "grace",
+   "type": "单倚音",
+   "target": "a9",
+   "side": "before",
+   "notes": [
+    {
+     "id": "a8",
+     "digit": 4,
+     "octave_up": 1,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 1,
+     "bbox": [
+      918,
+      603.8,
+      935.9,
+      623.9
+     ]
+    }
+   ],
+   "cert": "high"
+  }
+ ],
+ "header_text": "",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "p0081"
+}

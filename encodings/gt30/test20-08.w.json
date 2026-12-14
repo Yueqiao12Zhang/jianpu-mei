@@ -1,0 +1,410 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "test20-08",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 2,
+   "rel": 2,
+   "dur": "3",
+   "bbox": [
+    195.4,
+    86.5,
+    208.1,
+    109.3
+   ],
+   "src": "2",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 2,
+   "rel": 4,
+   "dur": "3",
+   "bbox": [
+    297.9,
+    86.5,
+    310.5,
+    109.3
+   ],
+   "src": "3",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 2,
+   "rel": 4,
+   "dur": "3",
+   "bbox": [
+    400.3,
+    86.5,
+    413,
+    109.3
+   ],
+   "src": "3",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 9,
+   "dur": "2",
+   "bbox": [
+    502.7,
+    86.5,
+    515.4,
+    109.3
+   ],
+   "src": "6",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    563.5,
+    86.5,
+    576.2,
+    109.3
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 9,
+   "dur": "2",
+   "bbox": [
+    600.7,
+    86.5,
+    613.4,
+    109.3
+   ],
+   "src": "6",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    661.5,
+    86.5,
+    674.2,
+    109.3
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 9,
+   "dur": "2",
+   "bbox": [
+    698.7,
+    86.5,
+    711.4,
+    109.3
+   ],
+   "src": "6",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1",
+   "bbox": [
+    759.5,
+    86.5,
+    772.1,
+    109.3
+   ],
+   "src": "3",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 2,
+   "dur": "2",
+   "bbox": [
+    801.2,
+    86.5,
+    813.8,
+    109.3
+   ],
+   "src": "2",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 4,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 5,
+   "dur": "1",
+   "bbox": [
+    861.9,
+    86.5,
+    874.6,
+    109.3
+   ],
+   "src": "4",
+   "note": ""
+  },
+  {
+   "id": "a12",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 4,
+   "dur": "2",
+   "bbox": [
+    903.6,
+    86.5,
+    916.3,
+    109.3
+   ],
+   "src": "3",
+   "note": ""
+  },
+  {
+   "id": "a13",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "sharp",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 8,
+   "dur": "1",
+   "bbox": [
+    964.4,
+    86.5,
+    977,
+    109.3
+   ],
+   "src": "5#",
+   "note": ""
+  },
+  {
+   "id": "a14",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 9,
+   "dur": "2",
+   "bbox": [
+    1006,
+    86.5,
+    1018.7,
+    109.3
+   ],
+   "src": "6",
+   "note": ""
+  },
+  {
+   "id": "a15",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/2",
+   "bbox": [
+    1066.8,
+    86.5,
+    1079.5,
+    109.3
+   ],
+   "src": "6q",
+   "note": ""
+  },
+  {
+   "id": "a16",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1/2",
+   "bbox": [
+    1087.8,
+    86.5,
+    1100.5,
+    109.3
+   ],
+   "src": "0q",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a1",
+   "right": "a2",
+   "type": "|"
+  },
+  {
+   "left": "a2",
+   "right": "a3",
+   "type": "|"
+  },
+  {
+   "left": "a3",
+   "right": "a4",
+   "type": "|"
+  },
+  {
+   "left": "a5",
+   "right": "a6",
+   "type": "|"
+  },
+  {
+   "left": "a7",
+   "right": "a8",
+   "type": "|"
+  },
+  {
+   "left": "a9",
+   "right": "a10",
+   "type": "|"
+  },
+  {
+   "left": "a11",
+   "right": "a12",
+   "type": "|"
+  },
+  {
+   "left": "a13",
+   "right": "a14",
+   "type": "|"
+  }
+ ],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "Bb",
+ "meter": "3/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "rendered fragment (jianpu-ly 1.891, LilyPond 2.24.4, 150 dpi)",
+  "other_marks": [],
+  "source_sample": "new-QmWosi7ffr6LRjcidiNgwCfMmN1XM9NyaFp38vpiRCKaVB_P3",
+  "part": "QmWosi7ffr6LRjcidiNgwCfMmN1XM9NyaFp38vpiRCKaVB_P3",
+  "bars": [
+   128,
+   136
+  ],
+  "end_barline_rule": "as in the source piece"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "fields": {},
+  "disputes": [],
+  "checked_at": "2026-11-12T15:06:53"
+ }
+}

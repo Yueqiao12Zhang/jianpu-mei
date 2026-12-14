@@ -1,0 +1,59 @@
+{
+ "relations": [
+  {
+   "id": "b1",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a2",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "g1",
+   "kind": "grace",
+   "type": "单倚音",
+   "target": "a1",
+   "side": "after",
+   "notes": [
+    {
+     "id": "a2",
+     "digit": 1,
+     "octave_up": 1,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 1,
+     "bbox": [
+      964.1,
+      715.5,
+      982.9,
+      741
+     ]
+    }
+   ],
+   "cert": "high"
+  },
+  {
+   "id": "g2",
+   "kind": "grace",
+   "type": "单倚音",
+   "target": "a3",
+   "side": "before",
+   "notes": [
+    {
+     "id": "a4",
+     "digit": 1,
+     "octave_up": 0,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 1,
+     "bbox": null
+    }
+   ],
+   "cert": "high"
+  }
+ ],
+ "header_text": "",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "p0083"
+}

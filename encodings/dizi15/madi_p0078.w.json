@@ -1,0 +1,195 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "p0078",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/2",
+   "bbox": [
+    126.7,
+    2102.8,
+    152.9,
+    2146.4
+   ],
+   "src": "",
+   "note": "三吐"
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    165.8,
+    2100.5,
+    191.3,
+    2148.4
+   ],
+   "src": "",
+   "note": "三吐"
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    190.5,
+    2109.8,
+    216.2,
+    2146
+   ],
+   "src": "",
+   "note": "三吐"
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/2",
+   "bbox": [
+    239.3,
+    2105.3,
+    266.7,
+    2146
+   ],
+   "src": "",
+   "note": "三吐"
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    282,
+    2110.2,
+    306.8,
+    2148
+   ],
+   "src": "",
+   "note": "三吐"
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 2,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/4",
+   "bbox": [
+    306.2,
+    2108.3,
+    329.2,
+    2147
+   ],
+   "src": "",
+   "note": "三吐"
+  }
+ ],
+ "boundaries": [],
+ "marks": [
+  {
+   "id": "m7",
+   "type": "T",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m8",
+   "type": "T",
+   "target": "a2",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m9",
+   "type": "K",
+   "target": "a3",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m10",
+   "type": "T",
+   "target": "a4",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m11",
+   "type": "T",
+   "target": "a5",
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "m6",
+   "type": "K",
+   "target": "a6",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": null,
+ "meter": null,
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation",
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-11-27T15:59:25"
+ }
+}

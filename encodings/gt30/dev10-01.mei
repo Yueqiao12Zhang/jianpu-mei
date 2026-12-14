@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>dev10-01</title>
+   </titleStmt>
+   <pubStmt />
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "rendered fragment (jianpu-ly 1.891, LilyPond 2.24.4, 150 dpi)", "other_marks": [], "source_sample": "dev20-004", "part": "QmcssCWNkg8yz3hHvbNEHJMB7UAXKqkuGkpM8uJvFrbq3R_P2", "bars": [70, 74], "end_barline_rule": "piece end"}, "review": {"status": "checked", "checked_by": "anonymous", "fields": {}, "disputes": [], "checked_at": "2026-11-12T15:01:07"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="195" uly="86" lrx="209" lry="110" />
+    <zone xml:id="z-a2" ulx="216" uly="86" lrx="230" lry="110" />
+    <zone xml:id="z-a3" ulx="246" uly="86" lrx="259" lry="110" />
+    <zone xml:id="z-a4" ulx="284" uly="86" lrx="297" lry="110" />
+    <zone xml:id="z-a5" ulx="316" uly="86" lrx="329" lry="110" />
+    <zone xml:id="z-a6" ulx="346" uly="86" lrx="360" lry="110" />
+    <zone xml:id="z-a7" ulx="418" uly="86" lrx="432" lry="110" />
+    <zone xml:id="z-a8" ulx="444" uly="86" lrx="458" lry="110" />
+    <zone xml:id="z-a9" ulx="470" uly="86" lrx="484" lry="110" />
+    <zone xml:id="z-a10" ulx="512" uly="86" lrx="525" lry="110" />
+    <zone xml:id="z-a11" ulx="542" uly="86" lrx="556" lry="110" />
+    <zone xml:id="z-a12" ulx="580" uly="86" lrx="593" lry="110" />
+    <zone xml:id="z-a13" ulx="620" uly="86" lrx="634" lry="110" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false">
+        <keySig pname="b" accid="f" />
+        <meterSig count="3" unit="4" />
+       </staffDef>
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="6" pname="g" oct="6" accid.ges="n" dur="8" facs="#z-a1" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a2" deg="7" pname="a" oct="6" accid.ges="n" dur="8" facs="#z-a2" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a3" deg="5" pname="f" oct="6" accid.ges="s" dur="4" dots="1" facs="#z-a3" type="jp.up.1 jp.down.0 jp.acc.sharp jp.ul.0 jp.aug.1 jp.dash.0" />
+         <note xml:id="a4" deg="6" pname="g" oct="6" accid.ges="n" dur="8" facs="#z-a4" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <trill xml:id="m1" startid="#a3" staff="1" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a5" deg="6" pname="g" oct="6" accid.ges="n" dur="4" facs="#z-a5" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a6" deg="1" pname="b" oct="5" accid.ges="f" dur="2" facs="#z-a6" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.1" />
+        </layer>
+       </staff>
+       <fermata xml:id="m2" startid="#a6" staff="1" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <rest xml:id="a7" dur="4" facs="#z-a7" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <rest xml:id="a8" dur="4" facs="#z-a8" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a9" deg="3" pname="d" oct="6" accid.ges="n" dur="4" facs="#z-a9" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a10" deg="3" pname="d" oct="6" accid.ges="n" dur="4" facs="#z-a10" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a11" deg="2" pname="c" oct="6" accid.ges="n" dur="4" dots="1" facs="#z-a11" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.1 jp.dash.0" />
+         <note xml:id="a12" deg="6" pname="g" oct="6" accid.ges="n" dur="8" facs="#z-a12" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+      </measure>
+      <measure right="end">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a13" deg="5" pname="f" oct="6" accid.ges="s" dur="2" dots="1" facs="#z-a13" type="jp.up.1 jp.down.0 jp.acc.sharp jp.ul.0 jp.aug.0 jp.dash.2" />
+        </layer>
+       </staff>
+       <fermata xml:id="m3" startid="#a13" staff="1" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

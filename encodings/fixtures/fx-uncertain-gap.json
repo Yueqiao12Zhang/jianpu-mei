@@ -1,0 +1,138 @@
+{
+ "purpose": "gap marks with cert low/medium (native breath and vocabulary annot), with basis",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-uncertain-gap",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 6,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 1,
+    "rel": 9,
+    "dur": "2",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 5,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 7,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a3",
+    "kind": "note",
+    "digit": 3,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 4,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a4",
+    "kind": "note",
+    "digit": 5,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 7,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a5",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 0,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   }
+  ],
+  "boundaries": [
+   {
+    "left": "a2",
+    "right": "a3",
+    "type": "|"
+   },
+   {
+    "left": "a4",
+    "right": "a5",
+    "type": "|"
+   }
+  ],
+  "marks": [],
+  "start_barline": null,
+  "end_barline": "|.",
+  "tonic": "C",
+  "meter": "2/4",
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": {
+  "schema": "jner-case-rel/0.1",
+  "score_id": "fx-uncertain-gap",
+  "relations": [
+   {
+    "id": "b1",
+    "kind": "gap",
+    "type": "breath",
+    "after": "a2",
+    "bar": "before",
+    "cert": "low",
+    "basis": "∨ printed on the bar line; before or after it is unclear"
+   },
+   {
+    "id": "b2",
+    "kind": "gap",
+    "type": "循环换气",
+    "after": "a4",
+    "bar": "after",
+    "cert": "medium",
+    "basis": "symbol partly covered by a page stain"
+   }
+  ]
+ }
+}

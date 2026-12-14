@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>p0081</title>
+   </titleStmt>
+   <pubStmt />
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation", "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-11-27T15:48:05"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="160" uly="642" lrx="189" lry="686" />
+    <zone xml:id="z-a2" ulx="209" uly="640" lrx="241" lry="684" />
+    <zone xml:id="z-a3" ulx="278" uly="636" lrx="314" lry="684" />
+    <zone xml:id="z-a4" ulx="426" uly="640" lrx="447" lry="683" />
+    <zone xml:id="z-a5" ulx="473" uly="641" lrx="499" lry="684" />
+    <zone xml:id="z-a6" ulx="541" uly="639" lrx="571" lry="689" />
+    <zone xml:id="z-a7" ulx="677" uly="645" lrx="713" lry="691" />
+    <zone xml:id="z-a9" ulx="951" uly="644" lrx="981" lry="688" />
+    <zone xml:id="z-a10" ulx="1038" uly="643" lrx="1072" lry="685" />
+    <zone xml:id="z-a11" ulx="1088" uly="640" lrx="1119" lry="684" />
+    <zone xml:id="z-a8" ulx="918" uly="603" lrx="936" lry="624" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false" />
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="1" dur="8" facs="#z-a1" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a2" deg="6" dur="8" facs="#z-a2" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a3" deg="5" dur="4" facs="#z-a3" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="s2" startid="#a1" endid="#a2" type="jp.scope.下滑音" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a4" deg="1" dur="8" facs="#z-a4" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a5" deg="2" dur="8" facs="#z-a5" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a6" deg="2" dur="4" facs="#z-a6" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="s3" startid="#a4" endid="#a5" type="jp.scope.上滑音" />
+       <tie xml:id="s4" startid="#a5" endid="#a6" staff="1" />
+       <tie xml:id="s5" startid="#a6" endid="#a7" staff="1" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a7" deg="2" dur="2" facs="#z-a7" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.1" />
+        </layer>
+       </staff>
+       <breath xml:id="b1" startid="#a7" staff="1" type="jp.gap.after jp.bar.before" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <graceGrp xml:id="g1" grace="unknown" attach="post" type="jp.mark.单倚音">
+          <note xml:id="a8" deg="4" facs="#z-a8" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1" />
+         </graceGrp>
+         <note xml:id="a9" deg="3" dur="4" facs="#z-a9" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+         <note xml:id="a10" deg="2" dur="8" facs="#z-a10" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a11" deg="3" dur="8" facs="#z-a11" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="s1" startid="#a8" endid="#a9" type="jp.scope.下滑音" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

@@ -1,0 +1,238 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "dev10-10",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 14,
+   "dur": "2",
+   "bbox": [
+    195.4,
+    74.8,
+    208.1,
+    97.7
+   ],
+   "src": "2'",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1",
+   "bbox": [
+    256.2,
+    74.8,
+    268.9,
+    97.7
+   ],
+   "src": "1'",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    286.6,
+    74.8,
+    299.2,
+    97.7
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 9,
+   "dur": "2",
+   "bbox": [
+    323.8,
+    74.8,
+    336.5,
+    97.7
+   ],
+   "src": "6",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    384.6,
+    74.8,
+    397.2,
+    97.7
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1",
+   "bbox": [
+    410.5,
+    74.8,
+    423.2,
+    97.7
+   ],
+   "src": "5",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 14,
+   "dur": "2",
+   "bbox": [
+    452.2,
+    74.8,
+    464.9,
+    97.7
+   ],
+   "src": "2'",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 12,
+   "dur": "2",
+   "bbox": [
+    512.9,
+    74.8,
+    525.6,
+    97.7
+   ],
+   "src": "1'",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": 16,
+   "dur": "4",
+   "bbox": [
+    585,
+    74.8,
+    597.7,
+    97.7
+   ],
+   "src": "3'",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a3",
+   "right": "a4",
+   "type": "|"
+  },
+  {
+   "left": "a6",
+   "right": "a7",
+   "type": "|"
+  },
+  {
+   "left": "a8",
+   "right": "a9",
+   "type": "|"
+  }
+ ],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "E",
+ "meter": "4/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "rendered fragment (jianpu-ly 1.891, LilyPond 2.24.4, 150 dpi)",
+  "other_marks": [],
+  "source_sample": "dev20-017",
+  "part": "QmUsK3o89yPX2sJfzmRbE7A7GCv8dtRKGaiYLcE8dPNer9_P1",
+  "bars": [
+   9,
+   12
+  ],
+  "end_barline_rule": "as in the source piece"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "fields": {},
+  "disputes": [],
+  "checked_at": "2026-11-12T15:04:27"
+ }
+}

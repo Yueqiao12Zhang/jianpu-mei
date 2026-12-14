@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>p0135</title>
+   </titleStmt>
+   <pubStmt />
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation", "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-11-27T15:48:32"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="182" uly="2140" lrx="211" lry="2186" />
+    <zone xml:id="z-a3" ulx="149" uly="2104" lrx="168" lry="2132" />
+    <zone xml:id="z-a2" ulx="167" uly="2100" lrx="185" lry="2133" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false" />
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure>
+       <staff n="1">
+        <layer n="1">
+         <graceGrp xml:id="g1" grace="unknown" attach="post" type="jp.mark.复倚音">
+          <note xml:id="a3" deg="3" facs="#z-a3" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.2" />
+          <note xml:id="a2" deg="5" facs="#z-a2" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.2" />
+         </graceGrp>
+         <note xml:id="a1" deg="3" dur="4" facs="#z-a1" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="m1" plist="#a1" type="jp.mark.装饰性滑音 jp.target.single" />
+       <annot xml:id="s1" startid="#a3" endid="#a1" type="jp.scope.下滑音" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

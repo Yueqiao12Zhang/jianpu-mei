@@ -1,0 +1,130 @@
+# jp-mei/0.3: an MEI profile for jianpu (numbered notation), with dizi technique signs
+
+Anonymous release for review of the MEC 2027 paper "Digits, Dots, and Dashes: An MEI Profile for Jianpu Ground
+Truth and Dizi Technique Signs". It contains the profile, the mapping table, the software that writes, reads and
+checks the encodings, the encodings themselves, and the outputs behind every number in the paper.
+
+| File or folder | What it is |
+|---|---|
+| `PROFILE.md` | the profile: field map, marks and relations, annotation text, validation, round-trip results, open issues |
+| `MAPPING.md` | sign-by-sign table: how each jianpu sign is encoded (1=X, rests, facsimile, ties and slurs, underlines, …) |
+| `PAPER_NUMBERS.md` | every number in the paper → its file, the command that reproduces it, and whether it is recomputed here |
+| `ANONYMITY_CHECK.md` | what was changed for anonymity, and the scan of this folder |
+| `schema/jp-mei-0.3.sch` | the profile's own ISO Schematron (13 rules) |
+| `schema/fetch_tools.sh` | downloads the MEI 5.1 RelaxNG and the Schematron toolchain (not redistributed) and checks their sha256 |
+| `src/jianpu_eval/` | the written view W (`jner/model.py`), the MEI writer and reader (`jner/mei.py`), the evaluation code used by the case study (`jner/scoring.py`, `align.py`, `baselines.py`, …) |
+| `src/mei/` | `validate.py` (four validation layers), `schematron.py` (Saxon + SchXslt), `roundtrip.py` (value comparison) |
+| `src/repro/` | the reproduction scripts (one per result; see below) |
+| `tests/test_mei.py` | tests of the writer, reader and validation (31 tests) |
+| `encodings/dizi15/` | 15 dizi excerpts from two books: `<name>.mei`, their source records `<name>.w.json` (written view) and `<name>.case.json` (relations), and `<name>.source.json` (page and technique hint) |
+| `encodings/gt30/` | 30 recognizer-test references (lines rendered from public-domain scores): `<name>.mei` and `<name>.w.json` |
+| `encodings/fixtures/` | 7 hand-authored fixtures for uncertainty and text edge cases (`.mei` and `.json`) |
+| `encodings/examples/` | 4 profile examples |
+| `encodings/legend/` | the examination book's technique legend as a vocabulary (`dizi_marks.json`, 36 types) and one two-note MEI example per type |
+| `results/` | the outputs of the commands below, as run for this release (no images) |
+
+## Requirements
+
+- Python 3.11 or later (this release was run with Python 3.12.4; the paper's runs used 3.11.13);
+- `xmllint` (libxml2; run here with libxml 2.9.13);
+- Java 8 or later for the two Schematron layers (run here with OpenJDK 21.0.1; the paper's runs used Java 12.0.1);
+- `curl`, `unzip`, and `shasum` or `sha256sum`, for `schema/fetch_tools.sh`.
+
+## Install
+
+```sh
+sh schema/fetch_tools.sh                  # schema/mei-all.rng, tools/saxon-he-9.9.1-8.jar, tools/schxslt-1.10.1/
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+PY=.venv/bin/python
+```
+
+The validation, the round trip and the tests use only the Python standard library; `requirements.txt` adds
+music21 10.5.0, musicdiff 5.2 and converter21 4.0.1 (case study), Verovio 6.4.1 (Verovio check) and pytest.
+`schema/fetch_tools.sh` stops if a download does not match its pinned sha256:
+
+| File | Source | sha256 |
+|---|---|---|
+| `schema/mei-all.rng` | <https://music-encoding.org/schema/5.1/mei-all.rng> (MEI 5.1, generated 2025-01-22) | `24f0d6e53eebdaf6e85f91f38fccc479bf91a200e15177d5284070cafd3b29bc` |
+| `tools/saxon-he-9.9.1-8.jar` | Maven Central `net.sf.saxon:Saxon-HE:9.9.1-8` | `504ad5c71b55a3fd04c5609419b5e51d51b419f26628b4b6254c38766487abdf` |
+| `tools/schxslt-1.10.1.jar` | Maven Central `name.dmaus.schxslt:schxslt:1.10.1` | `4f4f21edab7b37f96ad59ae12a344d3510f1092ac46b6d81a4efa0120b73cb58` |
+
+## Validate, test, read back
+
+```sh
+$PY src/mei/validate.py --profile encodings/dizi15/*.mei     # four layers on some files; exit 1 if one fails
+$PY -m pytest -q tests/test_mei.py                           # 31 passed
+$PY src/mei/validate.py --self-test                          # broken copies must be rejected by the right layer
+$PY src/repro/encode.py --check                              # the writer reproduces every released MEI file
+$PY src/repro/profile_check.py --out build/profile_check     # four layers on all 92 files
+$PY src/repro/roundtrip_v03.py --out build/roundtrip         # validation + read back, every value compared
+```
+
+The four layers: (1) RelaxNG `mei-all.rng`; (2) a subset of MEI's Schematron rules re-implemented in Python (no
+Java); (3) every Schematron rule embedded in `mei-all.rng`, warnings counted as failures; (4) the profile
+Schematron `schema/jp-mei-0.3.sch`. `validate.py` without `--profile` runs layers 1–3 (any MEI 5.1 file);
+`--no-full` runs layers 1–2 only.
+
+## Reproduce the paper's numbers
+
+```sh
+$PY src/repro/case_study.py --out build/dizi_case    # 92 technique annotations, 19/26, the 248 controlled errors
+$PY src/repro/verovio_check.py --out build/verovio   # Verovio 6.4.1: load, render, export, read back
+$PY src/repro/paper_numbers.py --build               # every number in the paper, checked (32/32)
+```
+
+`paper_numbers.py` without `--build` checks the same numbers against `results/`. `PAPER_NUMBERS.md` lists each
+number with its source. The numbers of Figure 1 and of the six real outputs are recorded results: the recognizer
+outputs they come from are not part of this release.
+
+## Results of this release (run 2026-12-13)
+
+Every command above was run exactly as written, in a new virtual environment, on the files of this folder; their
+outputs are in `results/` (absolute paths removed).
+
+| Command | Result | Compared with the paper's run |
+|---|---|---|
+| `pytest` | 31 passed, 0 skipped (`results/pytest.txt`) | — |
+| `validate.py --self-test` | exit 0: layers 1–3 reject 8 broken copies as intended; 41 broken copies each rejected by layer 4 through their own rule only, 38 of them valid MEI (`results/self_test.txt`) | same lines as the working repository's run |
+| `encode.py --check` | 100 files written, 100 identical to `encodings/` (`results/encode_check.txt`) | — |
+| `profile_check.py` | 92/92 files pass all four layers, 0 errors, 0 warnings (`results/profile_check/summary.md`) | the working repository's run: 101/101 (the same 92 plus 9 duplicates of dizi excerpts written by the annotation tool) |
+| `roundtrip_v03.py` | dizi15 15/15, gt30 30/30, fixtures 7/7 pass all four layers; 0 undeclared differences (dizi15: 2,588 values, 210 declared losses; gt30: 6,990 values, 972 declared; fixtures: 559 values, 2 declared) (`results/roundtrip/`) | identical headline figures; the 10,137 compared rows differ only in the values of `provenance` and `review` (anonymized), with the same status |
+| `case_study.py` | 15 excerpts, 92 technique annotations, 248 perturbations (`results/dizi_case/`) | `perturbations.csv`, `inventory_types.csv`, `skipped.csv` byte-identical. `inventory_excerpts.csv` differs in one flag for 2 excerpts (their source records now store derived pitch, which the earlier run derived in memory; the counts are the same) and `mei_check.json` / `summary.md` in the losses of the earlier writer (jp-mei/0.1 did not carry note text; 0.3 does) |
+| `verovio_check.py` | Verovio 6.4.1-fbe8f46: 52/52 files loaded without a log line, export read back with every value, in both option sets (`results/verovio/`) | every count in `summary.json` identical |
+| `paper_numbers.py` | 32/32 numbers agree (`results/paper_numbers.txt`) | — |
+
+The compiled profile Schematron (`tools/build/jp-mei-0.3.sch.xsl`) contains its compile time, so its sha256
+changes on every compile; compare the hash of `schema/jp-mei-0.3.sch`
+(`37c6da0ff47d1df141a65927bc9ae2344c8896465cac87ab72054c790bb7c4d3`).
+
+## How this release was made from the working files
+
+- **Encodings.** The source records (`*.w.json`, `*.case.json`, `*.source.json`, `dizi_marks.json`) were copied and
+  anonymized (`ANONYMITY_CHECK.md`), and every MEI file was then written from them by the unchanged writer
+  (`src/repro/encode.py`). Compared with the files used for the paper, the MEI files differ only in the `extMeta`
+  line (dizi15: 15 files, gt30: 30 files, examples: 3 files); the 7 fixtures are byte-identical; the 36 legend
+  files differ from their jp-mei/0.1 copies only in the profile name and two `@attach` values, as documented for
+  0.3. The anonymized files were validated and read back against the anonymized source records (results above).
+- **Code.** Our own code only, copied unchanged except for paths: where the scripts find the schema
+  (`schema/`), the jars (`tools/`), the code (`src/`), the examples and the legend (`encodings/`), and one comment
+  that named a local folder. The reproduction scripts in `src/repro/` are copies of the scripts used for the paper
+  with their input and output paths changed; `roundtrip_v03.py` also drops two checks that need the working
+  repository (a comparison with the earlier 0.1 writer from the version history, and a check of the frozen scorer)
+  and adds the fourth validation layer. Each script's docstring says what changed.
+- **Not included.**
+  - Page scans, crops, screenshots and PDFs of the two dizi books (under copyright); there are no image files in
+    this release. `box` values in `dizi_marks.json` and `@facs` zones refer to those scans.
+  - The rendered page images of the 30 references, and the score labels they were rendered from.
+  - Third-party recognizers: their code, our patches to them and their models.
+  - The recognizer outputs behind Figure 1 and the six-output comparison, and the annotator's locked label files.
+    Their recorded scores are in `results/fig1/` and `results/n1/`.
+  - The MEI schema and the Schematron jars (downloaded by `schema/fetch_tools.sh`).
+- `encodings/*/` texts (`jp.text.note`, `jp.text.header`, `source.json`) are the annotator's notes as written, mostly
+  in Chinese; `projectDesc` in every MEI file names the profile document `docs/mei_profile.md`, which is
+  `PROFILE.md` here.
+
+## Licence
+
+Code (`src/`, `tests/`): MIT, see `LICENSE`. Encodings, results, the profile
+Schematron and documentation: CC BY 4.0, see `LICENSE-CC-BY-4.0.md`. The
+fetched MEI schema, Saxon-HE and SchXslt keep their own licences.

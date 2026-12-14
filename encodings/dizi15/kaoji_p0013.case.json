@@ -1,0 +1,79 @@
+{
+ "relations": [
+  {
+   "id": "s1",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a1",
+   "end": "a8",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s2",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a9",
+   "end": "a17",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "b1",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a8",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "b2",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a17",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s3",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a20",
+   "end": "a29",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s4",
+   "kind": "scope",
+   "type": "slur",
+   "start": "a30",
+   "end": "a37",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "s5",
+   "kind": "scope",
+   "type": "tie",
+   "start": "a36",
+   "end": "a37",
+   "cert": "high",
+   "basis": ""
+  },
+  {
+   "id": "b3",
+   "kind": "gap",
+   "type": "breath",
+   "after": "a29",
+   "bar": "before",
+   "cert": "high",
+   "basis": ""
+  }
+ ],
+ "header_text": "1=F（CF调梆笛，全按作5）",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "kaoji-p0013"
+}

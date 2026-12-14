@@ -1,0 +1,405 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "dev10-03",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -4,
+   "dur": "2",
+   "bbox": [
+    198.1,
+    74.8,
+    210.8,
+    97.7
+   ],
+   "src": "6,b",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -2,
+   "dur": "2",
+   "bbox": [
+    254.3,
+    74.8,
+    267,
+    97.7
+   ],
+   "src": "7,b",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 0,
+   "dur": "2",
+   "bbox": [
+    321.2,
+    74.8,
+    333.9,
+    97.7
+   ],
+   "src": "1",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -1,
+   "dur": "2",
+   "bbox": [
+    377.3,
+    74.8,
+    390,
+    97.7
+   ],
+   "src": "1b",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 0,
+   "dur": "2",
+   "bbox": [
+    444.2,
+    74.8,
+    456.9,
+    97.7
+   ],
+   "src": "1",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 3,
+   "dur": "2",
+   "bbox": [
+    500.4,
+    74.8,
+    513.1,
+    97.7
+   ],
+   "src": "3b",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 2,
+   "dur": "2",
+   "bbox": [
+    567.3,
+    74.8,
+    580,
+    97.7
+   ],
+   "src": "2",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -4,
+   "dur": "2",
+   "bbox": [
+    623.4,
+    74.8,
+    636.1,
+    97.7
+   ],
+   "src": "6,b",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -4,
+   "dur": "2",
+   "bbox": [
+    697.7,
+    74.8,
+    710.4,
+    97.7
+   ],
+   "src": "6,b",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -2,
+   "dur": "2",
+   "bbox": [
+    753.8,
+    74.8,
+    766.5,
+    97.7
+   ],
+   "src": "7,b",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -5,
+   "dur": "2",
+   "bbox": [
+    820.7,
+    74.8,
+    833.4,
+    97.7
+   ],
+   "src": "5,",
+   "note": ""
+  },
+  {
+   "id": "a12",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 0,
+   "dur": "2",
+   "bbox": [
+    876.9,
+    74.8,
+    889.6,
+    97.7
+   ],
+   "src": "1",
+   "note": ""
+  },
+  {
+   "id": "a13",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 0,
+   "dur": "2",
+   "bbox": [
+    943.8,
+    74.8,
+    956.5,
+    97.7
+   ],
+   "src": "1",
+   "note": ""
+  },
+  {
+   "id": "a14",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 3,
+   "dur": "2",
+   "bbox": [
+    999.9,
+    74.8,
+    1012.6,
+    97.7
+   ],
+   "src": "3b",
+   "note": ""
+  },
+  {
+   "id": "a15",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 2,
+   "dur": "2",
+   "bbox": [
+    1066.9,
+    74.8,
+    1079.5,
+    97.7
+   ],
+   "src": "2",
+   "note": ""
+  },
+  {
+   "id": "a16",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "flat",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -4,
+   "dur": "2",
+   "bbox": [
+    1123,
+    74.8,
+    1135.7,
+    97.7
+   ],
+   "src": "6,b",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a2",
+   "right": "a3",
+   "type": "|"
+  },
+  {
+   "left": "a4",
+   "right": "a5",
+   "type": "|"
+  },
+  {
+   "left": "a6",
+   "right": "a7",
+   "type": "|"
+  },
+  {
+   "left": "a8",
+   "right": "a9",
+   "type": "|"
+  },
+  {
+   "left": "a10",
+   "right": "a11",
+   "type": "|"
+  },
+  {
+   "left": "a12",
+   "right": "a13",
+   "type": "|"
+  },
+  {
+   "left": "a14",
+   "right": "a15",
+   "type": "|"
+  }
+ ],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "F",
+ "meter": "4/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "rendered fragment (jianpu-ly 1.891, LilyPond 2.24.4, 150 dpi)",
+  "other_marks": [],
+  "source_sample": "dev20-006",
+  "part": "QmcUiwtFQzsou5DC4tGiwCSKvnCwR3wV9SguVsbRLerZmp_P2",
+  "bars": [
+   96,
+   103
+  ],
+  "end_barline_rule": "as in the source piece"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "fields": {},
+  "disputes": [],
+  "checked_at": "2026-11-12T15:02:46"
+ }
+}

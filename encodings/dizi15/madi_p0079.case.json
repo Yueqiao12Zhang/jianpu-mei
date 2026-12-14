@@ -1,0 +1,31 @@
+{
+ "relations": [
+  {
+   "id": "g1",
+   "kind": "grace",
+   "type": "单倚音",
+   "target": "a1",
+   "side": "before",
+   "notes": [
+    {
+     "id": "a2",
+     "digit": 5,
+     "octave_up": 0,
+     "octave_down": 0,
+     "accidental": "none",
+     "underline": 1,
+     "bbox": [
+      850,
+      1901.3,
+      870.9,
+      1927.4
+     ]
+    }
+   ],
+   "cert": "high"
+  }
+ ],
+ "header_text": "",
+ "schema": "jner-case-rel/0.1",
+ "score_id": "p0079"
+}

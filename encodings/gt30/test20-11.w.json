@@ -1,0 +1,411 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "test20-11",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": null,
+   "dur": "4",
+   "bbox": [
+    195.4,
+    86.6,
+    208.1,
+    109.5
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": null,
+   "dur": "4",
+   "bbox": [
+    310.4,
+    86.6,
+    323.1,
+    109.5
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": null,
+   "dur": "4",
+   "bbox": [
+    425.4,
+    86.6,
+    438.1,
+    109.5
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    540.5,
+    86.6,
+    553.1,
+    109.5
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 19,
+   "dur": "1/2",
+   "bbox": [
+    566.4,
+    86.6,
+    579.1,
+    109.5
+   ],
+   "src": "5'q",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 16,
+   "dur": "1/2",
+   "bbox": [
+    587.4,
+    86.6,
+    600.1,
+    109.5
+   ],
+   "src": "3'q",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 19,
+   "dur": "1/2",
+   "bbox": [
+    608.5,
+    86.6,
+    621.2,
+    109.5
+   ],
+   "src": "5'q",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 2,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 26,
+   "dur": "1/2",
+   "bbox": [
+    629.5,
+    86.6,
+    642.2,
+    109.5
+   ],
+   "src": "2''q",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 21,
+   "dur": "1/2",
+   "bbox": [
+    650.6,
+    86.6,
+    663.3,
+    109.5
+   ],
+   "src": "6'q",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 2,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 24,
+   "dur": "1/2",
+   "bbox": [
+    671.7,
+    86.6,
+    684.4,
+    109.5
+   ],
+   "src": "1''q",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 23,
+   "dur": "1/2",
+   "bbox": [
+    704,
+    86.6,
+    716.7,
+    109.5
+   ],
+   "src": "7'q",
+   "note": ""
+  },
+  {
+   "id": "a12",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 23,
+   "dur": "1/2",
+   "bbox": [
+    725.1,
+    86.6,
+    737.8,
+    109.5
+   ],
+   "src": "7'q",
+   "note": ""
+  },
+  {
+   "id": "a13",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 23,
+   "dur": "1/2",
+   "bbox": [
+    746.1,
+    86.6,
+    758.8,
+    109.5
+   ],
+   "src": "7'q",
+   "note": ""
+  },
+  {
+   "id": "a14",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    767.2,
+    86.6,
+    779.9,
+    109.5
+   ],
+   "src": "0",
+   "note": ""
+  },
+  {
+   "id": "a15",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 23,
+   "dur": "1/2",
+   "bbox": [
+    793.1,
+    86.6,
+    805.8,
+    109.5
+   ],
+   "src": "7'q",
+   "note": ""
+  },
+  {
+   "id": "a16",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 23,
+   "dur": "1/2",
+   "bbox": [
+    814.2,
+    86.6,
+    826.9,
+    109.5
+   ],
+   "src": "7'q",
+   "note": ""
+  },
+  {
+   "id": "a17",
+   "kind": "note",
+   "digit": 7,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 23,
+   "dur": "1/2",
+   "bbox": [
+    835.2,
+    86.6,
+    847.9,
+    109.5
+   ],
+   "src": "7'q",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a1",
+   "right": "a2",
+   "type": "|"
+  },
+  {
+   "left": "a2",
+   "right": "a3",
+   "type": "|"
+  },
+  {
+   "left": "a3",
+   "right": "a4",
+   "type": "|"
+  },
+  {
+   "left": "a10",
+   "right": "a11",
+   "type": "|"
+  }
+ ],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": "Bb",
+ "meter": "4/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "rendered fragment (jianpu-ly 1.891, LilyPond 2.24.4, 150 dpi)",
+  "other_marks": [],
+  "source_sample": "new-QmUdTY9cYBRT7ztGPCrYTLoa3DqxN1pgCfm2YZbBnEHZtR_P1",
+  "part": "QmUdTY9cYBRT7ztGPCrYTLoa3DqxN1pgCfm2YZbBnEHZtR_P1",
+  "bars": [
+   8,
+   12
+  ],
+  "end_barline_rule": "as in the source piece"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "fields": {},
+  "disputes": [],
+  "checked_at": "2026-11-12T15:08:22"
+ }
+}

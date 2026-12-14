@@ -1,0 +1,4317 @@
+{
+ "env": {
+  "command": "python src/repro/profile_check.py",
+  "python": "3.12.4",
+  "java": "openjdk version \"21.0.1\" 2023-10-17",
+  "profile_schematron": {
+   "engine": "Saxon-HE 9.9.1-8 + SchXslt 1.10.1 (xslt/2.0/pipeline-for-svrl.xsl), queryBinding xslt2",
+   "java": "openjdk version \"21.0.1\" 2023-10-17",
+   "sch": "schema/jp-mei-0.3.sch",
+   "sch_sha256": "37c6da0ff47d1df141a65927bc9ae2344c8896465cac87ab72054c790bb7c4d3",
+   "compiled_from_sch_sha256": "37c6da0ff47d1df141a65927bc9ae2344c8896465cac87ab72054c790bb7c4d3",
+   "compiled_xsl_sha256": "bb62ccd23da57fba247bf6de231853c216af66679ca8bbcab22ab55866139d51",
+   "counts": {
+    "ns": 2,
+    "pattern": 13,
+    "rule": 23,
+    "assert": 60,
+    "report": 0,
+    "let": 20
+   },
+   "saxon_sha256": "504ad5c71b55a3fd04c5609419b5e51d51b419f26628b4b6254c38766487abdf",
+   "schxslt_sha256": "4f4f21edab7b37f96ad59ae12a344d3510f1092ac46b6d81a4efa0120b73cb58",
+   "pipeline_sha256": "64a535e6d0f0baa809f987d27d9e5b825d420e9ebda7344ef53edf136cdd42fa",
+   "compile_command": "java -jar tools/saxon-he-9.9.1-8.jar -s:schema/jp-mei-0.3.sch -xsl:tools/schxslt-1.10.1/xslt/2.0/pipeline-for-svrl.xsl -o:tools/build/jp-mei-0.3.sch.xsl",
+   "problems": []
+  },
+  "full_schematron": {
+   "engine": "Saxon-HE 9.9.1-8 + SchXslt 1.10.1 (xslt/2.0/pipeline-for-svrl.xsl), queryBinding xslt2",
+   "java": "openjdk version \"21.0.1\" 2023-10-17",
+   "rng_sha256": "24f0d6e53eebdaf6e85f91f38fccc479bf91a200e15177d5284070cafd3b29bc",
+   "saxon_sha256": "504ad5c71b55a3fd04c5609419b5e51d51b419f26628b4b6254c38766487abdf",
+   "schxslt_sha256": "4f4f21edab7b37f96ad59ae12a344d3510f1092ac46b6d81a4efa0120b73cb58",
+   "schxslt_url": "https://repo1.maven.org/maven2/name/dmaus/schxslt/schxslt/1.10.1/schxslt-1.10.1.jar",
+   "extracted": {
+    "ns": 3,
+    "pattern": 172,
+    "rule": 185,
+    "assert": 248,
+    "report": 1,
+    "let": 25
+   },
+   "sch_sha256": "10717f267e61c7b3e0e8c477be60d9852b8561f043ed5802558d8bc8dce243f7",
+   "compiled_xsl_sha256": "06062a4c284c08de2c26c93f8324e10900c697272e1e47cdb66c02a0848437e7",
+   "compile_command": "java -jar tools/saxon-he-9.9.1-8.jar -s:tools/build/mei-all.sch -xsl:tools/schxslt-1.10.1/xslt/2.0/pipeline-for-svrl.xsl -o:tools/build/mei-all.sch.xsl"
+  },
+  "validate_py_sha256": "acf97d05dd7b702aebf0fba7f7090989b12b29b1d0e432d52a1f801f73a4d91d",
+  "schematron_py_sha256": "1ccf8e745db1c67bd2b85c91c58df8e28085bb8ebc6fa3534edbe3562724cf87",
+  "writer_mei_py_sha256": "33f6f9de05dda8423239ede48cf5c96cfc2d4f70773c123e7ff48fdc60e450b4",
+  "compiled_xsl": "tools/build/jp-mei-0.3.sch.xsl"
+ },
+ "groups": {
+  "dizi15": {
+   "files": 15,
+   "pass_all": 15,
+   "rng_pass": 15,
+   "rng_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_pass": 15,
+   "sch_subset_errors": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_pass": 15,
+   "sch_full_errors": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_pass": 15,
+   "sch_profile_errors": 0,
+   "sch_profile_warnings": 0,
+   "anchor_notes": 145,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 5,
+   "rests_digit_null": 0,
+   "grace_notes": 8,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "label_0.3": 15
+  },
+  "gt30": {
+   "files": 30,
+   "pass_all": 30,
+   "rng_pass": 30,
+   "rng_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_pass": 30,
+   "sch_subset_errors": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_pass": 30,
+   "sch_full_errors": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_pass": 30,
+   "sch_profile_errors": 0,
+   "sch_profile_warnings": 0,
+   "anchor_notes": 411,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 46,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "label_0.3": 30
+  },
+  "fixtures7": {
+   "files": 7,
+   "pass_all": 7,
+   "rng_pass": 7,
+   "rng_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_pass": 7,
+   "sch_subset_errors": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_pass": 7,
+   "sch_full_errors": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_pass": 7,
+   "sch_profile_errors": 0,
+   "sch_profile_warnings": 0,
+   "anchor_notes": 30,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 3,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "label_0.3": 7
+  },
+  "examples4": {
+   "files": 4,
+   "pass_all": 4,
+   "rng_pass": 4,
+   "rng_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_pass": 4,
+   "sch_subset_errors": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_pass": 4,
+   "sch_full_errors": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_pass": 4,
+   "sch_profile_errors": 0,
+   "sch_profile_warnings": 0,
+   "anchor_notes": 25,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 5,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "label_0.3": 4
+  },
+  "legend36": {
+   "files": 36,
+   "pass_all": 36,
+   "rng_pass": 36,
+   "rng_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_pass": 36,
+   "sch_subset_errors": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_pass": 36,
+   "sch_full_errors": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_pass": 36,
+   "sch_profile_errors": 0,
+   "sch_profile_warnings": 0,
+   "anchor_notes": 72,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 3,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "label_0.3": 36
+  }
+ },
+ "rule_contexts_fired": {
+  "dizi15": {
+   "P1 | mei:note[not(ancestor::mei:graceGrp)] | mei:rest[not(ancestor::mei:graceGrp)]": 150,
+   "P10 | mei:mordent": 2,
+   "P11 | *[@type]": 255,
+   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 250,
+   "P2 | mei:graceGrp//mei:note": 8,
+   "P3 | mei:note[@deg]": 153,
+   "P3 | mei:rest": 5,
+   "P4 | mei:note": 153,
+   "P5 | mei:note[not(ancestor::mei:graceGrp)]": 145,
+   "P6 | mei:keySig": 4,
+   "P6 | mei:staffDef": 15,
+   "P7 | mei:measure": 44,
+   "P8 | mei:graceGrp": 7,
+   "P8 | mei:meiHead": 15,
+   "P9 | mei:annot[some $x in tokenize(normalize-space(@type), ' ') satisfies starts-with($x, 'jp.scope.')]": 7,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.gap.after']": 1,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']": 47,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.text.header']": 4,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis')]": 19,
+   "P9 | mei:breath": 10
+  },
+  "gt30": {
+   "P1 | mei:note[not(ancestor::mei:graceGrp)] | mei:rest[not(ancestor::mei:graceGrp)]": 457,
+   "P10 | mei:mordent": 1,
+   "P11 | *[@type]": 458,
+   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 515,
+   "P3 | mei:note[@deg]": 411,
+   "P3 | mei:rest": 46,
+   "P4 | mei:note": 411,
+   "P5 | mei:note[not(ancestor::mei:graceGrp)]": 411,
+   "P6 | mei:keySig": 30,
+   "P6 | mei:staffDef": 30,
+   "P7 | mei:measure": 165,
+   "P8 | mei:meiHead": 30
+  },
+  "fixtures7": {
+   "P1 | mei:note[not(ancestor::mei:graceGrp)] | mei:rest[not(ancestor::mei:graceGrp)]": 30,
+   "P11 | *[@type]": 69,
+   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 60,
+   "P13 | mei:choice": 4,
+   "P2 | mei:graceGrp//mei:note": 3,
+   "P3 | mei:note[@deg]": 33,
+   "P4 | mei:note": 33,
+   "P5 | mei:note[not(ancestor::mei:graceGrp)]": 30,
+   "P6 | mei:keySig": 7,
+   "P6 | mei:staffDef": 7,
+   "P7 | mei:measure": 13,
+   "P8 | mei:graceGrp": 2,
+   "P8 | mei:meiHead": 7,
+   "P9 | mei:annot[some $x in tokenize(normalize-space(@type), ' ') satisfies starts-with($x, 'jp.scope.')]": 1,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.gap.after']": 1,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']": 6,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.unknown']": 2,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.text.header']": 1,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis')]": 22,
+   "P9 | mei:breath": 1
+  },
+  "examples4": {
+   "P1 | mei:note[not(ancestor::mei:graceGrp)] | mei:rest[not(ancestor::mei:graceGrp)]": 30,
+   "P11 | *[@type]": 33,
+   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 41,
+   "P13 | mei:choice": 1,
+   "P3 | mei:note[@deg]": 25,
+   "P3 | mei:rest": 5,
+   "P4 | mei:note": 25,
+   "P5 | mei:note[not(ancestor::mei:graceGrp)]": 25,
+   "P6 | mei:keySig": 4,
+   "P6 | mei:staffDef": 4,
+   "P7 | mei:measure": 13,
+   "P8 | mei:meiHead": 4,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.unknown']": 1,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis')]": 2
+  },
+  "legend36": {
+   "P1 | mei:note[not(ancestor::mei:graceGrp)] | mei:rest[not(ancestor::mei:graceGrp)]": 72,
+   "P11 | *[@type]": 107,
+   "P12 | mei:note | mei:rest | mei:graceGrp | mei:choice | mei:trill | mei:fermata | mei:breath | mei:artic | mei:mordent | mei:slur | mei:tie | mei:annot[not(tokenize(normalize-space(@type), ' ') = ('jp.text.note', 'jp.text.basis', 'jp.text.header'))]": 111,
+   "P2 | mei:graceGrp//mei:note": 3,
+   "P3 | mei:note[@deg]": 75,
+   "P4 | mei:note": 75,
+   "P5 | mei:note[not(ancestor::mei:graceGrp)]": 72,
+   "P6 | mei:keySig": 36,
+   "P6 | mei:staffDef": 36,
+   "P7 | mei:measure": 36,
+   "P8 | mei:graceGrp": 2,
+   "P8 | mei:meiHead": 36,
+   "P9 | mei:annot[some $x in tokenize(normalize-space(@type), ' ') satisfies starts-with($x, 'jp.scope.')]": 6,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.gap.after']": 1,
+   "P9 | mei:annot[tokenize(normalize-space(@type), ' ') = 'jp.target.single']": 22,
+   "P9 | mei:breath": 1
+  }
+ },
+ "files": [
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/kaoji_p0013.mei",
+   "sha256": "9928d40f344a6ddc902bfed989fb51c9c9c2c1b66fe0c5bb3bc72ec3e3631048",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 37,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/kaoji_p0025.mei",
+   "sha256": "4c95a930d4d0d33a8c41801bbfd2addd2f8c76018a25d01f7a0f20f4eb44fb62",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 16,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0075.mei",
+   "sha256": "d9cdbdfa3af3497e72d5afb3fea172a7929c3dce2e461e97dfd2a3866ea56cee",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 8,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0078.mei",
+   "sha256": "cc9ad2eb917ab9d3159a15fb579409925fd646b0f5ec6668724d8baed3a5a506",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 6,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0079.mei",
+   "sha256": "3151a184defb3462d8fd0ba52f7971ad5c62d46bf193bd6dc6477ec0868443eb",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 1,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 1,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0081.mei",
+   "sha256": "ea6339cf944d45fac0d0948a47e1a2ab8003db4518396c47c3d16f221dc1e41f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 10,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 1,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0083.mei",
+   "sha256": "14d274c9c4427eb669c68f290609d03f7b4fd640314e17b367f59d757f957023",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 2,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0084.mei",
+   "sha256": "98b0c8e6589cc893943226aa2203b31cbbe5dc5265572bf86922568bd81c5a0f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 9,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0133.mei",
+   "sha256": "7a0f2f4aedfd3cd3676618ff22e2b0ca90ec104e5f78b4b623bfd5982d5215d3",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 1,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0134.mei",
+   "sha256": "8543ee4d7a19e1fd7d7d09f493ca445ebee3af3128e375adcc2f55e9903bd0c7",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 1,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0135.mei",
+   "sha256": "32c982a613774d5a0f2073098a63d1c825a0868a48def705569dcb671131fb93",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 1,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 2,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0145.mei",
+   "sha256": "715673bda24be9741bcb41bb1d81d6ef9c664e81ee2e98e29da582737b6e4006",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 1,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0176.mei",
+   "sha256": "6590dfc1e0816ee851499e49ed3cbe98658959ee4297d831ecfe5e02b3fc6c23",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 18,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0178.mei",
+   "sha256": "b664d7ab4cd60bc73b6a46c17a588bb9cc83dbd86c0469adc94e87d537f0dda5",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 25,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 2,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "dizi15",
+   "file": "encodings/dizi15/madi_p0187.mei",
+   "sha256": "9540db767d1149f1a6d8ae65c6b54c5c9e963e54ae357a94c85132991fdd4a0e",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 9,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-01.mei",
+   "sha256": "38fe1881cb737becacf1a0cc170839c03b44d497d9d36bdb6dc9beb6ec646b83",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 11,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-02.mei",
+   "sha256": "eef1843034c0ad92deb3b804d3c71f9e25fe8985df3a2b845cfa57b432178e51",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 16,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 3,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-03.mei",
+   "sha256": "3cec6e58c843b76801cfb51271afcca75fb55f835e501678419de67773551d6f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 16,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-04.mei",
+   "sha256": "d888b36e16476f67e5ec89aac7cb5ffecd42d8be0877c4c39ca29adbf851e0b2",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 19,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-05.mei",
+   "sha256": "daffbe6da3abd6471adea26de99363dfe1d1e700ab95d347493ab461dd5fa0fc",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 20,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-06.mei",
+   "sha256": "a54c4d1a66407d6c0f4d6531c6ad69895f4fbb431d3604498dd71b3a7a3e8d15",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 7,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-07.mei",
+   "sha256": "2dc728217e9096424cdafdcec5b2c42fc30c47bfdaca51bc9fb0a14dae32b73a",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 10,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-08.mei",
+   "sha256": "fd55a9eda136cd567f00634aa1b056ba803509f4d2d5b5801f0e1670f4c731b5",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 13,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 3,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-09.mei",
+   "sha256": "23a7d773aab75f7499d5d1d6a92214b96618a12b44656aade5adbb526415eef6",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 10,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/dev10-10.mei",
+   "sha256": "ddbfc69d94776ed394bd207a49b1dfcde1745d75a2282508c3e4793ce0a99d67",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 7,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-01.mei",
+   "sha256": "dcbe76895b353e20882e9ab3e0596e2c3e5ec7e0143831cde00058709f68e0dd",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 17,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-02.mei",
+   "sha256": "4668f5f6cf0509238763cd8c9e29aebe67bc4da695a13378348c7d03662c3337",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 17,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-03.mei",
+   "sha256": "0bddf87ed9ecca3baa2e3fa0fc8bdba95cfe96104e2fa690e5cc2dc620848ec3",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 8,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-04.mei",
+   "sha256": "f5c427f56f65453f3542b1e87dadc7fadb7cbe3a53b383136737a9df017c8663",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 11,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 7,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-05.mei",
+   "sha256": "cacfd3daa7ba170939b97504cc1795a0444fde252e79df658c06c3eac96b75c6",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 18,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-06.mei",
+   "sha256": "84ea5ed1433049b7c664711c8b80e26a2dc668984b31c7356ce3df28ef6bf2e2",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 18,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-07.mei",
+   "sha256": "e7c93359b71aa218ac50f41444a88dfe43d546d2242471b5bbe3be8e2f9f9da8",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 19,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-08.mei",
+   "sha256": "22493396e8a6080edc4451aaa6848cf622f2f540cb66af72e2dc0ba11ffd6c6f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 13,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 3,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-09.mei",
+   "sha256": "449f68d1002cf508fc6ed5fe3cf7598b6d48d65a07acdb45f6b1ded379a06df6",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 17,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-10.mei",
+   "sha256": "0705e91dd53bcdf6615fea74269ee4562b537722320df2915f8c7220e9e18b44",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 18,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-11.mei",
+   "sha256": "b3c12dad6eff026ba70584452e2f98d789a6c19beb51c94bb3792d0ae79ed6fd",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 12,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 5,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-12.mei",
+   "sha256": "d986009e40fa1e56b63b2c61164efc780c9750e15841d55bb30a83387a60397b",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 17,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-13.mei",
+   "sha256": "e3ae71c77715631ebb819976f01c14a6a27f1f2000bc7d3bc5f83a5476a6bc69",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 11,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-14.mei",
+   "sha256": "8b75c6e64e98bd9479536378bfc05eacf4bb6d3132b04fb62e2fe693362801e7",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 8,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 3,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-15.mei",
+   "sha256": "ab328335e932e77e33f3c7e6112325ee85bdc0f73d4b8fbe62f9f5d062101f7f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 12,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-16.mei",
+   "sha256": "08ace22ade2a3705511ca7f9b63fe8a00b0a401812d587e035ae782f975dd568",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 10,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-17.mei",
+   "sha256": "aad18abc31983e12b395316e7d883a5a296861b9b2fb4908f9cc84fb057d828f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 20,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-18.mei",
+   "sha256": "66050cb17d791a41113fd5caa7582dae22cdcc167c8b85797f1014754bf7264a",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 8,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-19.mei",
+   "sha256": "0b58375490b40e359bfab5a6320d2b4b5354842f1bbdc37ce6314451d36e5531",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 20,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "gt30",
+   "file": "encodings/gt30/test20-20.mei",
+   "sha256": "f55b8c45200506af91ec2457533f4b04c29594fc1c31230cff3bdab5eb74cef1",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 8,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-candidates.mei",
+   "sha256": "60ba52a7252750d65242faadc327a0d287af90b4d062fc526da06836bada0e04",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 5,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-refused-text.mei",
+   "sha256": "93a8b376d0d4f9e0f7d4d66524350fba2d5b6c6fe80ccf51b2e4b654bd7743ee",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-text-edge.mei",
+   "sha256": "0248b8cec458e78b60a06ae7b288c5711d1ab64be8cdfc9538c6254457b45e22",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 6,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-uncertain-gap.mei",
+   "sha256": "f0c96264e5bf2fc41d7bc57151ac835e751a75ce00697806916af7d6be5226e0",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 5,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-uncertain-grace.mei",
+   "sha256": "b5be52f39c42ff14746509f928031540be3aef2227d5a2cf1cad5ff39b18323e",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 4,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 3,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-uncertain-scope.mei",
+   "sha256": "d1118273b632314e610bad4c06dbb1898fa2f153a4f1b469d69137c46d316636",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 6,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "fixtures7",
+   "file": "encodings/fixtures/fx-unknown-target.mei",
+   "sha256": "154cf85fe0c22b9373699b1c1046f46b54b2746bed0d8df3dd14a5810e23d695",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "examples4",
+   "file": "encodings/examples/accidental.mei",
+   "sha256": "42c17ff204885269ad699f027b3509841bad70d6b7c85b9edec112853cec5a81",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "examples4",
+   "file": "encodings/examples/dev10-01-relations.mei",
+   "sha256": "aa39bc30fe09d74c62bad0dc3e2fcc2cad5898e44b4d95f64fd598ce77188894",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 11,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "examples4",
+   "file": "encodings/examples/dev10-01.mei",
+   "sha256": "38fe1881cb737becacf1a0cc170839c03b44d497d9d36bdb6dc9beb6ec646b83",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 11,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 2,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "examples4",
+   "file": "encodings/examples/note-rest.mei",
+   "sha256": "b9d76a3266038185db998e3b5bae78bab4620ec4c2fc0a2988eff25ed8a17635",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 1,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 1,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/accent-1.mei",
+   "sha256": "888f66889cab9fa42654c08a4a32b3d881f5dccdc1bb800e340092f65160e2fc",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/breath-1.mei",
+   "sha256": "e27f955625ade7e82c89b21c9946a50473fa9877a9675fc5d936842a46bce8c8",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/cresc-1.mei",
+   "sha256": "c510a1faa6be4fedb3101af3d407c6bfacf6eeeaa51a82e959379b76a5637725",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dan_yiyin-1.mei",
+   "sha256": "b8f90d417c8fee786af5b6ded14e54207e297571917298bce9103e1c30fced30",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 1,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dantu-1.mei",
+   "sha256": "57756b444909e56a42f7e963f7a1a36eafabe8ca01bd4a44b6dfd7759c129297",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dantu-2.mei",
+   "sha256": "3efdf326afa557d49368b89fb05941a57682906ad21f0d2758977585675ffb6a",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dayin-1.mei",
+   "sha256": "ed2638681ee7820c6747993415635b941f644d4086fc1cc7d2ccbfc0c95a0ec7",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/decresc-1.mei",
+   "sha256": "3a74b55a2f31193c4c5578172a1d8a0f4c73725ed9a45f6a1b1a9ff5755c807a",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dieyin-1.mei",
+   "sha256": "b6fc285fc179ef1f6593330aadf2ab73c82bc517fab08eb57680286b1af469ce",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/duoyin-1.mei",
+   "sha256": "67cd9f8d6ff4998c2f973c122aee98f46bcbca8c54de28b53c8efc7acc510d6d",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-1.mei",
+   "sha256": "59f4c6c241f96e2d687c107dfb7ee4cd24de0f4b09747cd23a1141447a0d81a2",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-2.mei",
+   "sha256": "663937668c37764a381e774befa17d5c072ba614532794480e656515029b4bcd",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-3.mei",
+   "sha256": "1e298f912d1bc0c0881c7544ad9fea927bf580088ff78893487ec772e817c13d",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-4.mei",
+   "sha256": "679c91c8a94bf242ef650497bf02732dbe401653239c772272d21ee7e469960f",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-5.mei",
+   "sha256": "3930dba933c0f3946cba3717809561087ec5608ba5418ba22b7a9acafc46371e",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-6.mei",
+   "sha256": "0a1de3aee0db7cde2ab4ee2e946411a16e562bea805b7e66c38498c11c62d1d4",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-7.mei",
+   "sha256": "283010e219641176b0614072ba804f7b9dc6439021a9d0f85005255972f73987",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/dynamics-8.mei",
+   "sha256": "2dd1098baf5c3b788065b2dc42184a51379c44b68f62df3f281f4ed4fe2526bc",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/feizhi-1.mei",
+   "sha256": "1811ce7b1bcade0a1449d3058b9c965cdb3b60cdb635630525a389b23b01b16d",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/fu_yiyin-1.mei",
+   "sha256": "3a49e84f02b2a37ff92afa1470f9e3891f090223bc92b9fc572914c86b18586d",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 2,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/houyin-1.mei",
+   "sha256": "c7b1cb563b9ed64daba0245d6c19c7c1187c04c64a6bf98d39593166aa1ea99d",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/huashe-1.mei",
+   "sha256": "3b620376d2ce5a578b24b17ce44d2410a137ac976ce5da889ca790f51b82cb14",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/moyin-1.mei",
+   "sha256": "f684475084ab3b14eb218ed6d8fddbf10ad2c41862cd505390d3b9034bf92a31",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/rouyin-1.mei",
+   "sha256": "2986c5476673a9561bdfec225b444e0be300dbdbb99916fb397f5b1cd7125fcd",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/rouyin-2.mei",
+   "sha256": "ee2223c7673b76e0086274399cfdc3b0f9791bcc380658b660efb67121f0f72d",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/rouyin-3.mei",
+   "sha256": "bcc6a4635ebae32dc6a05707b07dfb84b8e76d239e8a31038071c52d56cfe728",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/santu-1.mei",
+   "sha256": "e140b9be1324c5fd78e258beed54f0d201f1b96ddc61e0a39f1d88c81b45f798",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/shang_huayin-1.mei",
+   "sha256": "2239137ab318abbfed24401da36efd89b29f3a7e6f6d9fe7dcbd35908f691899",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/shang_liyin-1.mei",
+   "sha256": "296776862b98c69c5264a385d9109006912560dd76a1d66ec724bd7a2aabfd1b",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/shuangtu-1.mei",
+   "sha256": "778ea9ab6b0661f59186c6cb4177f5993ac3e9b4cc95045fb5ed9ecf4ff45128",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/slur-1.mei",
+   "sha256": "272057becffbd0fe20fc554e1f4c0d5218f72a843d6a2d6d614a8ed7be2f7a59",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/slur-2.mei",
+   "sha256": "928d155741644422cbfbbabb5d62b567a89dc4f89c46273be0844f6676c10f46",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/trill-1.mei",
+   "sha256": "42b14f5ce6466ea42721f1e5aae3ed01669cd3534db631bb30df5764d40f49cf",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/xia_huayin-1.mei",
+   "sha256": "2dbd8e266434cdb6e884d9da13fbed30dc2ec5f1348b4262cefa6762deb57052",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/xia_liyin-1.mei",
+   "sha256": "b8dd9d609fb88dcaa11395f620ebe219f24ab368cc2b592d9d91c01a04a78d5a",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  },
+  {
+   "group": "legend36",
+   "file": "encodings/legend/xunhuan-1.mei",
+   "sha256": "b329dc400ac57eba2e2df2a632400861a1b59f06878fc45733c4e3aadb60ba70",
+   "pass_all": true,
+   "profile": "jp-mei/0.3",
+   "anchor_notes": 2,
+   "anchor_notes_without_deg": 0,
+   "anchor_rests": 0,
+   "rests_digit_null": 0,
+   "grace_notes": 0,
+   "grace_digit_null": 0,
+   "grace_without_deg": 0,
+   "rng_errors": 0,
+   "sch_subset_errors": 0,
+   "sch_full_errors": 0,
+   "sch_profile_errors": 0,
+   "rng_warnings": 0,
+   "sch_subset_warnings": 0,
+   "sch_full_warnings": 0,
+   "sch_profile_warnings": 0,
+   "layers": {
+    "rng": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_subset": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_full": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    },
+    "sch_profile": {
+     "errors": 0,
+     "warnings": 0,
+     "lines": []
+    }
+   }
+  }
+ ]
+}

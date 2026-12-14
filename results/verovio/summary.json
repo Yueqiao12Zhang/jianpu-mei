@@ -1,0 +1,2285 @@
+{
+ "verovio": "6.4.1-fbe8f46",
+ "conditions": {
+  "C1_default": {},
+  "C2_preserve": {
+   "preserveAnalyticalMarkup": true
+  }
+ },
+ "sets": {
+  "C1_default/dizi15": {
+   "files": 15,
+   "loaded": 15,
+   "files_with_log": 0,
+   "reader_ok": 15,
+   "reader_errors": [],
+   "export_meiversion": [
+    "6.0-dev"
+   ],
+   "drawn/in_file note": [
+    153,
+    153
+   ],
+   "drawn/in_file rest": [
+    5,
+    5
+   ],
+   "drawn/in_file barLine": [
+    44,
+    44
+   ],
+   "drawn/in_file slur": [
+    14,
+    13
+   ],
+   "drawn/in_file tie": [
+    3,
+    3
+   ],
+   "drawn/in_file trill": [
+    1,
+    1
+   ],
+   "drawn/in_file mordent": [
+    2,
+    2
+   ],
+   "drawn/in_file breath": [
+    10,
+    10
+   ],
+   "drawn/in_file artic": [
+    1,
+    1
+   ],
+   "drawn/in_file annot": [
+    55,
+    55
+   ],
+   "drawn/in_file keySig": [
+    16,
+    4
+   ],
+   "drawn/in_file meterSig": [
+    4,
+    4
+   ],
+   "drawn/in_file graceGrp": [
+    7,
+    7
+   ],
+   "notes drawn with glyph / notes": [
+    153,
+    153
+   ],
+   "notes without pname: drawn / total": [
+    64,
+    64
+   ],
+   "inventory same/compared": {
+    "annot present": [
+     55,
+     55
+    ],
+    "annot/@endid": [
+     7,
+     7
+    ],
+    "annot/@plist": [
+     48,
+     48
+    ],
+    "annot/@startid": [
+     7,
+     7
+    ],
+    "annot/@type": [
+     55,
+     55
+    ],
+    "artic present": [
+     1,
+     1
+    ],
+    "artic/@artic": [
+     1,
+     1
+    ],
+    "breath present": [
+     10,
+     10
+    ],
+    "breath/@startid": [
+     10,
+     10
+    ],
+    "breath/@type": [
+     10,
+     10
+    ],
+    "extMeta": [
+     15,
+     15
+    ],
+    "facsimile/zone": [
+     155,
+     155
+    ],
+    "graceGrp notes": [
+     7,
+     7
+    ],
+    "graceGrp/@attach": [
+     7,
+     7
+    ],
+    "graceGrp/@grace": [
+     7,
+     7
+    ],
+    "graceGrp/@type": [
+     7,
+     7
+    ],
+    "keySig/@pname": [
+     4,
+     4
+    ],
+    "measure count": [
+     15,
+     15
+    ],
+    "measure/@right": [
+     43,
+     43
+    ],
+    "meterSig/@count": [
+     4,
+     4
+    ],
+    "meterSig/@unit": [
+     4,
+     4
+    ],
+    "mordent present": [
+     2,
+     2
+    ],
+    "mordent/@form": [
+     2,
+     2
+    ],
+    "mordent/@startid": [
+     2,
+     2
+    ],
+    "mordent/@type": [
+     2,
+     2
+    ],
+    "note/@accid.ges (derived)": [
+     89,
+     89
+    ],
+    "note/@deg": [
+     153,
+     153
+    ],
+    "note/@dots (derived)": [
+     8,
+     8
+    ],
+    "note/@dur (derived)": [
+     145,
+     145
+    ],
+    "note/@facs": [
+     152,
+     152
+    ],
+    "note/@oct (derived)": [
+     89,
+     89
+    ],
+    "note/@pname (derived)": [
+     89,
+     89
+    ],
+    "note/@type (printed tokens)": [
+     153,
+     153
+    ],
+    "notesStmt/annot (texts, unknown targets)": [
+     8,
+     8
+    ],
+    "projectDesc": [
+     15,
+     15
+    ],
+    "rest/@dur (derived)": [
+     5,
+     5
+    ],
+    "rest/@facs": [
+     3,
+     3
+    ],
+    "rest/@type (printed tokens)": [
+     5,
+     5
+    ],
+    "slur present": [
+     13,
+     13
+    ],
+    "slur/@endid": [
+     13,
+     13
+    ],
+    "slur/@startid": [
+     13,
+     13
+    ],
+    "staffDef/@lines": [
+     15,
+     15
+    ],
+    "staffDef/@lines.visible": [
+     15,
+     15
+    ],
+    "tie present": [
+     3,
+     3
+    ],
+    "tie/@endid": [
+     3,
+     3
+    ],
+    "tie/@startid": [
+     3,
+     3
+    ],
+    "trill present": [
+     1,
+     1
+    ],
+    "trill/@startid": [
+     1,
+     1
+    ]
+   },
+   "reader same/compared": {
+    "anchor.accidental": [
+     150,
+     150
+    ],
+    "anchor.aug_dots": [
+     150,
+     150
+    ],
+    "anchor.bbox": [
+     150,
+     150
+    ],
+    "anchor.dashes": [
+     150,
+     150
+    ],
+    "anchor.digit": [
+     150,
+     150
+    ],
+    "anchor.dur": [
+     150,
+     150
+    ],
+    "anchor.id": [
+     150,
+     150
+    ],
+    "anchor.kind": [
+     150,
+     150
+    ],
+    "anchor.note": [
+     150,
+     150
+    ],
+    "anchor.octave_down": [
+     150,
+     150
+    ],
+    "anchor.octave_up": [
+     150,
+     150
+    ],
+    "anchor.order": [
+     15,
+     15
+    ],
+    "anchor.rel": [
+     150,
+     150
+    ],
+    "anchor.src": [
+     150,
+     150
+    ],
+    "anchor.underline": [
+     150,
+     150
+    ],
+    "boundary": [
+     15,
+     15
+    ],
+    "capabilities": [
+     15,
+     15
+    ],
+    "case.basis": [
+     41,
+     41
+    ],
+    "case.gap": [
+     11,
+     11
+    ],
+    "case.grace": [
+     7,
+     7
+    ],
+    "case.grace.bbox": [
+     7,
+     7
+    ],
+    "case.header_text": [
+     12,
+     12
+    ],
+    "case.scope": [
+     23,
+     23
+    ],
+    "end_barline": [
+     15,
+     15
+    ],
+    "mark.note": [
+     51,
+     51
+    ],
+    "mark.src": [
+     51,
+     51
+    ],
+    "mark.target": [
+     51,
+     51
+    ],
+    "mark.type": [
+     51,
+     51
+    ],
+    "meter": [
+     15,
+     15
+    ],
+    "provenance": [
+     15,
+     15
+    ],
+    "review": [
+     15,
+     15
+    ],
+    "score_id": [
+     15,
+     15
+    ],
+    "side": [
+     15,
+     15
+    ],
+    "start_barline": [
+     15,
+     15
+    ],
+    "status": [
+     15,
+     15
+    ],
+    "tonic": [
+     15,
+     15
+    ]
+   },
+   "log messages (normalized)": {}
+  },
+  "C1_default/gt30": {
+   "files": 30,
+   "loaded": 30,
+   "files_with_log": 0,
+   "reader_ok": 30,
+   "reader_errors": [],
+   "export_meiversion": [
+    "6.0-dev"
+   ],
+   "drawn/in_file note": [
+    411,
+    411
+   ],
+   "drawn/in_file rest": [
+    46,
+    46
+   ],
+   "drawn/in_file barLine": [
+    165,
+    165
+   ],
+   "drawn/in_file slur": [
+    0,
+    0
+   ],
+   "drawn/in_file tie": [
+    0,
+    0
+   ],
+   "drawn/in_file trill": [
+    4,
+    4
+   ],
+   "drawn/in_file mordent": [
+    1,
+    1
+   ],
+   "drawn/in_file breath": [
+    0,
+    0
+   ],
+   "drawn/in_file artic": [
+    49,
+    49
+   ],
+   "drawn/in_file annot": [
+    0,
+    0
+   ],
+   "drawn/in_file keySig": [
+    33,
+    30
+   ],
+   "drawn/in_file meterSig": [
+    30,
+    30
+   ],
+   "drawn/in_file graceGrp": [
+    0,
+    0
+   ],
+   "notes drawn with glyph / notes": [
+    411,
+    411
+   ],
+   "notes without pname: drawn / total": [
+    0,
+    0
+   ],
+   "inventory same/compared": {
+    "artic present": [
+     49,
+     49
+    ],
+    "artic/@artic": [
+     49,
+     49
+    ],
+    "extMeta": [
+     30,
+     30
+    ],
+    "facsimile/zone": [
+     457,
+     457
+    ],
+    "fermata present": [
+     4,
+     4
+    ],
+    "fermata/@startid": [
+     4,
+     4
+    ],
+    "keySig/@accid": [
+     14,
+     14
+    ],
+    "keySig/@pname": [
+     30,
+     30
+    ],
+    "measure count": [
+     30,
+     30
+    ],
+    "measure/@right": [
+     165,
+     165
+    ],
+    "meterSig/@count": [
+     30,
+     30
+    ],
+    "meterSig/@unit": [
+     30,
+     30
+    ],
+    "mordent present": [
+     1,
+     1
+    ],
+    "mordent/@form": [
+     1,
+     1
+    ],
+    "mordent/@startid": [
+     1,
+     1
+    ],
+    "mordent/@type": [
+     1,
+     1
+    ],
+    "note/@accid.ges (derived)": [
+     411,
+     411
+    ],
+    "note/@deg": [
+     411,
+     411
+    ],
+    "note/@dots (derived)": [
+     31,
+     31
+    ],
+    "note/@dur (derived)": [
+     411,
+     411
+    ],
+    "note/@facs": [
+     411,
+     411
+    ],
+    "note/@oct (derived)": [
+     411,
+     411
+    ],
+    "note/@pname (derived)": [
+     411,
+     411
+    ],
+    "note/@type (printed tokens)": [
+     411,
+     411
+    ],
+    "projectDesc": [
+     30,
+     30
+    ],
+    "rest/@dots (derived)": [
+     2,
+     2
+    ],
+    "rest/@dur (derived)": [
+     46,
+     46
+    ],
+    "rest/@facs": [
+     46,
+     46
+    ],
+    "rest/@type (printed tokens)": [
+     46,
+     46
+    ],
+    "staffDef/@lines": [
+     30,
+     30
+    ],
+    "staffDef/@lines.visible": [
+     30,
+     30
+    ],
+    "trill present": [
+     4,
+     4
+    ],
+    "trill/@startid": [
+     4,
+     4
+    ]
+   },
+   "reader same/compared": {
+    "anchor.accidental": [
+     457,
+     457
+    ],
+    "anchor.aug_dots": [
+     457,
+     457
+    ],
+    "anchor.bbox": [
+     457,
+     457
+    ],
+    "anchor.dashes": [
+     457,
+     457
+    ],
+    "anchor.digit": [
+     457,
+     457
+    ],
+    "anchor.dur": [
+     457,
+     457
+    ],
+    "anchor.id": [
+     457,
+     457
+    ],
+    "anchor.kind": [
+     457,
+     457
+    ],
+    "anchor.note": [
+     457,
+     457
+    ],
+    "anchor.octave_down": [
+     457,
+     457
+    ],
+    "anchor.octave_up": [
+     457,
+     457
+    ],
+    "anchor.order": [
+     30,
+     30
+    ],
+    "anchor.rel": [
+     457,
+     457
+    ],
+    "anchor.src": [
+     457,
+     457
+    ],
+    "anchor.underline": [
+     457,
+     457
+    ],
+    "boundary": [
+     30,
+     30
+    ],
+    "capabilities": [
+     30,
+     30
+    ],
+    "end_barline": [
+     30,
+     30
+    ],
+    "mark.note": [
+     58,
+     58
+    ],
+    "mark.src": [
+     58,
+     58
+    ],
+    "mark.target": [
+     58,
+     58
+    ],
+    "mark.type": [
+     58,
+     58
+    ],
+    "meter": [
+     30,
+     30
+    ],
+    "provenance": [
+     30,
+     30
+    ],
+    "review": [
+     30,
+     30
+    ],
+    "score_id": [
+     30,
+     30
+    ],
+    "side": [
+     30,
+     30
+    ],
+    "start_barline": [
+     30,
+     30
+    ],
+    "status": [
+     30,
+     30
+    ],
+    "tonic": [
+     30,
+     30
+    ]
+   },
+   "log messages (normalized)": {}
+  },
+  "C1_default/fixtures": {
+   "files": 7,
+   "loaded": 7,
+   "files_with_log": 0,
+   "reader_ok": 7,
+   "reader_errors": [],
+   "export_meiversion": [
+    "6.0-dev"
+   ],
+   "drawn/in_file note": [
+    33,
+    33
+   ],
+   "drawn/in_file rest": [
+    0,
+    0
+   ],
+   "drawn/in_file barLine": [
+    13,
+    13
+   ],
+   "drawn/in_file slur": [
+    2,
+    2
+   ],
+   "drawn/in_file tie": [
+    1,
+    1
+   ],
+   "drawn/in_file trill": [
+    3,
+    4
+   ],
+   "drawn/in_file mordent": [
+    0,
+    0
+   ],
+   "drawn/in_file breath": [
+    1,
+    1
+   ],
+   "drawn/in_file artic": [
+    1,
+    1
+   ],
+   "drawn/in_file annot": [
+    5,
+    8
+   ],
+   "drawn/in_file keySig": [
+    7,
+    7
+   ],
+   "drawn/in_file meterSig": [
+    3,
+    3
+   ],
+   "drawn/in_file graceGrp": [
+    2,
+    2
+   ],
+   "notes drawn with glyph / notes": [
+    33,
+    33
+   ],
+   "notes without pname: drawn / total": [
+    3,
+    3
+   ],
+   "inventory same/compared": {
+    "annot present": [
+     8,
+     8
+    ],
+    "annot/@endid": [
+     1,
+     1
+    ],
+    "annot/@plist": [
+     7,
+     7
+    ],
+    "annot/@startid": [
+     1,
+     1
+    ],
+    "annot/@type": [
+     8,
+     8
+    ],
+    "artic present": [
+     1,
+     1
+    ],
+    "artic/@artic": [
+     1,
+     1
+    ],
+    "breath present": [
+     1,
+     1
+    ],
+    "breath/@startid": [
+     1,
+     1
+    ],
+    "breath/@type": [
+     1,
+     1
+    ],
+    "choice count": [
+     2,
+     2
+    ],
+    "choice/@cert": [
+     2,
+     2
+    ],
+    "extMeta": [
+     7,
+     7
+    ],
+    "fermata present": [
+     2,
+     2
+    ],
+    "fermata/@startid": [
+     2,
+     2
+    ],
+    "graceGrp notes": [
+     2,
+     2
+    ],
+    "graceGrp/@attach": [
+     2,
+     2
+    ],
+    "graceGrp/@grace": [
+     2,
+     2
+    ],
+    "graceGrp/@type": [
+     2,
+     2
+    ],
+    "keySig/@pname": [
+     7,
+     7
+    ],
+    "measure count": [
+     7,
+     7
+    ],
+    "measure/@right": [
+     9,
+     9
+    ],
+    "meterSig/@count": [
+     3,
+     3
+    ],
+    "meterSig/@unit": [
+     3,
+     3
+    ],
+    "note/@accid.ges (derived)": [
+     30,
+     30
+    ],
+    "note/@deg": [
+     33,
+     33
+    ],
+    "note/@dur (derived)": [
+     30,
+     30
+    ],
+    "note/@oct (derived)": [
+     30,
+     30
+    ],
+    "note/@pname (derived)": [
+     30,
+     30
+    ],
+    "note/@type (printed tokens)": [
+     33,
+     33
+    ],
+    "notesStmt/annot (texts, unknown targets)": [
+     6,
+     6
+    ],
+    "projectDesc": [
+     7,
+     7
+    ],
+    "slur present": [
+     2,
+     2
+    ],
+    "slur/@endid": [
+     2,
+     2
+    ],
+    "slur/@startid": [
+     2,
+     2
+    ],
+    "staffDef/@lines": [
+     7,
+     7
+    ],
+    "staffDef/@lines.visible": [
+     7,
+     7
+    ],
+    "tie present": [
+     1,
+     1
+    ],
+    "tie/@endid": [
+     1,
+     1
+    ],
+    "tie/@startid": [
+     1,
+     1
+    ],
+    "trill present": [
+     4,
+     4
+    ],
+    "trill/@startid": [
+     4,
+     4
+    ],
+    "unclear count": [
+     5,
+     5
+    ],
+    "unclear/@cert": [
+     5,
+     5
+    ]
+   },
+   "reader same/compared": {
+    "anchor.accidental": [
+     30,
+     30
+    ],
+    "anchor.aug_dots": [
+     30,
+     30
+    ],
+    "anchor.bbox": [
+     30,
+     30
+    ],
+    "anchor.dashes": [
+     30,
+     30
+    ],
+    "anchor.digit": [
+     30,
+     30
+    ],
+    "anchor.dur": [
+     30,
+     30
+    ],
+    "anchor.id": [
+     30,
+     30
+    ],
+    "anchor.kind": [
+     30,
+     30
+    ],
+    "anchor.note": [
+     30,
+     30
+    ],
+    "anchor.octave_down": [
+     30,
+     30
+    ],
+    "anchor.octave_up": [
+     30,
+     30
+    ],
+    "anchor.order": [
+     7,
+     7
+    ],
+    "anchor.rel": [
+     30,
+     30
+    ],
+    "anchor.src": [
+     30,
+     30
+    ],
+    "anchor.underline": [
+     30,
+     30
+    ],
+    "boundary": [
+     7,
+     7
+    ],
+    "capabilities": [
+     7,
+     7
+    ],
+    "case.basis": [
+     12,
+     12
+    ],
+    "case.candidates": [
+     4,
+     4
+    ],
+    "case.gap": [
+     2,
+     2
+    ],
+    "case.grace": [
+     2,
+     2
+    ],
+    "case.grace.bbox": [
+     2,
+     2
+    ],
+    "case.header_text": [
+     5,
+     5
+    ],
+    "case.scope": [
+     4,
+     4
+    ],
+    "end_barline": [
+     7,
+     7
+    ],
+    "mark.note": [
+     6,
+     6
+    ],
+    "mark.src": [
+     6,
+     6
+    ],
+    "mark.target": [
+     6,
+     6
+    ],
+    "mark.type": [
+     6,
+     6
+    ],
+    "meter": [
+     7,
+     7
+    ],
+    "provenance": [
+     7,
+     7
+    ],
+    "review": [
+     7,
+     7
+    ],
+    "score_id": [
+     7,
+     7
+    ],
+    "side": [
+     7,
+     7
+    ],
+    "start_barline": [
+     7,
+     7
+    ],
+    "status": [
+     7,
+     7
+    ],
+    "tonic": [
+     7,
+     7
+    ]
+   },
+   "log messages (normalized)": {}
+  },
+  "C2_preserve/dizi15": {
+   "files": 15,
+   "loaded": 15,
+   "files_with_log": 0,
+   "reader_ok": 15,
+   "reader_errors": [],
+   "export_meiversion": [
+    "6.0-dev"
+   ],
+   "drawn/in_file note": [
+    153,
+    153
+   ],
+   "drawn/in_file rest": [
+    5,
+    5
+   ],
+   "drawn/in_file barLine": [
+    44,
+    44
+   ],
+   "drawn/in_file slur": [
+    14,
+    13
+   ],
+   "drawn/in_file tie": [
+    3,
+    3
+   ],
+   "drawn/in_file trill": [
+    1,
+    1
+   ],
+   "drawn/in_file mordent": [
+    2,
+    2
+   ],
+   "drawn/in_file breath": [
+    10,
+    10
+   ],
+   "drawn/in_file artic": [
+    1,
+    1
+   ],
+   "drawn/in_file annot": [
+    55,
+    55
+   ],
+   "drawn/in_file keySig": [
+    16,
+    4
+   ],
+   "drawn/in_file meterSig": [
+    4,
+    4
+   ],
+   "drawn/in_file graceGrp": [
+    7,
+    7
+   ],
+   "notes drawn with glyph / notes": [
+    153,
+    153
+   ],
+   "notes without pname: drawn / total": [
+    64,
+    64
+   ],
+   "inventory same/compared": {
+    "annot present": [
+     55,
+     55
+    ],
+    "annot/@endid": [
+     7,
+     7
+    ],
+    "annot/@plist": [
+     48,
+     48
+    ],
+    "annot/@startid": [
+     7,
+     7
+    ],
+    "annot/@type": [
+     55,
+     55
+    ],
+    "artic present": [
+     1,
+     1
+    ],
+    "artic/@artic": [
+     1,
+     1
+    ],
+    "breath present": [
+     10,
+     10
+    ],
+    "breath/@startid": [
+     10,
+     10
+    ],
+    "breath/@type": [
+     10,
+     10
+    ],
+    "extMeta": [
+     15,
+     15
+    ],
+    "facsimile/zone": [
+     155,
+     155
+    ],
+    "graceGrp notes": [
+     7,
+     7
+    ],
+    "graceGrp/@attach": [
+     7,
+     7
+    ],
+    "graceGrp/@grace": [
+     7,
+     7
+    ],
+    "graceGrp/@type": [
+     7,
+     7
+    ],
+    "keySig/@pname": [
+     4,
+     4
+    ],
+    "measure count": [
+     15,
+     15
+    ],
+    "measure/@right": [
+     43,
+     43
+    ],
+    "meterSig/@count": [
+     4,
+     4
+    ],
+    "meterSig/@unit": [
+     4,
+     4
+    ],
+    "mordent present": [
+     2,
+     2
+    ],
+    "mordent/@form": [
+     2,
+     2
+    ],
+    "mordent/@startid": [
+     2,
+     2
+    ],
+    "mordent/@type": [
+     2,
+     2
+    ],
+    "note/@accid.ges (derived)": [
+     89,
+     89
+    ],
+    "note/@deg": [
+     153,
+     153
+    ],
+    "note/@dots (derived)": [
+     8,
+     8
+    ],
+    "note/@dur (derived)": [
+     145,
+     145
+    ],
+    "note/@facs": [
+     152,
+     152
+    ],
+    "note/@oct (derived)": [
+     89,
+     89
+    ],
+    "note/@pname (derived)": [
+     89,
+     89
+    ],
+    "note/@type (printed tokens)": [
+     153,
+     153
+    ],
+    "notesStmt/annot (texts, unknown targets)": [
+     8,
+     8
+    ],
+    "projectDesc": [
+     15,
+     15
+    ],
+    "rest/@dur (derived)": [
+     5,
+     5
+    ],
+    "rest/@facs": [
+     3,
+     3
+    ],
+    "rest/@type (printed tokens)": [
+     5,
+     5
+    ],
+    "slur present": [
+     13,
+     13
+    ],
+    "slur/@endid": [
+     13,
+     13
+    ],
+    "slur/@startid": [
+     13,
+     13
+    ],
+    "staffDef/@lines": [
+     15,
+     15
+    ],
+    "staffDef/@lines.visible": [
+     15,
+     15
+    ],
+    "tie present": [
+     3,
+     3
+    ],
+    "tie/@endid": [
+     3,
+     3
+    ],
+    "tie/@startid": [
+     3,
+     3
+    ],
+    "trill present": [
+     1,
+     1
+    ],
+    "trill/@startid": [
+     1,
+     1
+    ]
+   },
+   "reader same/compared": {
+    "anchor.accidental": [
+     150,
+     150
+    ],
+    "anchor.aug_dots": [
+     150,
+     150
+    ],
+    "anchor.bbox": [
+     150,
+     150
+    ],
+    "anchor.dashes": [
+     150,
+     150
+    ],
+    "anchor.digit": [
+     150,
+     150
+    ],
+    "anchor.dur": [
+     150,
+     150
+    ],
+    "anchor.id": [
+     150,
+     150
+    ],
+    "anchor.kind": [
+     150,
+     150
+    ],
+    "anchor.note": [
+     150,
+     150
+    ],
+    "anchor.octave_down": [
+     150,
+     150
+    ],
+    "anchor.octave_up": [
+     150,
+     150
+    ],
+    "anchor.order": [
+     15,
+     15
+    ],
+    "anchor.rel": [
+     150,
+     150
+    ],
+    "anchor.src": [
+     150,
+     150
+    ],
+    "anchor.underline": [
+     150,
+     150
+    ],
+    "boundary": [
+     15,
+     15
+    ],
+    "capabilities": [
+     15,
+     15
+    ],
+    "case.basis": [
+     41,
+     41
+    ],
+    "case.gap": [
+     11,
+     11
+    ],
+    "case.grace": [
+     7,
+     7
+    ],
+    "case.grace.bbox": [
+     7,
+     7
+    ],
+    "case.header_text": [
+     12,
+     12
+    ],
+    "case.scope": [
+     23,
+     23
+    ],
+    "end_barline": [
+     15,
+     15
+    ],
+    "mark.note": [
+     51,
+     51
+    ],
+    "mark.src": [
+     51,
+     51
+    ],
+    "mark.target": [
+     51,
+     51
+    ],
+    "mark.type": [
+     51,
+     51
+    ],
+    "meter": [
+     15,
+     15
+    ],
+    "provenance": [
+     15,
+     15
+    ],
+    "review": [
+     15,
+     15
+    ],
+    "score_id": [
+     15,
+     15
+    ],
+    "side": [
+     15,
+     15
+    ],
+    "start_barline": [
+     15,
+     15
+    ],
+    "status": [
+     15,
+     15
+    ],
+    "tonic": [
+     15,
+     15
+    ]
+   },
+   "log messages (normalized)": {}
+  },
+  "C2_preserve/gt30": {
+   "files": 30,
+   "loaded": 30,
+   "files_with_log": 0,
+   "reader_ok": 30,
+   "reader_errors": [],
+   "export_meiversion": [
+    "6.0-dev"
+   ],
+   "drawn/in_file note": [
+    411,
+    411
+   ],
+   "drawn/in_file rest": [
+    46,
+    46
+   ],
+   "drawn/in_file barLine": [
+    165,
+    165
+   ],
+   "drawn/in_file slur": [
+    0,
+    0
+   ],
+   "drawn/in_file tie": [
+    0,
+    0
+   ],
+   "drawn/in_file trill": [
+    4,
+    4
+   ],
+   "drawn/in_file mordent": [
+    1,
+    1
+   ],
+   "drawn/in_file breath": [
+    0,
+    0
+   ],
+   "drawn/in_file artic": [
+    49,
+    49
+   ],
+   "drawn/in_file annot": [
+    0,
+    0
+   ],
+   "drawn/in_file keySig": [
+    33,
+    30
+   ],
+   "drawn/in_file meterSig": [
+    30,
+    30
+   ],
+   "drawn/in_file graceGrp": [
+    0,
+    0
+   ],
+   "notes drawn with glyph / notes": [
+    411,
+    411
+   ],
+   "notes without pname: drawn / total": [
+    0,
+    0
+   ],
+   "inventory same/compared": {
+    "artic present": [
+     49,
+     49
+    ],
+    "artic/@artic": [
+     49,
+     49
+    ],
+    "extMeta": [
+     30,
+     30
+    ],
+    "facsimile/zone": [
+     457,
+     457
+    ],
+    "fermata present": [
+     4,
+     4
+    ],
+    "fermata/@startid": [
+     4,
+     4
+    ],
+    "keySig/@accid": [
+     14,
+     14
+    ],
+    "keySig/@pname": [
+     30,
+     30
+    ],
+    "measure count": [
+     30,
+     30
+    ],
+    "measure/@right": [
+     165,
+     165
+    ],
+    "meterSig/@count": [
+     30,
+     30
+    ],
+    "meterSig/@unit": [
+     30,
+     30
+    ],
+    "mordent present": [
+     1,
+     1
+    ],
+    "mordent/@form": [
+     1,
+     1
+    ],
+    "mordent/@startid": [
+     1,
+     1
+    ],
+    "mordent/@type": [
+     1,
+     1
+    ],
+    "note/@accid.ges (derived)": [
+     411,
+     411
+    ],
+    "note/@deg": [
+     411,
+     411
+    ],
+    "note/@dots (derived)": [
+     31,
+     31
+    ],
+    "note/@dur (derived)": [
+     411,
+     411
+    ],
+    "note/@facs": [
+     411,
+     411
+    ],
+    "note/@oct (derived)": [
+     411,
+     411
+    ],
+    "note/@pname (derived)": [
+     411,
+     411
+    ],
+    "note/@type (printed tokens)": [
+     411,
+     411
+    ],
+    "projectDesc": [
+     30,
+     30
+    ],
+    "rest/@dots (derived)": [
+     2,
+     2
+    ],
+    "rest/@dur (derived)": [
+     46,
+     46
+    ],
+    "rest/@facs": [
+     46,
+     46
+    ],
+    "rest/@type (printed tokens)": [
+     46,
+     46
+    ],
+    "staffDef/@lines": [
+     30,
+     30
+    ],
+    "staffDef/@lines.visible": [
+     30,
+     30
+    ],
+    "trill present": [
+     4,
+     4
+    ],
+    "trill/@startid": [
+     4,
+     4
+    ]
+   },
+   "reader same/compared": {
+    "anchor.accidental": [
+     457,
+     457
+    ],
+    "anchor.aug_dots": [
+     457,
+     457
+    ],
+    "anchor.bbox": [
+     457,
+     457
+    ],
+    "anchor.dashes": [
+     457,
+     457
+    ],
+    "anchor.digit": [
+     457,
+     457
+    ],
+    "anchor.dur": [
+     457,
+     457
+    ],
+    "anchor.id": [
+     457,
+     457
+    ],
+    "anchor.kind": [
+     457,
+     457
+    ],
+    "anchor.note": [
+     457,
+     457
+    ],
+    "anchor.octave_down": [
+     457,
+     457
+    ],
+    "anchor.octave_up": [
+     457,
+     457
+    ],
+    "anchor.order": [
+     30,
+     30
+    ],
+    "anchor.rel": [
+     457,
+     457
+    ],
+    "anchor.src": [
+     457,
+     457
+    ],
+    "anchor.underline": [
+     457,
+     457
+    ],
+    "boundary": [
+     30,
+     30
+    ],
+    "capabilities": [
+     30,
+     30
+    ],
+    "end_barline": [
+     30,
+     30
+    ],
+    "mark.note": [
+     58,
+     58
+    ],
+    "mark.src": [
+     58,
+     58
+    ],
+    "mark.target": [
+     58,
+     58
+    ],
+    "mark.type": [
+     58,
+     58
+    ],
+    "meter": [
+     30,
+     30
+    ],
+    "provenance": [
+     30,
+     30
+    ],
+    "review": [
+     30,
+     30
+    ],
+    "score_id": [
+     30,
+     30
+    ],
+    "side": [
+     30,
+     30
+    ],
+    "start_barline": [
+     30,
+     30
+    ],
+    "status": [
+     30,
+     30
+    ],
+    "tonic": [
+     30,
+     30
+    ]
+   },
+   "log messages (normalized)": {}
+  },
+  "C2_preserve/fixtures": {
+   "files": 7,
+   "loaded": 7,
+   "files_with_log": 0,
+   "reader_ok": 7,
+   "reader_errors": [],
+   "export_meiversion": [
+    "6.0-dev"
+   ],
+   "drawn/in_file note": [
+    33,
+    33
+   ],
+   "drawn/in_file rest": [
+    0,
+    0
+   ],
+   "drawn/in_file barLine": [
+    13,
+    13
+   ],
+   "drawn/in_file slur": [
+    2,
+    2
+   ],
+   "drawn/in_file tie": [
+    1,
+    1
+   ],
+   "drawn/in_file trill": [
+    3,
+    4
+   ],
+   "drawn/in_file mordent": [
+    0,
+    0
+   ],
+   "drawn/in_file breath": [
+    1,
+    1
+   ],
+   "drawn/in_file artic": [
+    1,
+    1
+   ],
+   "drawn/in_file annot": [
+    5,
+    8
+   ],
+   "drawn/in_file keySig": [
+    7,
+    7
+   ],
+   "drawn/in_file meterSig": [
+    3,
+    3
+   ],
+   "drawn/in_file graceGrp": [
+    2,
+    2
+   ],
+   "notes drawn with glyph / notes": [
+    33,
+    33
+   ],
+   "notes without pname: drawn / total": [
+    3,
+    3
+   ],
+   "inventory same/compared": {
+    "annot present": [
+     8,
+     8
+    ],
+    "annot/@endid": [
+     1,
+     1
+    ],
+    "annot/@plist": [
+     7,
+     7
+    ],
+    "annot/@startid": [
+     1,
+     1
+    ],
+    "annot/@type": [
+     8,
+     8
+    ],
+    "artic present": [
+     1,
+     1
+    ],
+    "artic/@artic": [
+     1,
+     1
+    ],
+    "breath present": [
+     1,
+     1
+    ],
+    "breath/@startid": [
+     1,
+     1
+    ],
+    "breath/@type": [
+     1,
+     1
+    ],
+    "choice count": [
+     2,
+     2
+    ],
+    "choice/@cert": [
+     2,
+     2
+    ],
+    "extMeta": [
+     7,
+     7
+    ],
+    "fermata present": [
+     2,
+     2
+    ],
+    "fermata/@startid": [
+     2,
+     2
+    ],
+    "graceGrp notes": [
+     2,
+     2
+    ],
+    "graceGrp/@attach": [
+     2,
+     2
+    ],
+    "graceGrp/@grace": [
+     2,
+     2
+    ],
+    "graceGrp/@type": [
+     2,
+     2
+    ],
+    "keySig/@pname": [
+     7,
+     7
+    ],
+    "measure count": [
+     7,
+     7
+    ],
+    "measure/@right": [
+     9,
+     9
+    ],
+    "meterSig/@count": [
+     3,
+     3
+    ],
+    "meterSig/@unit": [
+     3,
+     3
+    ],
+    "note/@accid.ges (derived)": [
+     30,
+     30
+    ],
+    "note/@deg": [
+     33,
+     33
+    ],
+    "note/@dur (derived)": [
+     30,
+     30
+    ],
+    "note/@oct (derived)": [
+     30,
+     30
+    ],
+    "note/@pname (derived)": [
+     30,
+     30
+    ],
+    "note/@type (printed tokens)": [
+     33,
+     33
+    ],
+    "notesStmt/annot (texts, unknown targets)": [
+     6,
+     6
+    ],
+    "projectDesc": [
+     7,
+     7
+    ],
+    "slur present": [
+     2,
+     2
+    ],
+    "slur/@endid": [
+     2,
+     2
+    ],
+    "slur/@startid": [
+     2,
+     2
+    ],
+    "staffDef/@lines": [
+     7,
+     7
+    ],
+    "staffDef/@lines.visible": [
+     7,
+     7
+    ],
+    "tie present": [
+     1,
+     1
+    ],
+    "tie/@endid": [
+     1,
+     1
+    ],
+    "tie/@startid": [
+     1,
+     1
+    ],
+    "trill present": [
+     4,
+     4
+    ],
+    "trill/@startid": [
+     4,
+     4
+    ],
+    "unclear count": [
+     5,
+     5
+    ],
+    "unclear/@cert": [
+     5,
+     5
+    ]
+   },
+   "reader same/compared": {
+    "anchor.accidental": [
+     30,
+     30
+    ],
+    "anchor.aug_dots": [
+     30,
+     30
+    ],
+    "anchor.bbox": [
+     30,
+     30
+    ],
+    "anchor.dashes": [
+     30,
+     30
+    ],
+    "anchor.digit": [
+     30,
+     30
+    ],
+    "anchor.dur": [
+     30,
+     30
+    ],
+    "anchor.id": [
+     30,
+     30
+    ],
+    "anchor.kind": [
+     30,
+     30
+    ],
+    "anchor.note": [
+     30,
+     30
+    ],
+    "anchor.octave_down": [
+     30,
+     30
+    ],
+    "anchor.octave_up": [
+     30,
+     30
+    ],
+    "anchor.order": [
+     7,
+     7
+    ],
+    "anchor.rel": [
+     30,
+     30
+    ],
+    "anchor.src": [
+     30,
+     30
+    ],
+    "anchor.underline": [
+     30,
+     30
+    ],
+    "boundary": [
+     7,
+     7
+    ],
+    "capabilities": [
+     7,
+     7
+    ],
+    "case.basis": [
+     12,
+     12
+    ],
+    "case.candidates": [
+     4,
+     4
+    ],
+    "case.gap": [
+     2,
+     2
+    ],
+    "case.grace": [
+     2,
+     2
+    ],
+    "case.grace.bbox": [
+     2,
+     2
+    ],
+    "case.header_text": [
+     5,
+     5
+    ],
+    "case.scope": [
+     4,
+     4
+    ],
+    "end_barline": [
+     7,
+     7
+    ],
+    "mark.note": [
+     6,
+     6
+    ],
+    "mark.src": [
+     6,
+     6
+    ],
+    "mark.target": [
+     6,
+     6
+    ],
+    "mark.type": [
+     6,
+     6
+    ],
+    "meter": [
+     7,
+     7
+    ],
+    "provenance": [
+     7,
+     7
+    ],
+    "review": [
+     7,
+     7
+    ],
+    "score_id": [
+     7,
+     7
+    ],
+    "side": [
+     7,
+     7
+    ],
+    "start_barline": [
+     7,
+     7
+    ],
+    "status": [
+     7,
+     7
+    ],
+    "tonic": [
+     7,
+     7
+    ]
+   },
+   "log messages (normalized)": {}
+  }
+ }
+}

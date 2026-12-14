@@ -1,0 +1,179 @@
+{
+ "purpose": "Chinese, XML special characters, ]]>, comment markup, multi-line, edge spaces, astral character; several texts around one anchor (its note, two marks, a scope, a candidate set); header text",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-text-edge",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 0,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": "气震音在小节后两拍"
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 2,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 2,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": "a < b & c > d \"q\" 's' ]]> <!-- x -->"
+   },
+   {
+    "id": "a3",
+    "kind": "note",
+    "digit": 3,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 4,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": "line one\nline two\t(tab)"
+   },
+   {
+    "id": "a4",
+    "kind": "note",
+    "digit": 4,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 5,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": "  leading and trailing spaces  "
+   },
+   {
+    "id": "a5",
+    "kind": "note",
+    "digit": 5,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 1,
+    "rel": 7,
+    "dur": "2",
+    "bbox": null,
+    "src": "",
+    "note": "😀 U+1F600 outside the BMP"
+   },
+   {
+    "id": "a6",
+    "kind": "note",
+    "digit": 6,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 9,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   }
+  ],
+  "boundaries": [
+   {
+    "left": "a2",
+    "right": "a3",
+    "type": "|"
+   },
+   {
+    "left": "a4",
+    "right": "a5",
+    "type": "|"
+   }
+  ],
+  "marks": [
+   {
+    "id": "m1",
+    "type": "trill",
+    "target": "a1",
+    "src": "",
+    "note": "trill text"
+   },
+   {
+    "id": "m2",
+    "type": "accent",
+    "target": "a1",
+    "src": "",
+    "note": "accent text"
+   },
+   {
+    "id": "m3",
+    "type": "叠音",
+    "target": "a2",
+    "src": "",
+    "note": "叠音：标记文字"
+   }
+  ],
+  "start_barline": null,
+  "end_barline": "|.",
+  "tonic": "C",
+  "meter": "2/4",
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": {
+  "schema": "jner-case-rel/0.1",
+  "score_id": "fx-text-edge",
+  "header_text": "1=C（C调曲笛 筒音作5）<header & text>",
+  "relations": [
+   {
+    "id": "s1",
+    "kind": "scope",
+    "type": "slur",
+    "start": "a1",
+    "end": "a2",
+    "cert": "high",
+    "basis": "scope on the same anchor as two marks and a note"
+   },
+   {
+    "id": "u1",
+    "kind": "attachment",
+    "type": "fermata",
+    "candidates": [
+     "a1",
+     "a2"
+    ],
+    "cert": "medium",
+    "basis": "candidate set including the same anchor"
+   }
+  ]
+ }
+}

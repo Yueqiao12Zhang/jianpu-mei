@@ -1,0 +1,903 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "kaoji-p0013",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 1,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "3/2",
+   "bbox": [
+    84.2,
+    874,
+    100.8,
+    900.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a2",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    145.2,
+    877.3,
+    158.4,
+    899.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1",
+   "bbox": [
+    204.8,
+    873.1,
+    218.1,
+    903.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a4",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1",
+   "bbox": [
+    243.3,
+    874.4,
+    259.9,
+    902.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a5",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 1,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 12,
+   "dur": "1",
+   "bbox": [
+    306.3,
+    880,
+    314.9,
+    901.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a6",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/2",
+   "bbox": [
+    344,
+    879.3,
+    357.3,
+    898.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a7",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    361.9,
+    880.6,
+    375.9,
+    898.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a8",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 9,
+   "dur": "2",
+   "bbox": [
+    398.4,
+    874.1,
+    415.6,
+    904.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a9",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1",
+   "bbox": [
+    498.5,
+    877.1,
+    514.4,
+    902.3
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a10",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    562.8,
+    879.3,
+    574.7,
+    901.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a11",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/2",
+   "bbox": [
+    581.4,
+    880,
+    595.3,
+    900.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a12",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1",
+   "bbox": [
+    618.5,
+    877.1,
+    634.4,
+    904.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a13",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    680.8,
+    880,
+    696,
+    899.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a14",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1/2",
+   "bbox": [
+    698,
+    882.6,
+    714.6,
+    899.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a15",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/2",
+   "bbox": [
+    736.5,
+    881.3,
+    748.4,
+    901.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a19",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/2",
+   "bbox": [
+    753.7,
+    880.6,
+    770.3,
+    901.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a18",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    795.5,
+    882.6,
+    809.4,
+    901.8
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a16",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    815.5,
+    881.6,
+    828.4,
+    901.3
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a17",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 2,
+   "dur": "2",
+   "bbox": [
+    848.5,
+    878.4,
+    865.7,
+    904.9
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a20",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1",
+   "bbox": [
+    86.2,
+    947.4,
+    101.4,
+    969.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a21",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1/2",
+   "bbox": [
+    141.5,
+    951.3,
+    153.9,
+    966.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a22",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    161.7,
+    948.9,
+    176,
+    968.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a23",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1",
+   "bbox": [
+    203.5,
+    944.7,
+    221.4,
+    974.5
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a24",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "1/2",
+   "bbox": [
+    242.7,
+    949.4,
+    256.6,
+    968.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a25",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 9,
+   "dur": "1/2",
+   "bbox": [
+    264.1,
+    949,
+    281,
+    968.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a26",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1",
+   "bbox": [
+    305.6,
+    944.3,
+    322.8,
+    974.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a27",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    342.7,
+    950.3,
+    356,
+    967
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a28",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1/2",
+   "bbox": [
+    361.3,
+    949.7,
+    376.8,
+    968.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a29",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": 0,
+   "dur": "2",
+   "bbox": [
+    397.7,
+    946.9,
+    415,
+    974.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a30",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 1,
+   "dashes": 0,
+   "rel": 7,
+   "dur": "3/2",
+   "bbox": [
+    498.5,
+    944.9,
+    516.4,
+    972.1
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a31",
+   "kind": "note",
+   "digit": 3,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 4,
+   "dur": "1/2",
+   "bbox": [
+    559.3,
+    949.6,
+    575.1,
+    969.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a32",
+   "kind": "note",
+   "digit": 2,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 2,
+   "dur": "1/2",
+   "bbox": [
+    623,
+    950.6,
+    635.3,
+    970.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a33",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/2",
+   "bbox": [
+    644.7,
+    950.5,
+    656.3,
+    970
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a34",
+   "kind": "note",
+   "digit": 6,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -3,
+   "dur": "1/2",
+   "bbox": [
+    678.7,
+    951,
+    695,
+    971.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a35",
+   "kind": "note",
+   "digit": 1,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 1,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": 0,
+   "dur": "1/2",
+   "bbox": [
+    698.6,
+    950.7,
+    713.8,
+    969.4
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a36",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 1,
+   "rel": -5,
+   "dur": "2",
+   "bbox": [
+    737.8,
+    950.2,
+    753.5,
+    973.2
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a37",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": -5,
+   "dur": "1",
+   "bbox": [
+    851.5,
+    951.3,
+    868.8,
+    973.6
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "id": "a38",
+   "kind": "rest",
+   "digit": 0,
+   "octave_up": 0,
+   "octave_down": 0,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 0,
+   "rel": null,
+   "dur": "1",
+   "bbox": [
+    888.3,
+    950.2,
+    903.5,
+    973.4
+   ],
+   "src": "",
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "left": "a2",
+   "right": "a3",
+   "type": "|"
+  },
+  {
+   "left": "a4",
+   "right": "a5",
+   "type": "|"
+  },
+  {
+   "left": "a7",
+   "right": "a8",
+   "type": "|"
+  },
+  {
+   "left": "a8",
+   "right": "a9",
+   "type": "|"
+  },
+  {
+   "left": "a11",
+   "right": "a12",
+   "type": "|"
+  },
+  {
+   "left": "a14",
+   "right": "a15",
+   "type": "|"
+  },
+  {
+   "left": "a16",
+   "right": "a17",
+   "type": "|"
+  },
+  {
+   "left": "a17",
+   "right": "a20",
+   "type": "|"
+  },
+  {
+   "left": "a22",
+   "right": "a23",
+   "type": "|"
+  },
+  {
+   "left": "a25",
+   "right": "a26",
+   "type": "|"
+  },
+  {
+   "left": "a28",
+   "right": "a29",
+   "type": "|"
+  },
+  {
+   "left": "a29",
+   "right": "a30",
+   "type": "|"
+  },
+  {
+   "left": "a31",
+   "right": "a32",
+   "type": "|"
+  },
+  {
+   "left": "a35",
+   "right": "a36",
+   "type": "|"
+  },
+  {
+   "left": "a36",
+   "right": "a37",
+   "type": "|"
+  }
+ ],
+ "marks": [],
+ "start_barline": null,
+ "end_barline": "|.",
+ "tonic": "F",
+ "meter": "2/4",
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation of a scanned page",
+  "source_book": "《中国笛子考级曲集》",
+  "pdf_page": 13,
+  "page_tags_dpi": 93,
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-11-13T15:58:55"
+ }
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>madi-p0187</title>
+   </titleStmt>
+   <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.note" plist="#m4">上波音：本音–上方音–本音一次</annot>
+    <annot type="jp.text.header">1=C（C调曲笛 筒音作5）</annot>
+   </notesStmt>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation of a scanned page", "source_book": "笛子基础教程-马迪-单册分级", "pdf_page": 187, "page_tags_dpi": 274, "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-12-03T16:48:37"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="1264" uly="2675" lrx="1290" lry="2716" />
+    <zone xml:id="z-a2" ulx="1305" uly="2671" lrx="1331" lry="2717" />
+    <zone xml:id="z-a3" ulx="1328" uly="2671" lrx="1356" lry="2718" />
+    <zone xml:id="z-a4" ulx="1390" uly="2670" lrx="1416" lry="2715" />
+    <zone xml:id="z-a5" ulx="1434" uly="2671" lrx="1462" lry="2715" />
+    <zone xml:id="z-a6" ulx="1517" uly="2669" lrx="1551" lry="2718" />
+    <zone xml:id="z-a7" ulx="1566" uly="2670" lrx="1593" lry="2717" />
+    <zone xml:id="z-a8" ulx="1649" uly="2669" lrx="1676" lry="2716" />
+    <zone xml:id="z-a9" ulx="1692" uly="2669" lrx="1721" lry="2717" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false">
+        <keySig pname="c" />
+        <meterSig count="4" unit="4" />
+       </staffDef>
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="3" pname="e" oct="5" accid.ges="n" dur="8" dots="1" facs="#z-a1" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.1 jp.dash.0">
+          <artic xml:id="m2" artic="acc" />
+         </note>
+         <note xml:id="a2" deg="3" pname="e" oct="5" accid.ges="n" dur="32" facs="#z-a2" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.3 jp.aug.0 jp.dash.0" />
+         <note xml:id="a3" deg="3" pname="e" oct="5" accid.ges="n" dur="32" facs="#z-a3" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.3 jp.aug.0 jp.dash.0" />
+         <note xml:id="a4" deg="3" pname="e" oct="5" accid.ges="n" dur="8" facs="#z-a4" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a5" deg="3" pname="e" oct="5" accid.ges="n" dur="8" facs="#z-a5" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a6" deg="3" pname="e" oct="5" accid.ges="n" dur="8" facs="#z-a6" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a7" deg="5" pname="g" oct="5" accid.ges="n" dur="8" facs="#z-a7" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a8" deg="4" pname="f" oct="5" accid.ges="n" dur="8" facs="#z-a8" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a9" deg="2" pname="d" oct="5" accid.ges="n" dur="8" facs="#z-a9" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="m1" plist="#a5" type="jp.mark.打音 jp.target.single" />
+       <annot xml:id="m3" plist="#a6" type="jp.mark.打音 jp.target.single" />
+       <mordent xml:id="m4" startid="#a7" staff="1" form="upper" type="jp.mark.prall" />
+       <annot xml:id="m5" plist="#a1" type="jp.mark.f jp.target.single" />
+       <breath xml:id="b1" startid="#a6" staff="1" type="jp.gap.after" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

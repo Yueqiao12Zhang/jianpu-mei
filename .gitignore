@@ -1,0 +1,8 @@
+# downloaded by schema/fetch_tools.sh (not redistributed)
+/schema/mei-all.rng
+/tools/
+# local environment and scratch output of the reproduction commands
+/.venv/
+/build/
+__pycache__/
+.pytest_cache/

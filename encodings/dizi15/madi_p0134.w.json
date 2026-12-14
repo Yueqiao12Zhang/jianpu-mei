@@ -1,0 +1,55 @@
+{
+ "schema": "jner-w/0.1",
+ "score_id": "p0134",
+ "side": "reference",
+ "anchors": [
+  {
+   "id": "a1",
+   "kind": "note",
+   "digit": 5,
+   "octave_up": 0,
+   "octave_down": 1,
+   "accidental": "none",
+   "underline": 0,
+   "aug_dots": 0,
+   "dashes": 3,
+   "rel": -5,
+   "dur": "2",
+   "bbox": [
+    548.8,
+    2238.3,
+    581.4,
+    2284.9
+   ],
+   "src": "",
+   "note": "气震音在小节后两拍"
+  }
+ ],
+ "boundaries": [],
+ "marks": [
+  {
+   "id": "m1",
+   "type": "气震音",
+   "target": "a1",
+   "src": "",
+   "note": ""
+  }
+ ],
+ "start_barline": null,
+ "end_barline": "|",
+ "tonic": null,
+ "meter": null,
+ "capabilities": {},
+ "status": {},
+ "provenance": {
+  "material": "hand annotation",
+  "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"
+ },
+ "review": {
+  "status": "checked",
+  "checked_by": "anonymous",
+  "disputes": [],
+  "notes": "",
+  "checked_at": "2026-11-27T15:51:46"
+ }
+}

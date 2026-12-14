@@ -1,0 +1,51 @@
+# Anonymity check
+
+Run on 2026-12-13 over every file of this folder that git will see (237 files including this one; `.venv/`, `tools/`,
+`build/` and the downloaded `schema/mei-all.rng` are excluded by `.gitignore`), both file contents and file names,
+case-insensitive. **The words themselves are not listed here, because listing them would identify the authors**;
+the author holds the list.
+
+## What was changed (in the release copies only; the working files are unchanged)
+
+| Where | Change |
+|---|---|
+| `review.checked_by`, `review.disputes[].by`, `source.json` `added_by` (every key `by` or `*_by`) | replaced by `"anonymous"` (W JSON, and therefore the `extMeta` of every MEI file) |
+| `provenance.image`, `provenance.label_jly`, `source.json` `page_image` | removed (paths to internal files not in the release) |
+| `provenance.source_pdf`, `dizi_marks.json` `source.pdf` | replaced by the book title (`source_book` / `book`), without the local path |
+| `dizi_marks.json` `source.image_note` | rewritten: crops not distributed |
+| example `note-rest`: `provenance.spec` | a pointer to an internal planning file replaced by "hand-authored: one note and one rest" |
+| one code comment (`src/jianpu_eval/jner/adapters.py`) | a local folder name removed |
+| program outputs in `results/` | the absolute path of the folder removed |
+
+After the change every MEI file was written again from the anonymized source records, validated in all four layers
+and read back against those records (`README.md`, "Results of this release"): 92/92 valid, 0 undeclared
+differences.
+
+## Scan: identifying terms (all must be 0)
+
+| Category | Hits |
+|---|---:|
+| author's name: given name and surname in Latin script, both orders | 0 |
+| author's surname in Chinese characters | 0 |
+| author's e-mail address and its domain | 0 |
+| user name on the other machine where the work was done | 0 |
+| university name; laboratory names; research centre and faculty names; city and province | 0 |
+| course code and number; the Chinese word for "course" | 0 |
+| the word for the thesis advisor (English and Chinese); the laboratory director's names | 0 |
+| local user name; computer and host names | 0 |
+| name of the file-synchronization software | 0 |
+| name of the working repository | 0 |
+| absolute paths (macOS and Linux home folders, temporary and system folders) | 0 |
+| GitHub user names of the two cited recognizer repositories | 0 |
+
+The author's Chinese given name, the advisor's name and the author's GitHub user name were not available to
+the scan; the author searched the folder for them on 2026-12-13 and found 0 hits.
+
+## Informational (not identifying, left as they are)
+
+- 33 references to internal decision numbers (a "D" and a number) and 6 to internal file names, in code comments, the
+  Schematron header comment, the vocabulary notes and a copied report. They name working documents that are not
+  in the release; they do not identify anyone.
+- 340 mentions of working-repository folders (`experiments/`, `docs/`, `data/`, `scripts/`, `projects/`) in
+  docstrings, comments and copied reports. Relative paths only.
+- The annotator's free-text notes in the encodings (mostly Chinese) were read; they contain no names.

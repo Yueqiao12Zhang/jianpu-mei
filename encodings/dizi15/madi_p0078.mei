@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>p0078</title>
+   </titleStmt>
+   <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.note" plist="#a1">三吐</annot>
+    <annot type="jp.text.note" plist="#a2">三吐</annot>
+    <annot type="jp.text.note" plist="#a3">三吐</annot>
+    <annot type="jp.text.note" plist="#a4">三吐</annot>
+    <annot type="jp.text.note" plist="#a5">三吐</annot>
+    <annot type="jp.text.note" plist="#a6">三吐</annot>
+   </notesStmt>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation", "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-11-27T15:59:25"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="126" uly="2102" lrx="153" lry="2147" />
+    <zone xml:id="z-a2" ulx="165" uly="2100" lrx="192" lry="2149" />
+    <zone xml:id="z-a3" ulx="190" uly="2109" lrx="217" lry="2146" />
+    <zone xml:id="z-a4" ulx="239" uly="2105" lrx="267" lry="2146" />
+    <zone xml:id="z-a5" ulx="282" uly="2110" lrx="307" lry="2148" />
+    <zone xml:id="z-a6" ulx="306" uly="2108" lrx="330" lry="2147" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false" />
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="6" dur="8" facs="#z-a1" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a2" deg="6" dur="16" facs="#z-a2" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.2 jp.aug.0 jp.dash.0" />
+         <note xml:id="a3" deg="6" dur="16" facs="#z-a3" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.2 jp.aug.0 jp.dash.0" />
+         <note xml:id="a4" deg="6" dur="8" facs="#z-a4" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <note xml:id="a5" deg="6" dur="16" facs="#z-a5" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.2 jp.aug.0 jp.dash.0" />
+         <note xml:id="a6" deg="6" dur="16" facs="#z-a6" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.2 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="m7" plist="#a1" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m8" plist="#a2" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m9" plist="#a3" type="jp.mark.K jp.target.single" />
+       <annot xml:id="m10" plist="#a4" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m11" plist="#a5" type="jp.mark.T jp.target.single" />
+       <annot xml:id="m6" plist="#a6" type="jp.mark.K jp.target.single" />
+       <breath xml:id="b1" startid="#a1" staff="1" type="jp.gap.after" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

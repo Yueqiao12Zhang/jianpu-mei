@@ -1,0 +1,164 @@
+"""Check every number in the paper against the files of this release.
+
+    python src/repro/paper_numbers.py            # reads results/ and encodings/; exit 1 if any number differs
+    python src/repro/paper_numbers.py --build    # the same, but reads the freshly reproduced build/ outputs
+                                                 # (build/roundtrip, build/profile_check, build/dizi_case,
+                                                 # build/verovio) where they exist
+
+PAPER_NUMBERS.md says where each number comes from and which command reproduces it.
+"""
+
+import csv
+import json
+import sys
+import xml.etree.ElementTree as ET
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+RES = ROOT / "results"
+MEI = "{http://www.music-encoding.org/ns/mei}"
+rows, bad = [], []
+
+
+def src(name):
+    """results/<name>, or build/<name> with --build when it exists."""
+    if "--build" in sys.argv and (ROOT / "build" / name).exists():
+        return ROOT / "build" / name
+    return RES / name
+
+
+def check(where, paper, value, source):
+    ok = str(paper) == str(value)
+    rows.append((where, str(paper), str(value), "ok" if ok else "DIFFERS", source))
+    if not ok:
+        bad.append(where)
+
+
+def main():
+    # Figure 1: audit case T04 (reference dev10-07 against one recognizer's output)
+    t = json.load(open(RES / "fig1/T04_metrics.json", encoding="utf-8"))["metrics"]
+    f = "results/fig1/T04_metrics.json"
+    check("Fig. 1 EER", "0/10", "{}/{}".format(*t["EER"]), f)
+    check("Fig. 1 JNER", "5/(27+22)", f"{t['FP'] + t['FN']}/({t['N_G']}+{t['N_P']})", f)
+    check("Fig. 1 OMR-NED", "32/40", "{}/{}".format(*t["OMR_NED"]), f)
+    g = t["groups"]
+    check("Fig. 1: 27 = digits + octave dots + dashes + inner barlines", "27 = 10 + 10 + 2 + 5",
+          f"{t['N_G']} = {g['digit']['N_G']} + {g['octave']['N_G']} + {g['rhythm']['N_G']} + {g['boundary']['N_G']}", f)
+
+    # N1: six real outputs against the annotator's locked labels
+    n1 = json.load(open(RES / "n1/summary.json", encoding="utf-8"))
+    f = "results/n1/summary.json"
+    p = n1["totals"]["alignment_pairs"]
+    check("N1 note correspondence", "81/83", f"{p['TP']}/{p['TP'] + p['FN']}", f)
+    tk = n1["totals"]["tokens_end_to_end"]["all"]
+    check("N1 annotator's errors found", "60/62", f"{tk['TP']}/{tk['TP'] + tk['FN']}", f)
+    check("N1 further reports (JNER only)", "57", tk["FP"], f)
+    ca = n1["totals"]["category_accuracy"]
+    check("N1 'the kind of every shared error'", "61/61", f"{ca['same_category']}/{ca['location_matched_tokens']}", f)
+    extra = Counter()
+    for s in n1["samples"]:
+        for r in s["token_rows"]:
+            if r["jner"] > r["human"]:
+                reason = next(iter(r.get("jner_reason") or {"?": 0}))
+                extra[(s["id"], r["side"], r["category"], reason)] += r["jner"] - r["human"]
+    dropped = sum(v for (i, side, c, why), v in extra.items() if why == "anchor_missing")
+    rules = extra[("N1-01", "FN", "dash", "missing")] + extra[("N1-01", "FP", "digit", "anchor_extra")]
+    check("N1 units of dropped notes", "47", dropped, f + " (token_rows, reason anchor_missing)")
+    check("N1 'the other ten'", "8 + 2", f"{sum(extra.values()) - dropped - rules} + {rules}",
+          f + "; classes in results/n1/report.md §4")
+
+    # Dizi: 92 technique annotations in 15 excerpts (from the inputs themselves)
+    enc = ROOT / "encodings" / "dizi15"
+    kinds = Counter()
+    for w in sorted(enc.glob("*.w.json")):
+        kinds["mark"] += len(json.load(open(w, encoding="utf-8"))["marks"])
+        c = w.with_name(w.name.replace(".w.json", ".case.json"))
+        if c.exists():
+            kinds.update(r["kind"] for r in json.load(open(c, encoding="utf-8"))["relations"])
+    f = "encodings/dizi15/*.w.json, *.case.json"
+    check("Dizi excerpts", "15", len(list(enc.glob("*.w.json"))), f)
+    check("Dizi 92 = one note + spans + grace groups + between notes", "92 = 51 + 23 + 7 + 11",
+          f"{sum(kinds.values())} = {kinds['mark']} + {kinds['scope']} + {kinds['grace']} + {kinds['gap']}", f)
+    inv = list(csv.DictReader(open(src("dizi_case") / "inventory_types.csv", encoding="utf-8")))
+    names = {r["type"] for r in inv}
+    in_vocab = {r["type"] for r in inv if r["in_vocabulary"] == "True"}
+    f = f"{src('dizi_case').relative_to(ROOT)}/inventory_types.csv"
+    check("Dizi: kaoji legend covers 19 of 26 sign types", "19/26", f"{len(in_vocab)}/{len(names)}", f)
+    check("(pairs, recording kind × type, as in the case-study report)", "20/27",
+          f"{sum(r['in_vocabulary'] == 'True' for r in inv)}/{len(inv)}", f)
+    native, annot = Counter(), 0
+    for m in sorted(enc.glob("*.mei")):
+        for e in ET.parse(m).getroot().iter():
+            tag = e.tag.replace(MEI, "")
+            toks = (e.get("type") or "").split()
+            if tag in ("slur", "tie", "breath", "graceGrp", "trill", "mordent", "artic", "fermata"):
+                native[tag] += 1
+            elif tag == "annot" and any(x.startswith(("jp.mark.", "jp.scope.")) for x in toks):
+                annot += 1
+    check("Dizi annotations as MEI elements / as annot", "37/55", f"{sum(native.values())}/{annot}",
+          "encodings/dizi15/*.mei (" + ", ".join(f"{k} {v}" for k, v in sorted(native.items())) + ")")
+
+    # 248 controlled technique errors
+    pert = [r for r in csv.DictReader(open(src("dizi_case") / "perturbations.csv", encoding="utf-8"))
+            if r["family"] != "core_digit"]
+    f = f"{src('dizi_case').relative_to(ROOT)}/perturbations.csv"
+    single = [r for r in pert if r["family"].startswith("mark_")]
+    multi = [r for r in pert if not r["family"].startswith("mark_")]
+    check("Technique errors = single-note + spans/grace/breaths", "248 = 143 + 105",
+          f"{len(pert)} = {len(single)} + {len(multi)}", f)
+    seen = lambda r, k: float(r[k]) > 0  # noqa: E731
+    check("Note comparison (JNER core / EER) catches", "0 of 248",
+          f"{sum(seen(r, 'jner_core_edits') or seen(r, 'eer_edits') for r in pert)} of {len(pert)}", f)
+    check("Converted comparison (OMR-NED) catches ('almost all' missed)", "6 of 248",
+          f"{sum(seen(r, 'omr_ned_cost') for r in pert)} of {len(pert)}", f)
+    check("Technique signs note by note: single-note / others caught", "143 / 0",
+          f"{sum(seen(r, 'jner_dizi_edits') for r in single)} / {sum(seen(r, 'jner_dizi_edits') for r in multi)}", f)
+    rel = [k for k in pert[0] if k.startswith("rel_")]
+    check("Type + encoded target or endpoints catches", "248",
+          sum(seen(r, "joint_fp_fn") or any(seen(r, k) for k in rel) for r in pert), f)
+
+    # Round trip
+    rt = json.load(open(src("roundtrip") / "summary.json", encoding="utf-8"))["by_group"]
+    f = f"{src('roundtrip').relative_to(ROOT)}/summary.json"
+    for g, n in (("dizi", 15), ("gt30", 30)):
+        b = rt[g]
+        check(f"Round trip {g}: files passing RNG + MEI Schematron (0 warnings)", f"{n}/{n}",
+              f"{min(b['rng_pass'], b['subset_pass'], b['full_pass'])}/{b['files']}", f)
+        check(f"Round trip {g}: undeclared differences", "0", len(b["DIFF"]), f)
+    check("Round trip dizi: declared losses (paper: boxes; relative pitches without 1=)",
+          "bbox, grace bbox, rel not written",
+          ", ".join(sorted(k.split(" (")[0].replace("bbox rounded outward to integer pixels", "bbox")
+                           .replace("grace bbox", "grace bbox").replace("rel not written", "rel not written")
+                           for k in rt["dizi"]["declared"])), f)
+    check("Round trip gt30: declared losses (paper: 'So did the 30')", "bbox, src not carried",
+          ", ".join(sorted(k.replace("bbox rounded outward to integer pixels", "bbox") for k in rt["gt30"]["declared"])),
+          f + " — gt30 has no rel loss but loses src tokens; see PAPER_NUMBERS.md")
+    check("Files in the round trip", "45", rt["dizi"]["files"] + rt["gt30"]["files"], f)
+
+    # Verovio
+    v = json.load(open(src("verovio") / "summary.json", encoding="utf-8"))
+    f = f"{src('verovio').relative_to(ROOT)}/summary.json"
+    check("Verovio version", "6.4.1", v["verovio"].split("-")[0], f)
+    s = [v["sets"][f"C1_default/{k}"] for k in ("dizi15", "gt30")]
+    check("Verovio: files loaded without a log line", "45", sum(x["loaded"] for x in s) - sum(x["files_with_log"] for x in s), f)
+    check("Verovio: export read back with every value", "45", sum(x["reader_ok"] for x in s), f)
+
+    # Profile Schematron (task A)
+    pc = json.load(open(src("profile_check") / "results.json", encoding="utf-8"))["groups"]
+    f = f"{src('profile_check').relative_to(ROOT)}/results.json"
+    n = sum(b["files"] for b in pc.values())
+    check("Profile Schematron: files passing all four layers", f"{n}/{n}", f"{sum(b['pass_all'] for b in pc.values())}/{n}", f)
+    check("Profile Schematron: errors + warnings", "0", sum(b[f"{k}_{e}"] for b in pc.values()
+                                                          for k in ("rng", "sch_subset", "sch_full", "sch_profile")
+                                                          for e in ("errors", "warnings")), f)
+
+    w = [max(len(r[i]) for r in rows) for i in range(4)]
+    for r in rows:
+        print(f"{r[3]:8} {r[0]:<{w[0]}}  paper {r[1]:<{w[1]}}  here {r[2]:<{w[2]}}  [{r[4]}]")
+    print(f"\n{len(rows) - len(bad)}/{len(rows)} numbers agree" + (f"; differ: {bad}" if bad else ""))
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

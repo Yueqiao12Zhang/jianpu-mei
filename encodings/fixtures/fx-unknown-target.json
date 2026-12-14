@@ -1,0 +1,78 @@
+{
+ "purpose": "marks with target unknown (W null target) that carry a note",
+ "w": {
+  "schema": "jner-w/0.1",
+  "score_id": "fx-unknown-target",
+  "side": "reference",
+  "anchors": [
+   {
+    "id": "a1",
+    "kind": "note",
+    "digit": 1,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 0,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   },
+   {
+    "id": "a2",
+    "kind": "note",
+    "digit": 2,
+    "octave_up": 0,
+    "octave_down": 0,
+    "accidental": "none",
+    "underline": 0,
+    "aug_dots": 0,
+    "dashes": 0,
+    "rel": 2,
+    "dur": "1",
+    "bbox": null,
+    "src": "",
+    "note": ""
+   }
+  ],
+  "boundaries": [],
+  "marks": [
+   {
+    "id": "m1",
+    "type": "trill",
+    "target": "a1",
+    "src": "",
+    "note": "review tool"
+   },
+   {
+    "id": "m9",
+    "type": "fermata",
+    "target": null,
+    "src": "",
+    "note": "fermata seen above the system, target unknown"
+   },
+   {
+    "id": "m10",
+    "type": "气震音",
+    "target": null,
+    "src": "",
+    "note": "气震音 printed in the margin"
+   }
+  ],
+  "start_barline": null,
+  "end_barline": null,
+  "tonic": "C",
+  "meter": null,
+  "capabilities": {},
+  "status": {},
+  "provenance": {
+   "material_type": "hand_authored_fixture",
+   "experiment": "mei_extension_v01"
+  },
+  "review": {}
+ },
+ "case": null
+}
