@@ -21,6 +21,10 @@ The fixed conversion uses music21 10.5.0 and musicdiff 5.2 with DecoratedNotesAn
 
 Run `.venv/bin/python -B revision/sign_counts.py` to check both denominators and change only the Figure 1 reference tonic from C to D in memory. The 27 signs still match and JNER is zero. The test holds the written notes and derived relative pitches fixed. No input record is overwritten.
 
+### Bounding boxes and source tokens
+
+Run `.venv/bin/python -B revision/box_counts.py` to count, per box, what the MEI export changed in the 15 excerpts and 30 references (fixtures excluded). It finds 612 bounding boxes rounded outward (457 reference notes, 148 dizi notes, 7 grace notes) and 515 omitted source tokens (457 note and 58 mark tokens in the references). The round-trip summaries in results/roundtrip count changed records instead. They give 6 grace-group records, and one of them (madi_p0135, g1) holds two boxes, so 611 records contain 612 boxes. The script only reads results/roundtrip/roundtrip_rows.csv.
+
 For alignment, 81 event pairs belong to both sets of 83. For the error audit, one unit has a side (reference omission or prediction insertion), category, and location. A substitution contributes one unit on each side. Multiset intersection gives 60 shared units, 57 additional reports, and two missed labels. The locked labels remain unchanged after attributing disagreements. The post hoc classification by the metric designer provides no independent estimate of correctness. The post hoc classifications and all six lines are in [the audit](../results/n1/n1.md).
 
 ## Revision 1 of the held-note example
