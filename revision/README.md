@@ -15,6 +15,12 @@ diff -u revision/audit.csv build/audit.csv
 
 The Renaissance runs used commit eac23f5 and a 0.70 digit threshold. See the provenance in each output. Figure 1 uses dev10-07, outside the six-output audit. It redraws the two written records with the header and outer barlines suppressed. Our music21 conversion in src/jianpu_eval/jner/baselines.py retains the supplied measure boundaries. Changing that conversion can change OMR-NED. The same file names the information lost during conversion.
 
+### Symbol counts and a header-only change
+
+The fixed conversion uses music21 10.5.0 and musicdiff 5.2 with DecoratedNotesAndRests and Barlines. The printed barlines separate six reference measures. The prediction has one measure. In this example, musicdiff ignores plain, unadorned regular barlines at measure boundaries as separate symbols (see M21Utils in m21utils.py). Each converted note contributes one pitch unit and one notehead unit (AnnNote.notation_size in annotation.py). Both lines have ten such notes. The five inserted measures contain eight notes in total and cost 16. Deleting eight predicted notes costs another 16. This gives 32/(20+20). JNER counts the five internal barlines directly.
+
+Run `.venv/bin/python -B revision/sign_counts.py` to check both denominators and change only the Figure 1 reference tonic from C to D in memory. The 27 signs still match and JNER is zero. The test holds the written notes and derived relative pitches fixed. No input record is overwritten.
+
 For alignment, 81 event pairs belong to both sets of 83. For the error audit, one unit has a side (reference omission or prediction insertion), category, and location. A substitution contributes one unit on each side. Multiset intersection gives 60 shared units, 57 additional reports, and two missed labels. The locked labels remain unchanged after attributing disagreements. The post hoc classification by the metric designer provides no independent estimate of correctness. The post hoc classifications and all six lines are in [the audit](../results/n1/n1.md).
 
 ## Revision 1 of the held-note example

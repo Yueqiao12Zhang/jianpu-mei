@@ -2,7 +2,7 @@
 
 Anonymous review materials for MEC 2027. The archived jp-mei/0.3 data and its 37 numerical checks are unchanged. The following additions document the revised manuscript.
 
-- [Revision guide](revision/README.md) covers the manuscript's [Table 1](revision/audit.csv), [corrected duration](revision/recorded/madi_p0134.mei), [timed example](revision/recorded/timed.mei), and the three placement tests. For replication of the original results, use the frozen encodings. For the corrected exercise use revision/recorded.
+- [Revision guide](revision/README.md) covers the manuscript's [Table 1](revision/audit.csv), [corrected duration](revision/recorded/madi_p0134.mei), [timed example](revision/recorded/timed.mei), and the three placement tests. [Figure 1 checks](revision/sign_counts.py) verify the musicdiff denominators and the effect of changing only the tonic header. For replication of the original results, use the frozen encodings. For the corrected exercise use revision/recorded.
 - [Technique coverage](results/additional/table1.csv) gives the cumulative detection counts for the 247 controlled changes. The script excludes 15 digit controls. An optional first argument selects a regenerated perturbations CSV.
 - [Paired tests](positions/README.md) compare two choices of image regions for each of two held notes. The first two pairs are reused in revision/check.py with an additional onset test. The additional timing pair and exploratory encodings are documented separately.
 - [Technique inventory](TECHNIQUES.md) covers 25 types, 26 type–target combinations and 91 annotations.
@@ -97,7 +97,7 @@ $PY src/repro/n1.py                                  # six real outputs: 81/83, 
 $PY src/repro/case_study.py --out build/dizi_case    # 91 technique annotations, 19/25, the 247 controlled errors
 $PY src/repro/verovio_check.py --out build/verovio   # Verovio 6.4.1: load, render, export, read back
 $PY src/repro/verovio_annot_score.py                 # what Verovio draws for the 54 technique annots
-$PY src/repro/paper_numbers.py --build               # every number in the paper, checked (37/37)
+$PY src/repro/paper_numbers.py --build               # archived numerical checks (37/37)
 ```
 
 `paper_numbers.py` without `--build` checks the same numbers against `results/`. `PAPER_NUMBERS.md` lists each
