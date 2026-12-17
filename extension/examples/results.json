@@ -1,0 +1,803 @@
+{
+  "note": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 29,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "plist": "#n1",
+        "staff": "1"
+      }
+    },
+    "verovio": {
+      "version": "6.4.1-fbe8f46",
+      "loaded": true,
+      "pages": 1,
+      "returncode": 0,
+      "log": []
+    },
+    "export": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "plist": "#n1",
+        "staff": "1"
+      }
+    },
+    "version": "6.0-dev",
+    "changed": [],
+    "svg_descendants": {
+      "v1": [
+        "desc"
+      ]
+    }
+  },
+  "time": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 29,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      }
+    },
+    "verovio": {
+      "version": "6.4.1-fbe8f46",
+      "loaded": true,
+      "pages": 1,
+      "returncode": 0,
+      "log": []
+    },
+    "export": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      }
+    },
+    "version": "6.0-dev",
+    "changed": [],
+    "svg_descendants": {
+      "v1": [
+        "desc"
+      ]
+    }
+  },
+  "regions": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 35,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#n1",
+        "staff": "1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      }
+    },
+    "verovio": {
+      "version": "6.4.1-fbe8f46",
+      "loaded": true,
+      "pages": 1,
+      "returncode": 0,
+      "log": []
+    },
+    "export": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#n1",
+        "staff": "1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      }
+    },
+    "version": "6.0-dev",
+    "changed": [],
+    "svg_descendants": {
+      "v1": [
+        "desc"
+      ]
+    }
+  },
+  "combined": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 35,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      }
+    },
+    "verovio": {
+      "version": "6.4.1-fbe8f46",
+      "loaded": true,
+      "pages": 1,
+      "returncode": 0,
+      "log": []
+    },
+    "export": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      }
+    },
+    "version": "6.0-dev",
+    "changed": [],
+    "svg_descendants": {
+      "v1": [
+        "desc"
+      ]
+    }
+  },
+  "zones": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 36,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "facs": "#z1 #z2 #z3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "n": "1",
+        "type": "extension dash",
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "n": "2",
+        "type": "extension wave",
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "n": "3",
+        "type": "extension wave",
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      }
+    },
+    "fixture_checks_failed": [],
+    "verovio": {
+      "version": "6.4.1-fbe8f46",
+      "loaded": true,
+      "pages": 1,
+      "returncode": 0,
+      "log": []
+    },
+    "export": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "facs": "#z1 #z2 #z3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "type": "extension dash",
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "type": "extension wave",
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "type": "extension wave",
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      }
+    },
+    "version": "6.0-dev",
+    "changed": [
+      "z1/@n",
+      "z2/@n",
+      "z3/@n"
+    ],
+    "export_checks_failed": [
+      "zone label 1",
+      "zone label 2",
+      "zone label 3"
+    ],
+    "svg_descendants": {
+      "v1": [
+        "desc"
+      ]
+    }
+  },
+  "positions": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 47,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#p2 #p3",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      },
+      "p1": {
+        "n": "1",
+        "type": "extension dash",
+        "facs": "#z1",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "2"
+      },
+      "p2": {
+        "n": "2",
+        "type": "extension wave",
+        "facs": "#z2",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3"
+      },
+      "p3": {
+        "n": "3",
+        "type": "extension wave",
+        "facs": "#z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "4"
+      }
+    },
+    "fixture_checks_failed": [],
+    "verovio": {
+      "version": "6.4.1-fbe8f46",
+      "loaded": true,
+      "pages": 1,
+      "returncode": 0,
+      "log": []
+    },
+    "export": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#p2 #p3",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      },
+      "p1": {
+        "n": "1",
+        "type": "extension dash",
+        "facs": "#z1",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "2"
+      },
+      "p2": {
+        "n": "2",
+        "type": "extension wave",
+        "facs": "#z2",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3"
+      },
+      "p3": {
+        "n": "3",
+        "type": "extension wave",
+        "facs": "#z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "4"
+      }
+    },
+    "version": "6.0-dev",
+    "changed": [],
+    "export_checks_failed": [],
+    "svg_descendants": {
+      "p1": [
+        "desc"
+      ],
+      "p2": [
+        "desc"
+      ],
+      "p3": [
+        "desc"
+      ],
+      "v1": [
+        "desc"
+      ]
+    }
+  },
+  "early": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 47,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#p2 #p3",
+        "staff": "1",
+        "tstamp": "2",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      },
+      "p1": {
+        "n": "1",
+        "type": "extension dash",
+        "facs": "#z1",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "2"
+      },
+      "p2": {
+        "n": "2",
+        "type": "extension wave",
+        "facs": "#z2",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3"
+      },
+      "p3": {
+        "n": "3",
+        "type": "extension wave",
+        "facs": "#z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "4"
+      }
+    },
+    "fixture_checks_failed": [
+      "interval"
+    ]
+  },
+  "mislinked": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [],
+      "fired_rules": 47,
+      "failed_ids": []
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#p1 #p2",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      },
+      "p1": {
+        "n": "1",
+        "type": "extension dash",
+        "facs": "#z1",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "2"
+      },
+      "p2": {
+        "n": "2",
+        "type": "extension wave",
+        "facs": "#z2",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3"
+      },
+      "p3": {
+        "n": "3",
+        "type": "extension wave",
+        "facs": "#z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "4"
+      }
+    },
+    "fixture_checks_failed": [
+      "technique targets"
+    ]
+  },
+  "dangling": {
+    "rng": [],
+    "schematron": {
+      "errors": [],
+      "warnings": [
+        "/Q{http://www.music-encoding.org/ns/mei}mei[1]/Q{http://www.music-encoding.org/ns/mei}music[1]/Q{http://www.music-encoding.org/ns/mei}body[1]/Q{http://www.music-encoding.org/ns/mei}mdiv[1]/Q{http://www.music-encoding.org/ns/mei}score[1]/Q{http://www.music-encoding.org/ns/mei}section[1]/Q{http://www.music-encoding.org/ns/mei}measure[1]/Q{http://www.music-encoding.org/ns/mei}annot[4]/@Q{}plist: Each value in @plist should correspond to the @xml:id attribute of an element. [every $i in tokenize(., '\\s+') satisfies substring($i,2)=//mei:*/@xml:id]"
+      ],
+      "fired_rules": 47,
+      "failed_ids": [
+        null
+      ]
+    },
+    "input": {
+      "meter": {
+        "count": "4",
+        "unit": "4"
+      },
+      "n1": {
+        "type": "jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3",
+        "dur": "1",
+        "deg": "5"
+      },
+      "v1": {
+        "type": "breath-vibrato",
+        "facs": "#z2 #z3",
+        "plist": "#p2 #bad",
+        "staff": "1",
+        "tstamp": "3",
+        "tstamp2": "1m+1"
+      },
+      "z1": {
+        "ulx": "638",
+        "uly": "2256",
+        "lrx": "671",
+        "lry": "2271"
+      },
+      "z2": {
+        "ulx": "722",
+        "uly": "2253",
+        "lrx": "758",
+        "lry": "2275"
+      },
+      "z3": {
+        "ulx": "810",
+        "uly": "2253",
+        "lrx": "847",
+        "lry": "2275"
+      },
+      "p1": {
+        "n": "1",
+        "type": "extension dash",
+        "facs": "#z1",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "2"
+      },
+      "p2": {
+        "n": "2",
+        "type": "extension wave",
+        "facs": "#z2",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "3"
+      },
+      "p3": {
+        "n": "3",
+        "type": "extension wave",
+        "facs": "#z3",
+        "plist": "#n1",
+        "staff": "1",
+        "tstamp": "4"
+      }
+    },
+    "fixture_checks_failed": [
+      "technique targets"
+    ]
+  }
+}

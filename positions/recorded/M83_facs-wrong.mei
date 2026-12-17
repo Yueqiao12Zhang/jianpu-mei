@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>p0083 / experimental copy</title>
+   </titleStmt>
+   <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.note" plist="#a3">剁音也应当记在倚音的一行</annot>
+    <annot type="jp.text.note" plist="#m1">经笛子老师核对，2026-12-14：赠音的钩挂在最后一拍的延时线上，不是挂在后倚音上。延时线不能被指向，所以记在原音 5 上。</annot>
+   </notesStmt>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation", "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-12-03T16:50:33"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="630" uly="743" lrx="670" lry="793" />
+    <zone xml:id="z-a3" ulx="793" uly="2747" lrx="822" lry="2792" />
+    <zone xml:id="z-a2" ulx="964" uly="715" lrx="983" lry="741" />
+    <zone xml:id="e1" ulx="712" uly="765" lrx="750" lry="781" />
+    <zone xml:id="e2" ulx="825" uly="769" lrx="863" lry="784" />
+    <zone xml:id="e3" ulx="916" uly="765" lrx="953" lry="780" />
+    <zone xml:id="h" ulx="958" uly="742" lrx="985" lry="766" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false" />
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="5" dur="1" facs="#z-a1" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3" />
+         <graceGrp xml:id="g1" grace="unknown" attach="pre" type="jp.mark.单倚音">
+          <note xml:id="a2" deg="1" facs="#z-a2" type="jp.up.1 jp.down.0 jp.acc.none jp.ul.1" />
+         </graceGrp>
+        </layer>
+       </staff>
+       <annot xml:id="m1" plist="#a1" type="jp.mark.赠音 jp.target.single" facs="#h #e2" />
+       <breath xml:id="b1" startid="#a2" staff="1" type="jp.gap.after jp.bar.before" />
+      </measure>
+      <measure right="dbl">
+       <staff n="1">
+        <layer n="1">
+         <graceGrp xml:id="g2" grace="unknown" attach="post" type="jp.mark.单倚音">
+          <note xml:id="a4" deg="1" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.1" />
+         </graceGrp>
+         <note xml:id="a3" deg="2" dur="8" facs="#z-a3" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <rest xml:id="a5" dur="8" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.1 jp.aug.0 jp.dash.0" />
+         <rest xml:id="a6" dur="4" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.0" />
+        </layer>
+       </staff>
+       <annot xml:id="m2" plist="#a3" type="jp.mark.剁音 jp.target.single" />
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

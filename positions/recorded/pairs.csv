@@ -1,0 +1,4 @@
+page,first,second,attribute,first_value,second_value,verovio_preserved,same_after_profile_cycle,output_sha256
+83,facs-last,facs-wrong,facs,#h #e3,#h #e2,True,True,196e37f5520f072a6f3d86d36a6e546cb7d94f6b4ac42c8c343cbbe420bebf33
+134,region,facs-wrong,facs,#e2 #e3,#e1 #e2,True,True,2f21ed67ddd3499d5b42fb81d49a1845b7131ae4ca9545a0fd3063fa5701e328
+178,beat3.5,beat4,tstamp,3.5,4,True,True,d1cf44d8d412fbd510c6a2dc5acb34723724e9bdac9051bbcae6e4faa5bf871b

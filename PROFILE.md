@@ -1,5 +1,8 @@
 # MEI reference profile jp-mei/0.3
 
+**Revision note.** See the [corrected record and new placement tests](revision/README.md). The following describes the frozen inputs. The archived field `dashes` counts rhythmic extension positions. In M134 two waves occupy positions 2 and 3. The stored duration conflicts with this count in one of 607 records. See the [duration check](results/additional/README.md) and the [separate MEI experiment](extension/README.md). The experimental annotations are outside the archived profile.
+
+
 jp-mei/0.3 encodes printed jianpu (numbered notation) in **unmodified MEI 5.1**. It keeps what is printed, sign by
 sign, beside what it means as Western pitch and duration, and it links each technique sign to the notes it
 governs. It uses only MEI's existing vocabulary: an MEI element or attribute where the meaning matches, otherwise a
@@ -61,7 +64,7 @@ reported by the writer.
 | `start_barline`, `end_barline` | first `measure/@left`, last `measure/@right` | native | kept |
 | `boundaries` | one `measure` per bar; `measure/@right` = type | native | kept |
 | anchor `id`, order, `kind` | `@xml:id`, document order, `note` / `rest` | native | kept |
-| `digit` | `note/@deg` (1–7, no alteration suffix); rest: implied 0 | native | kept |
+| `digit` | `note/@deg` (1–7, no alteration suffix); rest: implied 0 | local use of analytical degree | kept |
 | `octave_up`, `octave_down` | `@type` tokens `jp.up.N`, `jp.down.N` | vocabulary | kept |
 | `accidental` (printed) | `@type` token `jp.acc.none\|sharp\|flat\|natural\|double-sharp\|double-flat` | vocabulary | kept |
 | `underline`, `aug_dots`, `dashes` | `@type` tokens `jp.ul.N`, `jp.aug.N`, `jp.dash.N` | vocabulary | kept |

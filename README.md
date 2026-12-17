@@ -1,14 +1,33 @@
-# jp-mei/0.3: an MEI profile for jianpu (numbered notation), with dizi technique signs
+# Digits, Dots, and Dashes: Encoding Printed Jianpu and Dizi Technique Relations in MEI 5.1
 
-Anonymous release for review of the MEC 2027 paper "Digits, Dots, and Dashes: An MEI Profile for Jianpu Ground
-Truth and Dizi Technique Signs". It contains the profile, the mapping table, the software that writes, reads and
-checks the encodings, the encodings themselves, and the outputs behind every number in the paper.
+Anonymous review materials for MEC 2027. The archived jp-mei/0.3 data and its 37 numerical checks are unchanged. The following additions document the revised manuscript.
+
+- [Revision guide](revision/README.md) covers the manuscript's [Table 1](revision/audit.csv), [corrected duration](revision/recorded/madi_p0134.mei), [timed example](revision/recorded/timed.mei), and the three placement tests. For replication of the original results, use the frozen encodings. For the corrected exercise use revision/recorded.
+- [Technique coverage](results/additional/table1.csv) gives the cumulative detection counts for the 247 controlled changes. The script excludes 15 digit controls. An optional first argument selects a regenerated perturbations CSV.
+- [Paired tests](positions/README.md) compare two choices of image regions for each of two held notes. The first two pairs are reused in revision/check.py with an additional onset test. The additional timing pair and exploratory encodings are documented separately.
+- [Technique inventory](TECHNIQUES.md) covers 25 types, 26 type–target combinations and 91 annotations.
+- [Held-note experiment](extension/README.md) includes six constructed examples, three controls and an XML field comparison after Verovio export.
+- [Additional checks](results/additional/README.md) cover duration consistency and technique comparisons under copying and identifier changes.
+
+After installation, run these commands from this directory.
+
+```sh
+.venv/bin/python -B src/repro/table1.py
+.venv/bin/python -B positions/run.py . build/positions
+diff -u positions/recorded/pairs.csv build/positions/pairs.csv
+diff -u positions/recorded/results.csv build/positions/results.csv
+.venv/bin/python -B src/repro/check_durations.py .
+.venv/bin/python -B src/repro/check_technique_controls.py .
+.venv/bin/python -B extension/probe.py build/extension
+```
+
+## Archived profile and reproduction materials
 
 | File or folder | What it is |
 |---|---|
 | `PROFILE.md` | the profile: field map, marks and relations, annotation text, validation, round-trip results, open issues |
 | `MAPPING.md` | sign-by-sign table: how each jianpu sign is encoded (1=X, rests, facsimile, ties and slurs, underlines, …) |
-| `PAPER_NUMBERS.md` | every number in the paper → its file, the command that reproduces it, and whether it is recomputed here |
+| `PAPER_NUMBERS.md` | archived profile results → its file, the command that reproduces it, and whether it is recomputed here |
 | `ANONYMITY_CHECK.md` | what was changed for anonymity, and the scan of this folder |
 | `schema/jp-mei-0.3.sch` | the profile's own ISO Schematron (13 rules) |
 | `schema/fetch_tools.sh` | downloads the MEI 5.1 RelaxNG and the Schematron toolchain (not redistributed) and checks their sha256 |

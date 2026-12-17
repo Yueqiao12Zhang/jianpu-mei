@@ -1,5 +1,5 @@
-"""Dizi case study: inventory of the 15 annotated dizi excerpts and the 248 controlled technique errors, scored by
-every metric (paper: "What Dizi Technique Signs Require" and "Why Encode Relations Explicitly?").
+"""Dizi case study: inventory of the 15 annotated dizi excerpts and the 247 controlled technique errors, scored by
+every metric (see the technique coverage comparison).
 
     python src/repro/case_study.py [--out build/dizi_case]        # needs music21 and musicdiff (requirements.txt)
 

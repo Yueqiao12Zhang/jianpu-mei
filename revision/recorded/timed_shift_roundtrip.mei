@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt>
+    <title>p0134 / experimental copy</title>
+   </titleStmt>
+   <pubStmt />
+   <notesStmt>
+    <annot type="jp.text.note" plist="#a1">气震音在小节后两拍</annot>
+    <annot type="jp.text.note" plist="#m1">经笛子老师核对，2026-12-14：是气震音；这里是教学示例，一般谱中不特意标注气震音。</annot>
+   </notesStmt>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Profile jp-mei/0.3 (docs/mei_profile.md). Written jianpu units are @type tokens jp.&lt;key&gt;.&lt;value&gt;; @pname/@oct/@accid.ges/@dur/@dots are derived content. Octave convention: un-dotted 1 = tonic in octave 4; not the source register.</p>
+   </projectDesc>
+  </encodingDesc>
+  <extMeta>{"profile": "jp-mei/0.3", "side": "reference", "capabilities": {}, "status": {}, "provenance": {"material": "hand annotation", "content_rule": "tool default: printed sign holds for the same digit and octave to the end of the bar"}, "review": {"status": "checked", "checked_by": "anonymous", "disputes": [], "notes": "", "checked_at": "2026-11-27T15:51:46"}}</extMeta>
+ </meiHead>
+ <music>
+  <facsimile>
+   <surface xml:id="surface1">
+    <zone xml:id="z-a1" ulx="548" uly="2238" lrx="582" lry="2285" />
+    <zone xml:id="e2" ulx="722" uly="2253" lrx="758" lry="2275" />
+    <zone xml:id="e3" ulx="810" uly="2253" lrx="847" lry="2275" />
+   </surface>
+  </facsimile>
+  <body>
+   <mdiv>
+    <score>
+     <scoreDef>
+      <staffGrp>
+       <staffDef n="1" lines="1" lines.visible="false">
+        <meterSig count="4" unit="4" />
+       </staffDef>
+      </staffGrp>
+     </scoreDef>
+     <section>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <note xml:id="a1" deg="5" dur="1" facs="#z-a1" type="jp.up.0 jp.down.1 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3" />
+        </layer>
+       </staff>
+       <annot xml:id="m1" plist="#a1" type="jp.mark.气震音 jp.target.single" facs="#e2 #e3" tstamp="2" tstamp2="1m+1" />
+      </measure>
+      <measure right="single">
+       <staff n="1">
+        <layer n="1">
+         <rest xml:id="tail" dur="1" type="jp.up.0 jp.down.0 jp.acc.none jp.ul.0 jp.aug.0 jp.dash.3" />
+        </layer>
+       </staff>
+      </measure>
+     </section>
+    </score>
+   </mdiv>
+  </body>
+ </music>
+</mei>

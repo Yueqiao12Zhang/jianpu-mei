@@ -1,0 +1,20 @@
+file,rng,mei_errors,mei_warnings,subset,profile_errors,profile_warnings,rules,linked_regions,verovio,log_count,export_changes,svg_shapes,polyline,reader_writer_changes
+M83_archive.mei,0,0,0,0,0,0,,,6.4.1-fbe8f46,0,,,,
+M83_region.mei,0,0,0,0,0,0,,#h,6.4.1-fbe8f46,0,,,,"m1/@facs,e1,e2,e3,h"
+M83_facs-last.mei,0,0,0,0,0,0,,#h #e3,6.4.1-fbe8f46,0,,,,"m1/@facs,e1,e2,e3,h"
+M83_facs-wrong.mei,0,0,0,0,0,0,,#h #e2,6.4.1-fbe8f46,0,,,,"m1/@facs,e1,e2,e3,h"
+M83_link.mei,0,0,0,1,0,0,,#e3,6.4.1-fbe8f46,0,,,,"m1/@facs,m1/@corresp,e1,e2,e3,h"
+M83_shift.mei,0,0,0,1,0,0,,#e2,6.4.1-fbe8f46,0,,,,"m1/@facs,m1/@corresp,e1,e2,e3,h"
+M83_positions.mei,0,0,0,0,3,0,P9-role,#h,6.4.1-fbe8f46,0,,,,KeyError 'p3'
+M134_archive.mei,0,0,0,0,0,0,,,6.4.1-fbe8f46,0,,,,
+M134_region.mei,0,0,0,0,0,0,,#e2 #e3,6.4.1-fbe8f46,0,,,,"m1/@facs,e1,e2,e3"
+M134_facs-wrong.mei,0,0,0,0,0,0,,#e1 #e2,6.4.1-fbe8f46,0,,,,"m1/@facs,e1,e2,e3"
+M134_link.mei,0,0,0,1,0,0,,#e2 #e3,6.4.1-fbe8f46,0,,,,"m1/@facs,m1/@corresp,e1,e2,e3"
+M134_shift.mei,0,0,0,1,0,0,,#e1 #e2,6.4.1-fbe8f46,0,,,,"m1/@facs,m1/@corresp,e1,e2,e3"
+M134_positions.mei,0,0,0,0,4,0,"P9-role,P9-single-plist",#e2 #e3,6.4.1-fbe8f46,0,,,,KeyError 'p2 #p3'
+M145_archive.mei,0,0,0,0,0,0,,,6.4.1-fbe8f46,0,,,,
+M145_region.mei,0,0,0,0,0,0,,#h,6.4.1-fbe8f46,0,,,,"hp/@facs,h"
+M178_archive.mei,0,0,0,0,0,0,,,6.4.1-fbe8f46,0,,,,
+M178_region.mei,0,0,0,0,0,0,,#h,6.4.1-fbe8f46,0,,,,"m5/@facs,h"
+M178_beat3.5.mei,0,0,0,3,0,0,,#h,6.4.1-fbe8f46,0,,polyline,"17060,2373 18031,2238 17060,2103 ","m5,h"
+M178_beat4.mei,0,0,0,3,0,0,,#h,6.4.1-fbe8f46,0,,polyline,"17305,2307 18031,2205 17305,2103 ","m5,h"

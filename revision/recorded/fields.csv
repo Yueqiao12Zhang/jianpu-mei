@@ -1,0 +1,7 @@
+variant,facs,tstamp,tstamp2,Verovio_links,original_reader_links,adapter_links_and_rectangles
+hook,#h #e3,,,True,False,True
+hook_shift,#h #e2,,,True,False,True
+waves,#e2 #e3,,,True,False,True
+waves_shift,#e1 #e2,,,True,False,True
+timed,#e2 #e3,3,1m+1,True,False,True
+timed_shift,#e2 #e3,2,1m+1,True,False,True

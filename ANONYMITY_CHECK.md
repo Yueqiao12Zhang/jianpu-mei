@@ -68,8 +68,9 @@ hits in every category. The whole folder: 0 hits in every category apart from th
 scan (the word for the advisor). This time the author's GitHub user name (from the working repository's remote) was
 in the scan as well: 0 hits. The label files' only free text is two notes in Chinese (休止符语义规则问题, 整音多余),
 which name no one; the annotator's given name, in their `reviewer` field, was replaced (table above). No timestamp in
-the folder carries a UTC offset. The author's Chinese given name and the advisor's name should again be searched by
-the author before the next push.
+the folder carries a UTC offset. The advisor's name (given name and surname) was in the scan as well: 0 hits, in the
+folder and in its version history. The author's Chinese given name should again be searched by the author before the
+next push.
 
 ## Informational (not identifying, left as they are)
 

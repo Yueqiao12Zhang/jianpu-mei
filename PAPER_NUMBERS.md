@@ -1,4 +1,8 @@
-# Every number in the paper: where it comes from and how to reproduce it
+# Numerical checks for the archived profile
+
+See [the revision guide](revision/README.md) for Table 1, Figure 1, and the duration and placement checks. The [technique coverage table](results/additional/table1.csv) is reproduced by `python -B src/repro/table1.py`.
+
+The original 37 checks below are unchanged. Section headings and quoted wording below refer to the archived draft. For the revision, see [duration and technique controls](results/additional/README.md), [the held-note experiment](extension/README.md) and [the technique inventory](TECHNIQUES.md).
 
 `python src/repro/paper_numbers.py` checks each number below against the files of this release and exits 1 if one
 differs (`results/paper_numbers.txt` is its output; `--build` makes it read freshly reproduced outputs in `build/`).
@@ -83,7 +87,7 @@ none; the output note p3 has nine); the count, six, is unchanged (a note in `rep
 | (supporting) | 20 of 26 (recording kind, type) pairs (27 before the update, as worded in `results/dizi_case/report.md` §3) | same | same | recomputed |
 | "37 annotations use MEI elements" | slur 13, breath 10, graceGrp 7, tie 3, mordent 2, trill 1, artic 1 | `encodings/dizi15/*.mei` | `$PY src/repro/paper_numbers.py` | recomputed |
 | "The other 54 … typed annot" | `annot` with `jp.mark.*` or `jp.scope.*` | same | same | recomputed |
-| Listing 1 | `madi_p0178`, printed page 168 (PDF page 178 − 10), 1=A, `a12` `a19` `a13` `s6` as shown | `encodings/dizi15/madi_p0178.mei` (lines 92–103) | — | recomputed |
+| Listing 1 | `madi_p0178`, printed page 168 (PDF page 178 − 10), 1=A, `a12` `a19` `s6` as shown | `encodings/dizi15/madi_p0178.mei` (lines 92–103) | — | recomputed |
 
 ## Why Encode Relations Explicitly?
 
